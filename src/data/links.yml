@@ -79,7 +79,7 @@ groups:
         icon: book
       - label: "Vagas de Product Marketing"
         description: "Vagas em empresas brasileiras"
-        url: "/product-marketing/vagas/"
+        url: "/product-marketing/vagas.html"
         icon: briefcase
       - label: "Colaborações"
         description: "Eventos, podcasts, artigos e webinars"

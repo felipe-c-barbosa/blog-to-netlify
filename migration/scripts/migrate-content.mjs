@@ -18,6 +18,39 @@ const FEATURED_POST = '2026-04-12-o-que-e-go-to-market.md';
 // Página do desconto PM3 reativada: o post deixa de redirecionar /desconto-curso-pm3/ para ele.
 const DROP_REDIRECTS = { '2020-08-18-pm3-curso.md': ['/desconto-curso-pm3/'] };
 
+// Links que já estão quebrados no site Jekyll, corrigidos só na versão migrada (ver README, Fase 4).
+// Cada `from` precisa existir no arquivo de origem: se o texto mudar no main, o script avisa.
+const MEDIUM_GONE = [
+  'lead-nurturing-o-que-é-de-onde-vem-do-que-se-alimenta',
+  'the-hard-things-about-hard-things-de-verdade',
+  '5-conteudos-sobre-google-analytics-para-profissionais-de-marketing',
+  'o-que-fazer-para-ser-featured-no-product-hunt',
+  'o-mercado-irracional-das-startups',
+];
+const ROI_MEDIUM = 'https://felipecbarbosa.medium.com/how-will-marketing-automation-help-boost-your-roi-a67518e53b1a';
+const LINK_FIXES = {
+  '_posts/2023-02-08-chatgpt-gtm.md': [['(/produto.md)', '(/produto/)']],
+  '_posts/2020-07-09-usando-jtbd-plg.md': [['https://www.felipebarbosa.me/produto-led-growth-estrategia-operacoes-tatica/', '/product-led-growth-estrategia-operacoes-tatica/']],
+  '_posts/2020-10-28-automacao-marketing-101.md': [['(/medium/how-will-marketing-automation-help-boost-your-roi/)', `(${ROI_MEDIUM})`]],
+  '_data/links.yml': [['url: "/product-marketing/vagas/"', 'url: "/product-marketing/vagas.html"']],
+  'medium.md': [
+    ['href="/medium/how-will-marketing-automation-help-boost-your-roi/"', `href="${ROI_MEDIUM}"`],
+    ['href="/medium/marketing-e-posicionamento-o-que-a-ia-do-chatgpt-tem-a-dizer/"', 'href="https://felipecbarbosa.medium.com/marketing-e-posicionamento-o-que-a-ia-do-chatgpt-tem-a-dizer-99bdd2b92004"'],
+    // Artigos que não existem mais (nem no blog nem no Medium) saem da lista
+    ...MEDIUM_GONE.map((slug) => [new RegExp(`\\n\\s*<li>\\s*<a href="/medium/${slug}/">[^<]*</a>\\s*</li>`), '']),
+  ],
+};
+let fixesApplied = 0;
+function applyFixes(src, text) {
+  for (const [from, to] of LINK_FIXES[src] ?? []) {
+    const found = typeof from === 'string' ? text.includes(from) : from.test(text);
+    if (!found) throw new Error(`Correção de link não encontrada em ${src}: ${from}. O texto mudou no main?`);
+    text = typeof from === 'string' ? text.split(from).join(to) : text.replace(from, to);
+    fixesApplied++;
+  }
+  return text;
+}
+
 /** Páginas da raiz do Jekyll → src/content/pages/pt-br. Chave = arquivo de origem. */
 const PAGES = {
   'sobre.md': { menuOrder: 1 },
@@ -106,7 +139,7 @@ for (const f of readdirSync(r('_posts')).filter((f) => f.endsWith('.md')).sort()
     const list = [].concat(data.redirect_from).filter((u) => !DROP_REDIRECTS[f].includes(u));
     data.redirect_from = list.length ? list : undefined;
   }
-  writeFileSync(join(postsOut, f), serialize(data, cleanBody(body, f)));
+  writeFileSync(join(postsOut, f), serialize(data, cleanBody(applyFixes(`_posts/${f}`, body), f)));
   posts++;
 }
 
@@ -145,15 +178,16 @@ for (const [src, cfg] of Object.entries(PAGES)) {
   if (cfg.permalink) data.permalink = cfg.permalink;
   data.permalink = normalizePermalink(String(data.permalink));
   for (const k of ['menuOrder', 'template', 'category', 'draft']) if (cfg[k] !== undefined) data[k] = cfg[k];
-  writeFileSync(join(pagesOut, cfg.out ?? basename(src)), serialize(data, cleanBody(body, src)));
+  writeFileSync(join(pagesOut, cfg.out ?? basename(src)), serialize(data, cleanBody(applyFixes(src, body), src)));
   pages++;
 }
 
 // ---------- Dados e arquivos estáticos ----------
 mkdirSync(r('src/data'), { recursive: true });
-cpSync(r('_data/links.yml'), r('src/data/links.yml'));
+writeFileSync(r('src/data/links.yml'), applyFixes('_data/links.yml', readFileSync(r('_data/links.yml'), 'utf8')));
 for (const dir of ['images', 'files']) cpSync(r(dir), r('public', dir), { recursive: true });
 cpSync(r('llms.txt'), r('public/llms.txt'));
 
 console.log(`Importados: ${posts} posts, ${medium} artigos do Medium, ${pages} páginas.`);
+console.log(`Links corrigidos: ${fixesApplied} de ${Object.values(LINK_FIXES).flat().length}.`);
 console.log(`Limpeza: ${stats.ial} atributos {:...} removidos, ${stats.headingIds} títulos com {#id} convertidos.`);

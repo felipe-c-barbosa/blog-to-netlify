@@ -99,12 +99,13 @@ Importação: `npm run migrate:content` (`migration/scripts/migrate-content.mjs`
 ### Verificações
 
 - `npm run build && npm run parity`: das 123 URLs do baseline, **106 estão idênticas e 17 têm redirect correto, com 0 faltando**. As únicas diferenças previstas são a paginação e a página da PM3 reativada.
-- `node migration/scripts/check-links.mjs dist`: **nenhum link interno quebrado pela migração.** A página da PM3 reativada conserta 3 links que hoje estão quebrados. Sobram 11 links que já estão quebrados no site atual:
-  - 7 itens da página `/medium/` apontam para artigos que nunca foram migrados do Medium;
-  - `/automacao-de-marketing-101/` aponta para `/medium/how-will-marketing-automation-help-boost-your-roi/`, que não existe;
-  - `/chatgpt-gtm/` aponta para `/produto.md` em vez de `/produto/`;
-  - `/jobs-to-be-done-product-led-growth/` aponta para `/produto-led-growth-...` em vez de `/product-led-growth-...`;
-  - `/links/` aponta para `/product-marketing/vagas/` em vez de `/product-marketing/vagas.html`.
+- `npm run check:links`: **0 links internos quebrados.** A migração não quebrou nenhum, e os 11 que já estão quebrados no site Jekyll foram corrigidos só na versão migrada (`LINK_FIXES` em `migrate-content.mjs`; o site atual fica como está):
+  - `/chatgpt-gtm/`: `/produto.md` → `/produto/`
+  - `/jobs-to-be-done-product-led-growth/`: `produto-led-growth` → `/product-led-growth-estrategia-operacoes-tatica/`
+  - `/links/`: `/product-marketing/vagas/` → `/product-marketing/vagas.html`
+  - "How will Marketing Automation Help Boost your ROI?" (na página `/medium/` e em `/automacao-de-marketing-101/`) e "Marketing e Posicionamento: o que a IA do ChatGPT tem a dizer?" passam a apontar para os originais, que ainda existem no Medium.
+  - Cinco artigos que não existem mais nem no blog nem no Medium saíram da lista `/medium/`: Lead Nurturing, The hard things about hard things, 5 conteúdos sobre Google Analytics, Product Hunt e O mercado irracional das startups.
+  - A página da PM3 reativada também conserta 3 âncoras que hoje estão quebradas.
 - Nenhuma das 107 páginas tem rolagem horizontal em 390px.
 
 ### Pendências

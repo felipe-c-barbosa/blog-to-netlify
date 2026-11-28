@@ -301,7 +301,7 @@ Essas são algumas coisas que você precisa ser bom (ou ótimo) para alcançar b
 
 Se você pode por conta própria ou delegando a terceiros, ser bom nesses tópicos, tenho certeza que o investimento mensal (ou anual) em uma ferramenta de Automação de Marketing se pagará rapidamente.
 
-Caso queira saber mais sobre o ROI do investimento em Marketing Automation, escrevi sobre isso no blog do Route: [Como Marketing Automation irá ajudar a aumentar seu ROI?](/medium/how-will-marketing-automation-help-boost-your-roi/).
+Caso queira saber mais sobre o ROI do investimento em Marketing Automation, escrevi sobre isso no blog do Route: [Como Marketing Automation irá ajudar a aumentar seu ROI?](https://felipecbarbosa.medium.com/how-will-marketing-automation-help-boost-your-roi-a67518e53b1a).
 
 Enfim, é bom ficar claro que não existe solução milagrosa para os negócios.
 

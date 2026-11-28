@@ -10,25 +10,10 @@ Resolvi tirar minhas publicações do Medium devido a política deles em relaç�
 
 <ul>
   <li>
-    <a href="/medium/marketing-e-posicionamento-o-que-a-ia-do-chatgpt-tem-a-dizer/">Marketing e Posicionamento, o que a IA do ChatGPT tem a dizer?</a>
+    <a href="https://felipecbarbosa.medium.com/marketing-e-posicionamento-o-que-a-ia-do-chatgpt-tem-a-dizer-99bdd2b92004">Marketing e Posicionamento, o que a IA do ChatGPT tem a dizer?</a>
   </li>
   <li>
-    <a href="/medium/lead-nurturing-o-que-é-de-onde-vem-do-que-se-alimenta/">Lead Nurturing: o que é? de onde vem? do que se alimenta?</a>
-  </li>
-  <li>
-    <a href="/medium/the-hard-things-about-hard-things-de-verdade/">The hard things about hard things (de verdade)</a>
-  </li>
-  <li>
-    <a href="/medium/5-conteudos-sobre-google-analytics-para-profissionais-de-marketing/">5 conteúdos sobre Google Analytics para profissionais de marketing</a>
-  </li>
-  <li>
-    <a href="/medium/o-que-fazer-para-ser-featured-no-product-hunt/">O que fazer para ser featured no Product Hunt?</a>
-  </li>
-  <li>
-    <a href="/medium/o-mercado-irracional-das-startups/">O mercado irracional das startups</a>
-  </li>
-  <li>
-    <a href="/medium/how-will-marketing-automation-help-boost-your-roi/">How will Marketing Automation Help Boost your ROI?</a>
+    <a href="https://felipecbarbosa.medium.com/how-will-marketing-automation-help-boost-your-roi-a67518e53b1a">How will Marketing Automation Help Boost your ROI?</a>
   </li>
   <li>
     <a href="/medium/follow-these-steps-and-send-your-first-email-using-route/">Follow these steps and send your first email using Route</a>

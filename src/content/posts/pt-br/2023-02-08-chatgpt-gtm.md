@@ -21,7 +21,7 @@ Tinha artigos e opiniões em todo lado sobre o crescimento exponencial deles. O 
 
 Além disso tenho certeza que o caso do Slack foi o principal para surgir o conceito de Product Led Growth. O termo surgiu bem na época.
 
-Então pra mim é fato que o Slack teve um efeito muito grande no que se viu nos quase 10 anos desde sua explosão de usuários. É responsável por todas as análises e casos de sucesso de produtos que crescem de maneira exponencial com alavancas de [Produto](/produto.md).
+Então pra mim é fato que o Slack teve um efeito muito grande no que se viu nos quase 10 anos desde sua explosão de usuários. É responsável por todas as análises e casos de sucesso de produtos que crescem de maneira exponencial com alavancas de [Produto](/produto/).
 
 ## O caso Slack
 
