@@ -1,0 +1,12 @@
+---
+import Home from '../../components/Home.astro';
+import { getListing } from '../../lib/listing';
+
+export async function getStaticPaths() {
+  const { totalPages } = await getListing('en');
+  return Array.from({ length: totalPages - 1 }, (_, i) => ({ params: { num: String(i + 2) } }));
+}
+const page = Number(Astro.params.num);
+const { totalPages, pageOf } = await getListing('en');
+---
+<Home lang="en" posts={pageOf(page)} page={page} totalPages={totalPages} />

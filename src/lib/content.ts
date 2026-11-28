@@ -87,23 +87,22 @@ export async function getAlternates(entry: Localized): Promise<Partial<Record<La
   return Object.fromEntries(siblings.map((s) => [langOf(s), normalizePermalink(s.data.permalink)]));
 }
 
-/** Texto puro do primeiro parágrafo (o `excerpt` do Jekyll), sem markdown nem HTML. */
-export function excerpt(body = '') {
-  const block = body
-    .replace(/\r/g, '')
-    .split(/\n\s*\n/)
-    .map((b) => b.trim())
-    .find(Boolean);
-  if (!block) return '';
-  return block
-    .replace(/<[^>]+>/g, '')
-    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
-    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
-    .replace(/\{:[^}]*\}/g, '')
-    .replace(/^#{1,6}\s+/gm, '')
-    .replace(/[*_`]/g, '')
-    .replace(/\s+/g, ' ')
-    .trim();
+const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', '#39': "'" };
+function decodeEntities(s: string) {
+  return s.replace(/&(#x?[0-9a-f]+|\w+);/gi, (m, code: string) => {
+    if (code[0] === '#') return String.fromCodePoint(code[1].toLowerCase() === 'x' ? parseInt(code.slice(2), 16) : parseInt(code.slice(1), 10));
+    return ENTITIES[code] ?? m;
+  });
+}
+
+/**
+ * Texto puro do primeiro bloco do conteúdo renderizado: o `excerpt` do Jekyll
+ * (com as aspas tipográficas que o Markdown aplica, igual ao kramdown).
+ */
+export function excerpt(entry: { rendered?: { html?: string } }) {
+  const html = entry.rendered?.html ?? '';
+  const first = html.trim().match(/^<(\w+)[^>]*>[\s\S]*?<\/\1>/)?.[0] ?? html.split(/\n\s*\n/)[0] ?? '';
+  return decodeEntities(first.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
 }
 
 /** `truncate: 160` do Liquid: corta em 157 caracteres e adiciona "...". */
@@ -114,7 +113,7 @@ export function truncate(text: string, max = 160) {
 /** Meta description igual ao head.html: description → excerpt (só posts) → descrição do site. */
 export function metaDescription(entry: Post | PageEntry | MediumEntry, lang: Lang) {
   if (entry.data.description) return entry.data.description.replace(/\s+/g, ' ').trim();
-  if (entry.collection === 'posts') return truncate(excerpt(entry.body));
+  if (entry.collection === 'posts') return truncate(excerpt(entry));
   return site.description[lang];
 }
 

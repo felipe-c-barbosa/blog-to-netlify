@@ -1,8 +1,8 @@
 ---
 title: "Positioning statement: o que é e como escrever o seu"
-author: Felipe Barbosa
 permalink: /positioning-statement-o-que-e-como-escrever/
 categories: marketing
+author: Felipe Barbosa
 ---
 A maioria das empresas que diz ter um positioning statement não tem. Tem um slogan. Ou uma descrição de produto. Ou uma frase genérica que poderia descrever qualquer empresa do setor.
 

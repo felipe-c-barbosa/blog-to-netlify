@@ -1,12 +1,9 @@
 ---
-title: "Drops #1: Reativando meu Substack, Sparkling Sales Engineer e
-  Reposicionamento"
-author: Felipe Barbosa
-permalink: drops-reativando-substack
+title: "Drops #1: Reativando meu Substack, Sparkling Sales Engineer e Reposicionamento"
+permalink: /drops-reativando-substack
 categories: business
-description: Drops, um novo segmento de conteúdo que replica minhas publicações
-  no Substack com posts focados em abordar temas diversos de maneira breve e
-  compartilhar links importantes.
+description: Drops, um novo segmento de conteúdo que replica minhas publicações no Substack com posts focados em abordar temas diversos de maneira breve e compartilhar links importantes.
+author: Felipe Barbosa
 last_modified_at: 2026-08-26
 ---
 Ontem redescobri meu Substack. Nem lembrava que eu tinha um Substack com publicações. Mas não é que eu tinha mesmo?

@@ -1,11 +1,14 @@
 ---
 // Publica cada post, página e artigo do Medium exatamente no `permalink` do front matter,
 // como o Jekyll faz hoje (PT na raiz, EN com permalink começando em /en/).
-import { getCollection, render, type CollectionEntry } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
 import PostLayout from '../layouts/Post.astro';
 import PageLayout from '../layouts/Page.astro';
-import { languages } from '../i18n/ui';
+import CategoryList from '../components/CategoryList.astro';
+import LinksList from '../components/LinksList.astro';
+import { categoryPath, languages } from '../i18n/ui';
 import { getAlternates, getPages, getPosts, langOf, routeSlug } from '../lib/content';
+import { enhanceHtml } from '../lib/html';
 
 type Item =
   | { kind: 'post'; entry: CollectionEntry<'posts'>; prev?: CollectionEntry<'posts'>; next?: CollectionEntry<'posts'> }
@@ -34,15 +37,24 @@ export async function getStaticPaths() {
 
 const { item } = Astro.props as { item: Item };
 const lang = langOf(item.entry);
-const { Content, headings } = await render(item.entry);
-const alternates = item.kind === 'medium' ? {} : await getAlternates(item.entry);
+const html = enhanceHtml(item.entry.rendered?.html ?? '');
+const headings = item.entry.rendered?.metadata?.headings ?? [];
+let alternates = item.kind === 'medium' ? {} : await getAlternates(item.entry);
+
+const template = item.kind === 'page' ? item.entry.data.template : undefined;
+const category = item.kind === 'page' ? item.entry.data.category : undefined;
+const categoryPosts = template === 'category' && category ? (await getPosts(lang)).filter((p) => p.data.categories === category) : [];
+// Páginas de categoria em PT têm par gerado em EN (src/pages/en/[category].astro)
+if (template === 'category' && category) alternates = { 'pt-br': categoryPath('pt-br', category), en: categoryPath('en', category) };
 ---
 {item.kind === 'post' ? (
   <PostLayout post={item.entry} lang={lang} alternates={alternates} headings={headings} prev={item.prev} next={item.next}>
-    <Content />
+    <Fragment set:html={html} />
   </PostLayout>
 ) : (
   <PageLayout entry={item.entry} lang={lang} alternates={alternates}>
-    <Content />
+    <Fragment set:html={html} />
+    {template === 'category' && category && <CategoryList slot="after" lang={lang} category={category} posts={categoryPosts} />}
+    {template === 'links' && <LinksList slot="after" />}
   </PageLayout>
 )}

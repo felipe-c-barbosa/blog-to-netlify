@@ -1,8 +1,8 @@
 ---
 title: O que é um Produto? Uma Visão da Literatura de Marketing
-author: Felipe Barbosa
 permalink: /definicao-produto-marketing/
 categories: marketing
+author: Felipe Barbosa
 ---
 Se você perguntar para a maioria dos executivos, *founders* ou gerentes o que é o produto deles, a resposta intuitiva quase sempre vem em formato de objeto físico ou de uma lista interminável de funcionalidades. Um smartphone de última geração. Um tênis de corrida com amortecimento avançado. Um software de gestão de RH com inteligência artificial. Um pacote de café especial torrado na montanha.
 

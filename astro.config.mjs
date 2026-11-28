@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import htmlPermalinks from './integrations/html-permalinks.mjs';
+import netlifyRedirects from './integrations/netlify-redirects.mjs';
 
 export default defineConfig({
   site: 'https://felipebarbosa.me',
@@ -14,5 +15,6 @@ export default defineConfig({
     // PT-BR continua na raiz (URLs atuais intactas); EN fica em /en/.
     routing: { prefixDefaultLocale: false },
   },
-  integrations: [htmlPermalinks()],
+  // A ordem importa: os arquivos .html precisam estar no lugar antes de validar os redirects.
+  integrations: [htmlPermalinks(), netlifyRedirects()],
 });

@@ -1,0 +1,75 @@
+---
+// Página /links: porte de _includes/links.html (mesmos cards, ícones e eventos de clique).
+import { getLinks } from '../lib/links';
+import { defaultLinkIcon, linkIcons } from '../lib/link-icons';
+
+const links = getLinks();
+const isExternal = (url: string) => url.includes('://') || url.startsWith('mailto:');
+---
+<div class="links-page">
+  {links.profile?.intro && <p class="links-intro">{links.profile.intro}</p>}
+  {links.groups.map((group) => (
+    <section class="links-group">
+      <h2 class="links-group__title">{group.title}</h2>
+      <ul class="links-list">
+        {group.items.map((item) => (
+          <li>
+            <a
+              class:list={['link-card', { 'link-card--featured': item.featured }]}
+              href={item.url}
+              target={isExternal(item.url) ? '_blank' : undefined}
+              rel={isExternal(item.url) ? 'noopener noreferrer' : undefined}
+              data-link-label={item.label}
+            >
+              <span class="link-card__icon" set:html={linkIcons[item.icon ?? ''] ?? defaultLinkIcon} />
+              <span class="link-card__text">
+                <span class="link-card__label">{item.label}</span>
+                {item.description && <span class="link-card__desc">{item.description}</span>}
+              </span>
+              {isExternal(item.url) && (
+                <span class="link-card__ext" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+                </span>
+              )}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</div>
+
+<script>
+  // Rastreia qual link converte (mesmo evento do Jekyll: Segment "links-page-click" + GA4 "links_page_click")
+  document.querySelector('.links-page')?.addEventListener('click', (e) => {
+    const card = (e.target as Element).closest<HTMLAnchorElement>('.link-card');
+    if (!card) return;
+    const payload = { label: card.getAttribute('data-link-label'), url: card.getAttribute('href') };
+    const w = window as any;
+    w.analytics?.track?.('links-page-click', payload);
+    w.gtag?.('event', 'links_page_click', { link_label: payload.label, link_url: payload.url });
+  });
+</script>
+
+<style>
+  .links-page { max-width: 640px; }
+  .links-intro { color: var(--muted); margin: 0 0 2.5em; line-height: 1.6; }
+  .links-group + .links-group { margin-top: 2.5em; }
+  .links-group__title { font-family: var(--font-mono); font-size: .72rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 .9em; }
+  .links-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .link-card {
+    display: flex; align-items: center; gap: 14px; padding: 14px 16px;
+    border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface);
+    color: var(--fg); text-decoration: none; transition: border-color .15s, transform .15s, background .15s;
+  }
+  .link-card:hover, .link-card:focus-visible { border-color: color-mix(in srgb, var(--brand) 45%, var(--line)); transform: translateY(-1px); }
+  .link-card__icon { display: grid; place-items: center; width: 28px; flex: 0 0 auto; color: var(--brand); }
+  .link-card__text { display: flex; flex-direction: column; min-width: 0; flex: 1 1 auto; }
+  .link-card__label { font-weight: 600; font-size: .95rem; line-height: 1.3; }
+  .link-card__desc { font-size: .82rem; color: var(--muted); margin-top: 2px; line-height: 1.4; }
+  .link-card__ext { display: flex; color: var(--muted); opacity: .6; }
+  .link-card--featured { background: var(--brand); border-color: var(--brand); color: var(--bg); }
+  .link-card--featured .link-card__icon, .link-card--featured .link-card__desc, .link-card--featured .link-card__ext { color: inherit; }
+  .link-card--featured .link-card__desc { opacity: .8; }
+  .link-card--featured:hover { border-color: var(--accent); }
+</style>

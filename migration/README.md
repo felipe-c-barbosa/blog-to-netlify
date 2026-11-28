@@ -79,14 +79,37 @@ O protótipo está em `prototipo/prototipo-blog.html` e é a referência dos com
 - **CSP:** `gist.github.com` foi adicionado ao `script-src`.
 - **Conteúdo de amostra:** 4 posts, as 4 páginas do menu e `/en/contact/`. São substituídos pela importação completa na Fase 3.
 
-### Pendências mapeadas para a Fase 3
+## Fase 3: conteúdo
 
-- Script de importação com parser YAML de verdade (há títulos e descrições em várias linhas), removendo `layout:` e os `{:target=...}`.
-- Abrir links externos em nova aba no lugar dos `{:target="_blank"}`.
-- Paginação `/pageN/`, páginas de categoria (`/marketing/`, `/produto/`, `/business/`, e as versões EN), Medium, Links, Livros, Vagas, feed, sitemap, robots, llms.txt, `_redirects`.
-- Copiar `images/` e `files/` para `public/`.
-- IDs dos títulos: o kramdown remove acentos (ex.: `#ttulo`), e o Sätteri os mantém. É preciso conferir as âncoras usadas em links internos (ex.: `#desconto` na página da PM3).
-- Gists: o embed carrega CSS de `github.githubassets.com`, que hoje é bloqueado pelo `style-src`.
+Importação: `npm run migrate:content` (`migration/scripts/migrate-content.mjs`). Rodar de novo sempre que o `main` receber conteúdo novo pelo Decap atual, e uma última vez na virada. Ela recria `src/content/{posts,pages}/pt-br` e `src/content/medium`, sem tocar nas pastas `en/`.
+
+- **Volume:** 69 posts, 10 artigos do Medium e 17 páginas, com front matter lido por parser YAML (títulos e descrições em várias linhas).
+- **Kramdown:** 469 atributos `{:...}` foram removidos. Links externos passam a abrir em nova aba automaticamente (`src/lib/html.ts`). 9 títulos com `{#id}` viraram âncora explícita, e âncoras como `#vagas-product-marketing` e `#desconto` continuam funcionando.
+- **Liquid:**
+  - as categorias (`/marketing/`, `/produto/`, `/business/`) usam `template: category`;
+  - `/links/` usa `template: links` e lê `src/data/links.yml`, com os mesmos cards, eventos de clique e JSON-LD;
+  - a 404 é uma rota Astro;
+  - as vagas foram congeladas em HTML a partir de `_data/job.json`.
+- **EN:** existem `/en/` e as categorias `/en/marketing/`, `/en/product/` e `/en/business/`. Os feeds são `/feed.xml` e `/en/feed.xml`.
+- **Paginação:** agora são 10 posts por página (antes 5). `/page2/`…`/page7/` existem, cada uma com título próprio, e `/page8/`…`/page14/` fazem 301 para a última página.
+- **Sitemap:** continua em `/sitemap.xml`, agora com pares hreflang. As páginas com canonical externo (Medium) ficam fora.
+- **Outros arquivos:** `robots.txt` idêntico, `llms.txt` copiado. `images/` e `files/` são copiados para `public/`.
+- **`_redirects`:** é gerado no build (`integrations/netlify-redirects.mjs`) com 301 reais. O build falha se um redirect esconder uma página publicada ou apontar para uma URL inexistente.
+
+### Verificações
+
+- `npm run build && npm run parity`: das 123 URLs do baseline, **106 estão idênticas e 17 têm redirect correto, com 0 faltando**. As únicas diferenças previstas são a paginação e a página da PM3 reativada.
+- `node migration/scripts/check-links.mjs dist`: **nenhum link interno quebrado pela migração.** A página da PM3 reativada conserta 3 links que hoje estão quebrados. Sobram 11 links que já estão quebrados no site atual:
+  - 7 itens da página `/medium/` apontam para artigos que nunca foram migrados do Medium;
+  - `/automacao-de-marketing-101/` aponta para `/medium/how-will-marketing-automation-help-boost-your-roi/`, que não existe;
+  - `/chatgpt-gtm/` aponta para `/produto.md` em vez de `/produto/`;
+  - `/jobs-to-be-done-product-led-growth/` aponta para `/produto-led-growth-...` em vez de `/product-led-growth-...`;
+  - `/links/` aponta para `/product-marketing/vagas/` em vez de `/product-marketing/vagas.html`.
+- Nenhuma das 107 páginas tem rolagem horizontal em 390px.
+
+### Pendências
+
+- Gists: o embed carrega CSS de `github.githubassets.com`, que é bloqueado pelo `style-src` da CSP (Fase 7).
 
 ### Redirects atuais (devem virar 301 no `_redirects`)
 

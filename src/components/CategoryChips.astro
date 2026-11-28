@@ -1,0 +1,13 @@
+---
+import { categoryLabel, categoryPath, homePath, t, type Lang } from '../i18n/ui';
+
+export interface Props { lang: Lang; active: 'all' | 'marketing' | 'produto' | 'business' }
+const { lang, active } = Astro.props;
+const cats = ['marketing', 'produto', 'business'] as const;
+---
+<nav class="chips" aria-label={t(lang).filterAria}>
+  <a class="chip" href={homePath[lang]} aria-current={active === 'all' ? 'page' : undefined}>{t(lang).all}</a>
+  {cats.map((c) => (
+    <a class="chip" href={categoryPath(lang, c)} aria-current={active === c ? 'page' : undefined}>{categoryLabel[lang][c]}</a>
+  ))}
+</nav>

@@ -1,32 +1,45 @@
 ---
+// Home e páginas /pageN/ da listagem (paginação do Jekyll: /page2/, /page3/...).
 import Base from '../layouts/Base.astro';
 import PostRow from './PostRow.astro';
-import { categoryLabel, formatDate, homePath, t, type Lang } from '../i18n/ui';
+import CategoryChips from './CategoryChips.astro';
+import Pagination from './Pagination.astro';
+import { categoryLabel, formatDate, homePath, pagePath, t, type Lang } from '../i18n/ui';
 import { site } from '../site.config';
-import { entryDate, excerpt, getPosts, normalizePermalink, readingTime } from '../lib/content';
+import { entryDate, excerpt, normalizePermalink, readingTime, type Post } from '../lib/content';
 
-export interface Props { lang: Lang }
-const { lang } = Astro.props;
+export interface Props {
+  lang: Lang;
+  featured?: Post;
+  posts: Post[];
+  page: number;
+  totalPages: number;
+}
+const { lang, featured, posts, page, totalPages } = Astro.props;
 const s = t(lang);
-const posts = await getPosts(lang);
-// Destaque: o post marcado como `featured` mais recente; se nenhum estiver marcado, o mais recente.
-const featured = posts.find((p) => p.data.featured) ?? posts[0];
-const list = posts.filter((p) => p !== featured).slice(0, 10); // paginação /pageN/ entra na Fase 3
-const categoryBase = lang === 'en' ? '/en/' : '/';
+const isFirst = page === 1;
 ---
 <Base
   lang={lang}
+  title={isFirst ? undefined : `${s.pageLabel} ${page}`}
   description={site.description[lang]}
-  path={homePath[lang]}
-  alternates={{ 'pt-br': homePath['pt-br'], en: homePath.en }}
+  path={pagePath(lang, page)}
+  alternates={isFirst ? { 'pt-br': homePath['pt-br'], en: homePath.en } : {}}
 >
   <div class="wrap">
-    <div class="hero">
-      <h1 set:html={s.heroTitle} />
-      <p>{s.heroSub}</p>
-    </div>
+    {isFirst ? (
+      <div class="hero">
+        <h1 set:html={s.heroTitle} />
+        <p>{s.heroSub}</p>
+      </div>
+    ) : (
+      <header class="article-head">
+        <h1>{s.allPosts}</h1>
+        <p class="lead">{s.pageOf.replace('{n}', String(page)).replace('{total}', String(totalPages))}</p>
+      </header>
+    )}
 
-    {featured && (
+    {isFirst && featured && (
       <a class="featured" href={normalizePermalink(featured.data.permalink)}>
         <div class="featured-art" aria-hidden="true">
           {featured.data.image ? <img src={featured.data.image} alt="" loading="eager" /> : <div class="grid-lines"></div>}
@@ -34,7 +47,7 @@ const categoryBase = lang === 'en' ? '/en/' : '/';
         <div class="featured-body">
           <div class="meta"><span class="cat">{categoryLabel[lang][featured.data.categories]}</span></div>
           <h2>{featured.data.title}</h2>
-          <p>{featured.data.description ?? excerpt(featured.body)}</p>
+          <p>{featured.data.description ?? excerpt(featured)}</p>
           <div class="meta">
             <time datetime={entryDate(featured).toISOString().slice(0, 10)}>{formatDate(entryDate(featured), lang)}</time>
             <span class="dot"></span>
@@ -45,19 +58,15 @@ const categoryBase = lang === 'en' ? '/en/' : '/';
     )}
 
     <div class="list-head">
-      <h2>{s.allPosts}</h2>
-      <nav class="chips" aria-label={s.filterAria}>
-        <a class="chip" href={homePath[lang]} aria-current="page">{s.all}</a>
-        {(['marketing', 'produto', 'business'] as const).map((c) => (
-          <a class="chip" href={`${categoryBase}${c}/`}>{categoryLabel[lang][c]}</a>
-        ))}
-      </nav>
+      {isFirst ? <h2>{s.allPosts}</h2> : <span></span>}
+      <CategoryChips lang={lang} active="all" />
     </div>
-    {list.length ? (
-      <ul class="posts">{list.map((post) => <PostRow post={post} lang={lang} />)}</ul>
+    {posts.length ? (
+      <ul class="posts">{posts.map((post) => <PostRow post={post} lang={lang} />)}</ul>
     ) : (
       <p class="empty">{s.empty}</p>
     )}
-    <div class="list-end"></div>
+    <Pagination lang={lang} current={page} total={totalPages} />
+    {totalPages <= 1 && <div class="list-end"></div>}
   </div>
 </Base>

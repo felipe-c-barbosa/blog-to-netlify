@@ -56,6 +56,9 @@ const pages = defineCollection({
     description: z.string().optional(),
     menu: z.string().optional(),
     menuOrder: z.number().default(99),
+    // Páginas com conteúdo gerado: "category" lista os posts de `category`; "links" renderiza src/data/links.yml
+    template: z.enum(['category', 'links']).optional(),
+    category: z.enum(['marketing', 'produto', 'business']).optional(),
     draft: z.boolean().default(false),
     image: z.string().optional(),
     redirect_from: stringList,

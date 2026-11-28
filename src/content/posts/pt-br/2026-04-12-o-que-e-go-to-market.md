@@ -1,9 +1,9 @@
 ---
-featured: true
 title: "O que é Go-to-Market: guia definitivo e frameworks para PMMs"
-author: Felipe Barbosa
 permalink: /o-que-e-go-to-market/
 categories: marketing
+author: Felipe Barbosa
+featured: true
 ---
 Você já viu um produto tecnicamente bom fracassar no mercado? Eu já. Várias vezes.
 

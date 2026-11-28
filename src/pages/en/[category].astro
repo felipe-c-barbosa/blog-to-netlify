@@ -1,0 +1,39 @@
+---
+// Páginas de categoria em inglês (/en/marketing/, /en/product/, /en/business/).
+// Em PT elas são páginas do CMS (marketing.md, produto.md, business.md) com template "category".
+import Base from '../../layouts/Base.astro';
+import CategoryList from '../../components/CategoryList.astro';
+import { categoryLabel, categoryPath, categorySlug, t } from '../../i18n/ui';
+import { getPosts } from '../../lib/content';
+
+export function getStaticPaths() {
+  return (['marketing', 'produto', 'business'] as const).map((category) => ({
+    params: { category: categorySlug.en[category] },
+    props: { category },
+  }));
+}
+const { category } = Astro.props;
+const lang = 'en';
+const s = t(lang);
+const label = categoryLabel.en[category];
+const title = s.categoryTitle.replace('{cat}', label);
+const intro = s.categoryIntro.replace('{cat}', label);
+const posts = (await getPosts(lang)).filter((p) => p.data.categories === category);
+---
+<Base
+  lang={lang}
+  title={title}
+  description={intro}
+  path={categoryPath('en', category)}
+  alternates={{ 'pt-br': categoryPath('pt-br', category), en: categoryPath('en', category) }}
+>
+  <div class="wrap">
+    <header class="article-head">
+      <h1>{title}</h1>
+      <p class="lead">{intro}</p>
+    </header>
+    <div class="article-grid no-toc">
+      <div><CategoryList lang={lang} category={category} posts={posts} /></div>
+    </div>
+  </div>
+</Base>

@@ -5,7 +5,7 @@ import { entryDate, excerpt, normalizePermalink, readingTime, type Post } from '
 export interface Props { post: Post; lang: Lang }
 const { post, lang } = Astro.props;
 const date = entryDate(post);
-const summary = post.data.description ?? excerpt(post.body);
+const summary = post.data.description ?? excerpt(post);
 ---
 <li class="post-row" data-cat={post.data.categories}>
   <a href={normalizePermalink(post.data.permalink)}>

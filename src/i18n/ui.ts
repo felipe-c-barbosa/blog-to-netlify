@@ -34,6 +34,13 @@ export const ui = {
     aboutPath: '/sobre/',
     notFoundTitle: 'Alguma coisa errada aconteceu!',
     notFoundText: 'Desculpa, a URL que era pra estar aqui sumiu. Mas não fique triste: estes são os textos mais recentes.',
+    pageLabel: 'Página',
+    pageOf: 'Página {n} de {total}',
+    pagination: 'Paginação',
+    newer: 'Mais recentes',
+    older: 'Mais antigos',
+    categoryTitle: 'Artigos sobre {cat}',
+    categoryIntro: 'Aqui você encontrará todos os meus artigos sobre {cat}.',
   },
   en: {
     skip: 'Skip to content',
@@ -62,6 +69,13 @@ export const ui = {
     aboutPath: '/en/about/',
     notFoundTitle: 'Something went wrong!',
     notFoundText: 'Sorry, the page that should be here is gone. Here are the latest posts instead.',
+    pageLabel: 'Page',
+    pageOf: 'Page {n} of {total}',
+    pagination: 'Pagination',
+    newer: 'Newer',
+    older: 'Older',
+    categoryTitle: 'Posts about {cat}',
+    categoryIntro: 'All my writing about {cat}, in English.',
   },
 } as const;
 
@@ -69,6 +83,21 @@ export const categoryLabel: Record<Lang, Record<string, string>> = {
   'pt-br': { marketing: 'Marketing', produto: 'Produto', business: 'Business' },
   en: { marketing: 'Marketing', produto: 'Product', business: 'Business' },
 };
+
+/** Slug das páginas de categoria em cada idioma (PT mantém as URLs atuais). */
+export const categorySlug: Record<Lang, Record<string, string>> = {
+  'pt-br': { marketing: 'marketing', produto: 'produto', business: 'business' },
+  en: { marketing: 'marketing', produto: 'product', business: 'business' },
+};
+export function categoryPath(lang: Lang, category: string) {
+  return `${homePath[lang]}${categorySlug[lang][category]}/`;
+}
+
+export const POSTS_PER_PAGE = 10;
+/** URL da página N da listagem (como no Jekyll: /page2/, /page3/...). */
+export function pagePath(lang: Lang, n: number) {
+  return n <= 1 ? homePath[lang] : `${homePath[lang]}page${n}/`;
+}
 
 export function t(lang: Lang) {
   return ui[lang];

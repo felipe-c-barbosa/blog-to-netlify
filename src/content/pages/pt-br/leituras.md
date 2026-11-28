@@ -1,10 +1,10 @@
 ---
-menuOrder: 2
 title: Quais os livros que tenho lido recentemente?
-redirect_from:
-    - /leituras-recomendadas/
 permalink: /leituras-recentes/
 menu: Leituras Recentes
+menuOrder: 2
+redirect_from:
+  - /leituras-recomendadas/
 ---
 
 Sempre procuro encontrar um tempo no meu dia a dia para ler um livro. Pode ser em casa, na ida e na volta do trabalho. Na hora do almoço. Enfim, gosto muito de ler e sempre tenho mais livros não lidos do que eu consigo ler em um ano. 
@@ -21,7 +21,9 @@ A lista no link acima explora todas as leituras, sem identificar uma sequência 
 
 Abaixo estão os livros que li desde 2016, ano que comecei a controlar em listas os livros que ia terminando de ler.
 
-## Livros 2022 {#livros-2022}
+<a id="livros-2022"></a>
+
+## Livros 2022
 > 17 livros lidos - 1 finalizado em 2022 - 5058 páginas lidas - 14 páginas/dia em média no ano
 
 1. Developer Marketing Does Not Exist: The Authentic Guide to Reach a Technical Audience (144 páginas)
@@ -46,7 +48,9 @@ Abaixo estão os livros que li desde 2016, ano que comecei a controlar em listas
 
 1. [Finalizado em 2022] Brand Naming: The complete guide to creating a name for your company, product, or service (227 páginas, 167 páginas lidas)
 
-## Livros 2021 {#livros-2021}
+<a id="livros-2021"></a>
+
+## Livros 2021
 > 18 livros lidos - 1 finalizado em 2021 - 1 incompleto em 2021 - 4642 páginas lidas - 12 páginas/dia em média no ano
 
 1. A Morte da Verdade (272 páginas)
@@ -76,7 +80,9 @@ Abaixo estão os livros que li desde 2016, ano que comecei a controlar em listas
 
 1. [Incompleto] Brand Naming: The complete guide to creating a name for your company, product, or service (227 páginas, 60 páginas lidas)
 
-## Livros 2020 {#livros-2020}
+<a id="livros-2020"></a>
+
+## Livros 2020
 > 20 livros lidos - 2 incompletos - 4822 páginas lidas - 13 páginas/dia em média no ano
 
 1. Product Management (460 páginas)
@@ -105,7 +111,9 @@ Abaixo estão os livros que li desde 2016, ano que comecei a controlar em listas
 1. [Incompleto] Gestão de Novos Produtos (586 páginas, 152 lidas)
 2. [Incompleto] Playing to Win: How Strategy Really Works (245 páginas, 64 lidas)
 
-## Livros 2019 {#livros-2019}
+<a id="livros-2019"></a>
+
+## Livros 2019
 > 31 livros - 7073 páginas - 19 páginas/dia em média no ano
 
 1. O Mundo Assombrado pelos Demônios: A Ciência Vista Como Uma Vela No Escuro (512 páginas)
@@ -140,7 +148,9 @@ Abaixo estão os livros que li desde 2016, ano que comecei a controlar em listas
 30. A Pirâmide Invertida: A História da Tática no Futebol (560 páginas)
 31. Value Proposition Design: Como Construir Propostas de Valor Inovadoras (288 páginas)
 
-## Livros 2018 {#livros-2018}
+<a id="livros-2018"></a>
+
+## Livros 2018
 > 21 livros - 6114 páginas - 16 páginas/dia em média no ano
 
 1. Sejamos todos Feministas (64 páginas)
@@ -165,7 +175,9 @@ Abaixo estão os livros que li desde 2016, ano que comecei a controlar em listas
 20. Muito Além da Sorte: Processos Inovadores para Entender o que os Clientes Querem (279 páginas)
 21. Product Management in Practice: A Real-World Guide to the Key Connective Role of the 21st Century (188 páginas)
 
-## Livros 2017 {#livros-2017}
+<a id="livros-2017"></a>
+
+## Livros 2017
 > 20 livros - 4799 páginas - 13 páginas/dia em média no ano
 
 1. Antifrágil (664 páginas)
@@ -189,7 +201,9 @@ Abaixo estão os livros que li desde 2016, ano que comecei a controlar em listas
 19. From Cradle to Stage: Stories from the Mothers Who Rocked and Raised Rock Stars (240 páginas)
 20. Mulheres Incríveis (128 páginas)
 
-## Livros 2016 {#livros-2016}
+<a id="livros-2016"></a>
+
+## Livros 2016
 > 22 livros - 5613 páginas - 15 páginas/dia em média no ano
 
 1. Flashboys (240 páginas)

@@ -1,0 +1,159 @@
+#!/usr/bin/env node
+// Importa o conteúdo do Jekyll (fonte de verdade até a virada) para as coleções do Astro.
+//
+// Uso: npm run migrate:content
+//
+// É idempotente: apaga e recria src/content/{posts,pages}/pt-br e src/content/medium.
+// Nunca mexe nas pastas en/ (traduções são escritas direto no Astro).
+// Rodar sempre que o main receber conteúdo novo pelo Decap atual, e uma última vez na virada.
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, rmSync, existsSync, cpSync } from 'node:fs';
+import { join, basename } from 'node:path';
+import yaml from 'js-yaml';
+
+const ROOT = new URL('../../', import.meta.url).pathname;
+const r = (...p) => join(ROOT, ...p);
+
+// ---------- Decisões registradas em migration/README.md ----------
+const FEATURED_POST = '2026-04-12-o-que-e-go-to-market.md';
+// Página do desconto PM3 reativada: o post deixa de redirecionar /desconto-curso-pm3/ para ele.
+const DROP_REDIRECTS = { '2020-08-18-pm3-curso.md': ['/desconto-curso-pm3/'] };
+
+/** Páginas da raiz do Jekyll → src/content/pages/pt-br. Chave = arquivo de origem. */
+const PAGES = {
+  'sobre.md': { menuOrder: 1 },
+  'leituras.md': { menuOrder: 2 },
+  'colaboration.md': { menuOrder: 3 },
+  'contato.md': { menuOrder: 4 },
+  'links.md': { template: 'links', body: '' },
+  'medium.md': {},
+  'marketing.md': { template: 'category', category: 'marketing', introOnly: true },
+  'produto.md': { template: 'category', category: 'produto', introOnly: true },
+  'business.md': { template: 'category', category: 'business', introOnly: true },
+  'livros-profissionais.md': {},
+  'livros-profissionais-marketing.md': {},
+  'livros-profissionais-produto.md': {},
+  'livros-profissionais-startups.md': {},
+  'desconto-curso-pm3.md': {},
+  // Hoje ocultas por redirects para /sobre/ (ver README): ficam como rascunho no CMS.
+  'portfolio.md': { draft: true },
+  'product-stars.md': { draft: true },
+  'product-marketing/vagas.md': { out: 'vagas.md', permalink: '/product-marketing/vagas.html', jobs: true },
+};
+// 404.md vira src/pages/404.astro; index.html, feed.xml e robots.txt viram rotas do Astro.
+
+// Ordem das chaves no front matter gerado (o resto vai no fim).
+const KEY_ORDER = ['title', 'permalink', 'categories', 'description', 'author', 'date', 'last_modified_at', 'featured', 'menu', 'menuOrder', 'template', 'category', 'canonical', 'image', 'draft', 'redirect_from'];
+
+function parse(file) {
+  const raw = readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  if (!m) throw new Error(`Sem front matter: ${file}`);
+  // CORE_SCHEMA mantém datas como texto (ex.: last_modified_at: 2026-08-26)
+  return { data: yaml.load(m[1], { schema: yaml.CORE_SCHEMA }) ?? {}, body: m[2] };
+}
+
+function serialize(data, body) {
+  const ordered = {};
+  for (const k of KEY_ORDER) if (data[k] !== undefined && data[k] !== null) ordered[k] = data[k];
+  for (const [k, v] of Object.entries(data)) if (!(k in ordered) && v !== undefined && v !== null) ordered[k] = v;
+  const fm = yaml.dump(ordered, { lineWidth: -1, schema: yaml.CORE_SCHEMA, quotingType: '"' }).trimEnd();
+  return `---\n${fm}\n---\n${body.replace(/^\n+/, '\n')}`;
+}
+
+const stats = { ial: 0, headingIds: 0 };
+
+/** Limpa sintaxe específica do kramdown que o Markdown do Astro não entende. */
+function cleanBody(body, file) {
+  let out = body;
+  // `## Título {#id}` → âncora explícita + título (o kramdown aceitava o id no próprio título)
+  out = out.replace(/^(#{1,6})\s+(.*?)\s*\{#([\w-]+)\}\s*$/gm, (_, hashes, text, id) => {
+    stats.headingIds++;
+    return `<a id="${id}"></a>\n\n${hashes} ${text}`;
+  });
+  // Atributos IAL: {:target="_blank"}, {:target=""_blank}, {: .classe} etc. Links externos passam a
+  // abrir em nova aba automaticamente no Astro (src/lib/html.ts).
+  out = out.replace(/\{:[^}\n]*\}/g, () => {
+    stats.ial++;
+    return '';
+  });
+  const liquid = out.match(/\{%|\{\{/);
+  if (liquid) throw new Error(`Liquid restante em ${file}: trate o caso no script antes de importar`);
+  return out;
+}
+
+function normalizePermalink(p) {
+  return p.startsWith('/') ? p : `/${p}`;
+}
+
+function resetDir(dir) {
+  if (existsSync(dir)) {
+    for (const f of readdirSync(dir)) if (f.endsWith('.md')) rmSync(join(dir, f));
+  } else mkdirSync(dir, { recursive: true });
+}
+
+// ---------- Posts ----------
+const postsOut = r('src/content/posts/pt-br');
+resetDir(postsOut);
+let posts = 0;
+for (const f of readdirSync(r('_posts')).filter((f) => f.endsWith('.md')).sort()) {
+  const { data, body } = parse(r('_posts', f));
+  delete data.layout;
+  data.permalink = normalizePermalink(String(data.permalink));
+  if (Array.isArray(data.categories)) data.categories = data.categories[0];
+  if (data['feature-img']) { data.image = data['feature-img']; delete data['feature-img']; }
+  if (f === FEATURED_POST) data.featured = true;
+  if (DROP_REDIRECTS[f] && data.redirect_from) {
+    const list = [].concat(data.redirect_from).filter((u) => !DROP_REDIRECTS[f].includes(u));
+    data.redirect_from = list.length ? list : undefined;
+  }
+  writeFileSync(join(postsOut, f), serialize(data, cleanBody(body, f)));
+  posts++;
+}
+
+// ---------- Medium ----------
+const mediumOut = r('src/content/medium');
+resetDir(mediumOut);
+let medium = 0;
+for (const f of readdirSync(r('medium')).filter((f) => f.endsWith('.md')).sort()) {
+  const { data, body } = parse(r('medium', f));
+  delete data.layout;
+  delete data.categories;
+  data.permalink = normalizePermalink(String(data.permalink));
+  writeFileSync(join(mediumOut, f), serialize(data, cleanBody(body, f)));
+  medium++;
+}
+
+// ---------- Páginas ----------
+const pagesOut = r('src/content/pages/pt-br');
+resetDir(pagesOut);
+const jobs = JSON.parse(readFileSync(r('_data/job.json'), 'utf8'));
+let pages = 0;
+for (const [src, cfg] of Object.entries(PAGES)) {
+  const { data, body: rawBody } = parse(r(src));
+  delete data.layout;
+  delete data.hide;
+  let body = rawBody;
+  if (cfg.introOnly) body = body.split(/\n<ul>/)[0].trimEnd() + '\n'; // lista agora vem do template
+  if (cfg.body !== undefined) body = cfg.body;
+  if (cfg.jobs) {
+    // Lista de vagas (_data/job.json) congelada em HTML; editável depois pelo CMS como texto da página.
+    const items = jobs
+      .map((j) => `  <li>\n    <p class="job-title"><a href="${j.url}" onclick="analytics.track('clicked-job-${j.track}')" target="_blank" rel="noopener">${j.title}</a></p>\n    <p class="job-meta">${j.location} · ${j.date}</p>\n  </li>`)
+      .join('\n');
+    body = body.replace(/\{% if site\.data\.job %\}[\s\S]*?\{% endif %\}/, `<ul class="jobs">\n${items}\n</ul>`);
+  }
+  if (cfg.permalink) data.permalink = cfg.permalink;
+  data.permalink = normalizePermalink(String(data.permalink));
+  for (const k of ['menuOrder', 'template', 'category', 'draft']) if (cfg[k] !== undefined) data[k] = cfg[k];
+  writeFileSync(join(pagesOut, cfg.out ?? basename(src)), serialize(data, cleanBody(body, src)));
+  pages++;
+}
+
+// ---------- Dados e arquivos estáticos ----------
+mkdirSync(r('src/data'), { recursive: true });
+cpSync(r('_data/links.yml'), r('src/data/links.yml'));
+for (const dir of ['images', 'files']) cpSync(r(dir), r('public', dir), { recursive: true });
+cpSync(r('llms.txt'), r('public/llms.txt'));
+
+console.log(`Importados: ${posts} posts, ${medium} artigos do Medium, ${pages} páginas.`);
+console.log(`Limpeza: ${stats.ial} atributos {:...} removidos, ${stats.headingIds} títulos com {#id} convertidos.`);

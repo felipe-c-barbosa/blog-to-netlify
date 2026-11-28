@@ -5,6 +5,7 @@ import Base from './Base.astro';
 import { site } from '../site.config';
 import type { Lang } from '../i18n/ui';
 import { absoluteUrl, metaDescription, normalizePermalink, type MediumEntry, type PageEntry } from '../lib/content';
+import { getLinks } from '../lib/links';
 
 export interface Props {
   entry: PageEntry | MediumEntry;
@@ -14,17 +15,26 @@ export interface Props {
 const { entry, lang, alternates = {} } = Astro.props;
 const d = entry.data;
 const path = normalizePermalink(d.permalink);
-const eyebrow = entry.collection === 'pages' ? entry.data.menu : undefined;
+const isPage = entry.collection === 'pages';
+const eyebrow = isPage ? entry.data.menu : undefined;
+const template = isPage ? entry.data.template : undefined;
 const isAbout = path === '/sobre/' || path === '/en/about/';
+const profile = (extra: Record<string, unknown> = {}) => ({
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  '@id': absoluteUrl(path),
+  ...extra,
+});
+const person = { '@type': 'Person', '@id': `${site.url}/#person`, name: site.author, url: `${site.url}/sobre/` };
 
-const jsonLd = isAbout
-  ? [{
-      '@context': 'https://schema.org',
-      '@type': 'ProfilePage',
-      '@id': absoluteUrl(path),
-      mainEntity: { '@type': 'Person', '@id': `${site.url}/#person`, name: site.author, url: `${site.url}/sobre/` },
-    }]
-  : [];
+let jsonLd: Record<string, unknown>[] = [];
+if (isAbout) jsonLd = [profile({ mainEntity: person })];
+if (template === 'links') {
+  // Igual ao _includes/links.html: sameAs vem dos itens marcados com `sameas: true`
+  const sameAs = getLinks().groups.flatMap((g) => g.items).filter((i) => i.sameas).map((i) => i.url);
+  jsonLd = [profile({ name: d.title, url: absoluteUrl(path), mainEntity: { ...person, sameAs } })];
+}
+const hasBody = Boolean(entry.body?.trim());
 ---
 <Base
   lang={lang}
@@ -40,12 +50,22 @@ const jsonLd = isAbout
     <header class="article-head">
       {eyebrow && <p class="eyebrow">{eyebrow}</p>}
       <h1>{d.title}</h1>
-      {d.description && <p class="lead">{d.description}</p>}
+      {d.description && template !== 'links' && <p class="lead">{d.description}</p>}
     </header>
     <div class="article-grid no-toc">
-      <article class="prose">
-        <slot />
-      </article>
+      <div>
+        {hasBody && (
+          <article class="prose">
+            <slot />
+          </article>
+        )}
+        <!-- Conteúdo gerado (lista de categoria, cards de /links) depois do texto da página -->
+        <slot name="after" />
+      </div>
     </div>
   </div>
 </Base>
+
+<style>
+  .prose + :global(*) { margin-top: 40px; }
+</style>

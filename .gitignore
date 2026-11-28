@@ -12,3 +12,5 @@ Gemfile.lock
 node_modules/
 dist/
 .astro/
+# Gerado por npm run parity
+migration/baseline/astro-urls.json

@@ -1,4 +1,7 @@
 ---
 import Home from '../../components/Home.astro';
+import { getListing } from '../../lib/listing';
+
+const { featured, totalPages, pageOf } = await getListing('en');
 ---
-<Home lang="en" />
+<Home lang="en" featured={featured} posts={pageOf(1)} page={1} totalPages={totalPages} />

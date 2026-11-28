@@ -1,8 +1,8 @@
 ---
-menuOrder: 1
 title: Quem é o Felipe Cardoso Barbosa?
 permalink: /sobre/
 menu: Sobre
+menuOrder: 1
 redirect_from:
   - /ferramentas/
   - /portfolio/
