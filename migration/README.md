@@ -112,6 +112,22 @@ Importação: `npm run migrate:content` (`migration/scripts/migrate-content.mjs`
 
 - Gists: o embed carrega CSS de `github.githubassets.com`, que é bloqueado pelo `style-src` da CSP (Fase 7).
 
+## Fase 4: paridade no ar (Deploy Preview)
+
+Testes feitos contra produção e contra o Deploy Preview do PR #41. Para isso, `felipebarbosa.me`, o preview e os hosts de tracking foram liberados na rede da sessão.
+
+- **URLs** (`migration/scripts/live-urls.mjs`):
+  - produção responde 123/123 igual ao baseline local, o que confirma que o baseline reflete o site no ar;
+  - o preview responde 123/123 como esperado (200, ou 301 para o destino certo);
+  - os 17 redirects são 301 reais (em produção, 11 são meta refresh);
+  - todas as 101 páginas HTML do preview têm `noindex`.
+- **Headers:** os de segurança são idênticos aos de produção, e `www` → apex continua. Os assets `/_astro/*` têm cache imutável.
+- **Tracking e CSP** (`migration/scripts/live-browser.cjs`): GA4, Segment (page + `links-page-click` + `clicked-desconto`) e HubSpot disparam em todas as páginas testadas. Não há violação de CSP nos embeds (tweet, gist, YouTube, LinkedIn, Slideshare, Giphy).
+- **Dois problemas que existem hoje em produção** foram corrigidos na CSP:
+  - **GA4:** o gtag envia os hits para `https://www.google.com/g/collect`, e o `connect-src` bloqueava esse destino. No teste automatizado de produção nenhum hit de GA4 saiu. `https://www.google.com` foi adicionado ao `connect-src`.
+  - **Gists:** o script (`gist.github.com`, `script-src`) e o CSS (`github.githubassets.com`, `style-src`) eram bloqueados.
+- O aviso de CSP sobre `app.netlify.com` aparece só em Deploy Previews (é a barra do Netlify) e não existe em produção.
+
 ### Redirects atuais (devem virar 301 no `_redirects`)
 
 | De | Para |
