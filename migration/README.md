@@ -57,6 +57,16 @@ Para cada URL ele registra o tipo (`page`, `redirect`, `file`), title, descripti
 
   As URLs EN terão slug próprio em inglês sob `/en/` (ex.: `/en/what-is-go-to-market/`), definido na tradução.
 
+## Fase 1: visual aprovado
+
+O protótipo está em `prototipo/prototipo-blog.html` e é a referência dos componentes da Fase 2.
+
+- Aprovados a paleta (base neutra, roxo `#3F04BF` como marca, laranja só como acento), a tipografia e a lista de posts em linhas.
+- **Corpo dos posts com serifa** (Source Serif 4). Títulos e interface em Plus Jakarta Sans.
+- **A home mantém o post em destaque.**
+- A home não tem eyebrow ("Blog · desde 2017" foi removido).
+- **Header:** o menu fica direto no header em desktop. O hambúrguer só aparece abaixo de 920px de largura (celular e tablet em pé). Entre 920 e 1100px a busca vira só ícone para tudo caber em uma linha.
+
 ### Redirects atuais (devem virar 301 no `_redirects`)
 
 | De | Para |

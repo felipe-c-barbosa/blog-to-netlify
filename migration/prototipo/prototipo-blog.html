@@ -84,7 +84,7 @@ button { font: inherit; color: inherit; }
   background: var(--brand); color: var(--bg); font-size: .78rem; font-weight: 800; letter-spacing: -.02em;
 }
 .nav { display: flex; align-items: center; gap: 4px; margin-left: auto; }
-.nav a { text-decoration: none; font-size: .9rem; font-weight: 500; color: var(--muted); padding: 8px 10px; border-radius: 8px; transition: color .15s, background .15s; }
+.nav a { white-space: nowrap; text-decoration: none; font-size: .9rem; font-weight: 500; color: var(--muted); padding: 8px 10px; border-radius: 8px; transition: color .15s, background .15s; }
 .nav a:hover { color: var(--fg); background: var(--brand-soft); }
 .nav a[aria-current="page"] { color: var(--fg); }
 .nav .nav-cta { color: var(--fg); border: 1px solid var(--line); margin-left: 6px; }
@@ -118,11 +118,15 @@ button { font: inherit; color: inherit; }
 .burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
 .mobile-menu { display: none; }
 
-@container site (max-width: 900px) {
+/* Menu direto no header em desktop; em telas médias a busca vira só ícone para caber tudo em uma linha */
+@container site (max-width: 1100px) {
+  .header-row { gap: 16px; }
+  .nav a { padding: 8px 8px; }
   .search-btn { min-width: 36px; }
   .search-btn .label span, .search-btn .kbd { display: none; }
 }
-@container site (max-width: 760px) {
+/* Hambúrguer só em celular e tablet em pé */
+@container site (max-width: 920px) {
   .header-row { gap: 8px; height: 58px; }
   .nav, .tools .lang-switch, .tools .theme-btn { display: none; }
   .tools { margin-left: auto; }
@@ -391,7 +395,6 @@ button { font: inherit; color: inherit; }
       <section data-page="home">
         <div class="wrap">
           <div class="hero">
-            <p class="eyebrow" data-i18n="heroEyebrow">Blog · desde 2017</p>
             <h1 data-i18n-html="heroTitle">Um blog sobre <em>Marketing</em>, Produto e Estratégia.</h1>
             <p data-i18n="heroSub">Textos sobre Product Marketing, Go-to-Market, posicionamento e o dia a dia de times de produto em empresas B2B e SaaS.</p>
           </div>
@@ -569,7 +572,7 @@ button { font: inherit; color: inherit; }
   var t = {
     pt: {
       navAbout: 'Sobre', navReading: 'Leituras Recentes', navCollab: 'Colaborações', navContact: 'Contato', navConsulting: 'Consultoria',
-      search: 'Buscar', theme: 'Tema', heroEyebrow: 'Blog · desde 2017',
+      search: 'Buscar', theme: 'Tema',
       heroTitle: 'Um blog sobre <em>Marketing</em>, Produto e Estratégia.',
       heroSub: 'Textos sobre Product Marketing, Go-to-Market, posicionamento e o dia a dia de times de produto em empresas B2B e SaaS.',
       featuredTag: 'Guia', featuredTitle: 'O que é Go-to-Market: guia definitivo e frameworks para PMMs',
@@ -590,7 +593,7 @@ button { font: inherit; color: inherit; }
     },
     en: {
       navAbout: 'About', navReading: 'Reading list', navCollab: 'Talks & features', navContact: 'Contact', navConsulting: 'Consulting',
-      search: 'Search', theme: 'Theme', heroEyebrow: 'Blog · since 2017',
+      search: 'Search', theme: 'Theme',
       heroTitle: 'Writing on <em>Marketing</em>, Product and Strategy.',
       heroSub: 'Notes on Product Marketing, Go-to-Market, positioning and the day-to-day of product teams at B2B and SaaS companies.',
       featuredTag: 'Guide', featuredTitle: 'What is Go-to-Market: the definitive guide and frameworks for PMMs',
