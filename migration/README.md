@@ -154,6 +154,22 @@ Testes feitos contra produção e contra o Deploy Preview do PR #41. Para isso, 
 - **Verificado:** 124 páginas no build, hreflang PT↔EN em cada par, sitemap com 84 alternates, `/en/feed.xml` com os 14 posts, 0 links internos quebrados, paridade do PT intacta.
 - **Automação de tradução** (GitHub Action com a API do Claude): decidido não fazer agora. Fica para depois da virada.
 
+## Fase 7: busca e polimento
+
+- **Busca:** Pagefind 1.6.0. O índice é gerado no build (`astro build && pagefind --site dist`), um por idioma, com 94 páginas em PT e 17 em EN. Entram título, categoria, data e texto de posts, páginas e artigos do Medium; ficam fora listas, menus, rodapé, bloco do autor e índice lateral.
+  - **Uso:** ⌘K / Ctrl+K ou `/` abre, as setas movem o foco entre os resultados, Enter abre o resultado e Esc fecha.
+  - **Tracking:** eventos `search_open` e `search_result_click` no Segment.
+  - **Corrigido no caminho:** o Pagefind passou a ser carregado uma única vez. Em conexões lentas a busca final era anulada (visto no Deploy Preview).
+- **Lighthouse (mobile, Deploy Preview):**
+  - **Performance:** 92–94, com LCP de 1,6–1,8 s e CLS ≈ 0.
+  - **Acessibilidade e SEO:** acessibilidade 98–100 antes das correções abaixo, e SEO 100 no build local (o preview tem `noindex` de propósito).
+  - **Ponto de atenção:** o que segura a performance abaixo de 95 é o tempo de bloqueio (TBT 250–320 ms), sobretudo do gtag/GA4 (~370 ms de JS) e do Segment (~200 ms). Esses scripts foram mantidos intactos de propósito.
+- **Acessibilidade:** axe-core (WCAG 2 A/AA + boas práticas) sem violações nos temas claro e escuro, inclusive com a busca aberta. Nenhuma página tem salto de nível de título.
+  - **Footer:** os `<h4>` têm `aria-level="2"`, com visual e classes iguais aos da Consultoria.
+  - **Listagens e 404:** ganharam um `<h2>` só para leitores de tela.
+  - **Post de GTM:** o texto pulava de `##` para `####` e foi corrigido em PT (pelo script de importação) e em EN.
+- **Revisão visual:** tabelas (ex.: GTM Canvas) legíveis no celular, embeds e páginas com tema escuro conferidos, sem rolagem horizontal.
+
 ### Para a virada (Fase 8)
 
 - Apagar os arquivos do Jekyll na raiz, inclusive o `admin/` antigo: no `astro dev` o Vite serve `admin/config.yml` da raiz no lugar do gerado.

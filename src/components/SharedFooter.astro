@@ -2,7 +2,8 @@
 // Shared Footer — Felipe Barbosa
 // Fonte canônica do footer compartilhado com https://consultoria.felipebarbosa.me
 // (antes em _includes/shared-footer.html). Mesma estrutura, mesmas classes sf-* e mesmo CSS;
-// só os textos mudam quando a página está em inglês.
+// só os textos mudam quando a página está em inglês. Os <h4> das colunas têm aria-level="2" para
+// leitores de tela não verem um salto de nível depois do conteúdo (visual e classes iguais à Consultoria).
 import type { Lang } from '../i18n/ui';
 
 export interface Props { lang: Lang }
@@ -148,7 +149,7 @@ const text = {
       </div>
 
       <div class="sf-col">
-        <h4>Blog</h4>
+        <h4 aria-level="2">Blog</h4>
         <ul class="sf-links">
           <li><a href="https://felipebarbosa.me/marketing/">Marketing</a></li>
           <li><a href="https://felipebarbosa.me/produto/">{text.product}</a></li>
@@ -159,7 +160,7 @@ const text = {
       </div>
 
       <div class="sf-col">
-        <h4>{text.consulting}</h4>
+        <h4 aria-level="2">{text.consulting}</h4>
         <ul class="sf-links">
           <li><a href="https://consultoria.felipebarbosa.me/#servicos">{text.services}</a></li>
           <li><a href="https://consultoria.felipebarbosa.me/#mentoria">{text.mentoring}</a></li>
@@ -170,7 +171,7 @@ const text = {
       </div>
 
       <div class="sf-col">
-        <h4>{text.contact}</h4>
+        <h4 aria-level="2">{text.contact}</h4>
         <ul class="sf-links">
           <li>felipe [at] felipebarbosa.me</li>
           <li><a href="https://www.linkedin.com/in/felipecardosobarbosa/" target="_blank" rel="noopener">LinkedIn</a></li>

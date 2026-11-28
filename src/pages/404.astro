@@ -15,6 +15,7 @@ const posts = (await getPosts(lang)).slice(0, 5);
       <h1>{s.notFoundTitle}</h1>
       <p class="lead">{s.notFoundText}</p>
     </header>
+    <h2 class="sr-only">{s.allPosts}</h2>
     <ul class="posts">{posts.map((post) => <PostRow post={post} lang={lang} />)}</ul>
     <div class="list-end"></div>
   </div>

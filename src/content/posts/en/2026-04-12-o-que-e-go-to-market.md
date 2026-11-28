@@ -174,19 +174,19 @@ PMM has historically been the hardest marketing function to measure. That is no 
 
 The metrics fall into three layers:
 
-#### Launch metrics (short term)
+### Launch metrics (short term)
 
 * Pipeline coverage generated in the first cycle after launch
 * Qualification speed: is the ICP coming in, or is the channel bringing noise?
 * Win rate on the first deals in the new segment or product
 
-#### Enablement metrics (process indicators)
+### Enablement metrics (process indicators)
 
 * % of reps who completed the GTM training
 * Use of battle cards and sales enablement materials
 * Quality of demo calls, through call reviews with criteria defined by the PMM
 
-#### Long-term metrics (positioning impact)
+### Long-term metrics (positioning impact)
 
 * Share of voice in category research: when customers search for a solution, do you show up?
 * NPS by ICP: are customers in the ideal profile more satisfied than the rest?

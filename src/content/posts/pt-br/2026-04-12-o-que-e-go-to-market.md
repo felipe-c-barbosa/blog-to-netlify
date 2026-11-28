@@ -174,19 +174,19 @@ PMM é historicamente a função mais difícil de medir em marketing. Mas isso n
 
 As métricas se dividem em três camadas:
 
-#### Métricas de lançamento (curto prazo)
+### Métricas de lançamento (curto prazo)
 
 * Cobertura de pipeline gerado no primeiro ciclo após o lançamento
 * Velocidade de qualificação: o ICP está entrando ou o canal está trazendo ruído?
 * Win rate nos primeiros deals do novo segmento ou produto
 
-#### Métricas de habilitação (indicadores de processo)
+### Métricas de habilitação (indicadores de processo)
 
 * % de vendedores que passaram pelo treinamento do GTM
 * Uso de battle cards e materiais de sales enablement
 * Qualidade das demo calls, via call review com critérios definidos pelo PMM
 
-#### Métricas de longo prazo (impacto do posicionamento)
+### Métricas de longo prazo (impacto do posicionamento)
 
 * Share of voice em pesquisas de categoria: quando clientes pesquisam por solução, você aparece?
 * NPS segmentado por ICP: clientes no perfil ideal estão mais satisfeitos que o restante?

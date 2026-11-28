@@ -59,7 +59,7 @@ const isFirst = page === 1;
     )}
 
     <div class="list-head">
-      {isFirst ? <h2>{s.allPosts}</h2> : <span></span>}
+      <h2 class:list={{ 'sr-only': !isFirst }}>{s.allPosts}</h2>
       <CategoryChips lang={lang} active="all" />
     </div>
     {posts.length ? (

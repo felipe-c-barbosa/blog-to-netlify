@@ -18,7 +18,7 @@ const FEATURED_POST = '2026-04-12-o-que-e-go-to-market.md';
 // Página do desconto PM3 reativada: o post deixa de redirecionar /desconto-curso-pm3/ para ele.
 const DROP_REDIRECTS = { '2020-08-18-pm3-curso.md': ['/desconto-curso-pm3/'] };
 
-// Links que já estão quebrados no site Jekyll, corrigidos só na versão migrada (ver README, Fase 4).
+// Correções feitas só na versão migrada: links já quebrados no Jekyll (README, Fase 4) e ordem de títulos (Fase 7).
 // Cada `from` precisa existir no arquivo de origem: se o texto mudar no main, o script avisa.
 const MEDIUM_GONE = [
   'lead-nurturing-o-que-é-de-onde-vem-do-que-se-alimenta',
@@ -30,6 +30,12 @@ const MEDIUM_GONE = [
 const ROI_MEDIUM = 'https://felipecbarbosa.medium.com/how-will-marketing-automation-help-boost-your-roi-a67518e53b1a';
 const LINK_FIXES = {
   '_posts/2023-02-08-chatgpt-gtm.md': [['(/produto.md)', '(/produto/)']],
+  // Acessibilidade (ordem dos títulos): o texto pulava de ## para ####
+  '_posts/2026-04-12-o-que-e-go-to-market.md': [
+    ['#### Métricas de lançamento', '### Métricas de lançamento'],
+    ['#### Métricas de habilitação', '### Métricas de habilitação'],
+    ['#### Métricas de longo prazo', '### Métricas de longo prazo'],
+  ],
   '_posts/2020-07-09-usando-jtbd-plg.md': [['https://www.felipebarbosa.me/produto-led-growth-estrategia-operacoes-tatica/', '/product-led-growth-estrategia-operacoes-tatica/']],
   '_posts/2020-10-28-automacao-marketing-101.md': [['(/medium/how-will-marketing-automation-help-boost-your-roi/)', `(${ROI_MEDIUM})`]],
   '_data/links.yml': [['url: "/product-marketing/vagas/"', 'url: "/product-marketing/vagas.html"']],
