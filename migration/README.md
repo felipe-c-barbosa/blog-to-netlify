@@ -28,6 +28,35 @@ Para cada URL ele registra o tipo (`page`, `redirect`, `file`), title, descripti
 5. **Não há página sem meta description** no build atual (o fallback para o excerpt funciona). O Astro precisa manter o mesmo fallback.
 6. O Jekyll publica `netlify.toml` e `redirects.json` dentro do `_site`, o que é inofensivo e não precisa ser reproduzido.
 
+## Decisões tomadas
+
+- **`/desconto-curso-pm3/` será reativada** (decisão do Felipe). No Astro, o `redirect_from: /desconto-curso-pm3/` sai do post `2020-08-18-pm3-curso.md` e a página `desconto-curso-pm3.md` volta a ser publicada, com os `analytics.track` funcionando.
+- `/portfolio/` e `/product-stars-materiais/` continuam como 301 para `/sobre/`. As páginas ficam no CMS como rascunho (`draft: true`).
+- **Escopo EN no lançamento**, escolhido por tema por falta de dados de tráfego. Os critérios: temas atemporais de PMM/posicionamento/GTM/PLG com público global, posts de referência e exclusão de conteúdo muito ligado ao contexto brasileiro ou datado.
+
+  **Páginas:** `/sobre/`, `/links/`, `/contato/`
+
+  **Posts (14):**
+
+  | # | URL PT | Tema |
+  |---|---|---|
+  | 1 | `/o-que-e-go-to-market/` | GTM: guia e frameworks |
+  | 2 | `/positioning-statement-o-que-e-como-escrever/` | Positioning statement |
+  | 3 | `/essencia-estrategica-posicionamento/` | Posicionamento estratégico |
+  | 4 | `/ia-product-marketing-guia-pmm/` | IA para PMMs |
+  | 5 | `/definicao-produto-marketing/` | O que é um produto (literatura de marketing) |
+  | 6 | `/duvidas-comuns-product-marketing/` | Dúvidas comuns sobre PMM |
+  | 7 | `/repensando-area-papel-pmm/` | O papel da pessoa PMM |
+  | 8 | `/product-marketing-empresas-b2b-b2c/` | PMM em B2B vs B2C |
+  | 9 | `/visao-marketing-desenvolvimento-produtos/` | Marketing no desenvolvimento de produtos |
+  | 10 | `/jobs-to-be-done-product-marketing/` | JTBD em Product Marketing |
+  | 11 | `/desmistificando-product-led-growth/` | Product-Led Growth |
+  | 12 | `/lancamento-de-novidades-produto/` | Processo de lançamentos |
+  | 13 | `/naming-marcas-produtos/` | Naming de marcas e produtos |
+  | 14 | `/developer-marketing/` | Developer Marketing |
+
+  As URLs EN terão slug próprio em inglês sob `/en/` (ex.: `/en/what-is-go-to-market/`), definido na tradução.
+
 ### Redirects atuais (devem virar 301 no `_redirects`)
 
 | De | Para |
@@ -36,5 +65,5 @@ Para cada URL ele registra o tipo (`page`, `redirect`, `file`), title, descripti
 | `/leituras-recomendadas/` | `/leituras-recentes/` |
 | `/linktree/`, `/social/` | `/links/` |
 | `/ferramentas/`, `/portfolio/`, `/product-stars-materiais/` | `/sobre/` |
-| `/desconto-curso-pm3/` | `/curso-pm3-review/` |
+| ~~`/desconto-curso-pm3/`~~ | ~~`/curso-pm3-review/`~~ (removido: página reativada) |
 | `/product-marketing/vagas-html.html` | `/product-marketing/vagas.html` |
