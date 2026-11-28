@@ -1,4 +1,4 @@
-// Dados do site que hoje vivem em _config.yml (theme_settings). Na Fase 5 viram editáveis no Decap.
+// Dados fixos do site (antes em _config.yml). Os textos editáveis pelo CMS ficam em src/data/site.yml (src/lib/settings.ts).
 export const site = {
   url: 'https://felipebarbosa.me',
   title: 'Felipe Barbosa',
@@ -7,10 +7,6 @@ export const site = {
   homeTitle: {
     'pt-br': 'Felipe Barbosa - Marketing, Produto e Estratégia de Negócios.',
     en: 'Felipe Barbosa - Marketing, Product and Business Strategy.',
-  },
-  description: {
-    'pt-br': 'Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.',
-    en: 'A blog about Marketing, Product and Business Strategy.',
   },
   image: 'https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png',
   logo: 'https://res.cloudinary.com/felipe-barbosa/image/upload/v1677279984/Brand%20Assets/felipe_barbosa-logo-icon-alternative.png',

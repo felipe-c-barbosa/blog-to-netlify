@@ -1,5 +1,6 @@
 ---
 import Base from './Base.astro';
+import { texts } from '../lib/settings';
 import { site } from '../site.config';
 import { categoryLabel, formatDate, homePath, t, type Lang } from '../i18n/ui';
 import { absoluteUrl, entryDate, metaDescription, normalizePermalink, readingTime, xmlDate, type Post } from '../lib/content';
@@ -109,7 +110,7 @@ const breadcrumb = {
             <img class="avatar" src={site.logo} alt="" width="40" height="40" />
             <div>
               <strong>{d.author}</strong>
-              <p>{s.authorBio}</p>
+              <p>{texts(lang).author_bio}</p>
               <p><a href={s.aboutPath}>{s.authorMore}</a></p>
             </div>
           </div>

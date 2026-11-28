@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Administrador | Felipe Barbosa</title>
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  </head>
+  <body>
+    <!-- Versão fixa (não "^3"): atualizar de propósito, testando num Deploy Preview. Config em /admin/config.yml. -->
+    <script src="https://unpkg.com/decap-cms@3.17.3/dist/decap-cms.js"></script>
+    <script>
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on("init", function (user) {
+          if (!user) {
+            window.netlifyIdentity.on("login", function () {
+              document.location.href = "/admin/";
+            });
+          }
+        });
+      }
+
+      // Preview com o mesmo CSS do site (título, linha fina e corpo do texto como na página publicada)
+      var Preview = createClass({
+        render: function () {
+          var data = this.props.entry.get("data");
+          var description = data.get("description");
+          return h("div", { className: "wrap" },
+            h("header", { className: "article-head" },
+              h("h1", {}, data.get("title") || ""),
+              description ? h("p", { className: "lead" }, description) : null
+            ),
+            h("article", { className: "prose" }, this.props.widgetFor("body"))
+          );
+        }
+      });
+      CMS.registerPreviewStyle("/admin/preview.css");
+      ["posts", "pages", "medium"].forEach(function (name) { CMS.registerPreviewTemplate(name, Preview); });
+    </script>
+  </body>
+</html>

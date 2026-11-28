@@ -128,6 +128,29 @@ Testes feitos contra produção e contra o Deploy Preview do PR #41. Para isso, 
   - **Gists:** o script (`gist.github.com`, `script-src`) e o CSS (`github.githubassets.com`, `style-src`) eram bloqueados.
 - O aviso de CSP sobre `app.netlify.com` aparece só em Deploy Previews (é a barra do Netlify) e não existe em produção.
 
+## Fase 5: DecapCMS
+
+- O `/admin/` agora vem de `public/admin/index.html`, com o Decap **fixado em 3.17.3**. A configuração é gerada no build por `src/pages/admin/config.yml.ts`.
+- **Branch do CMS:** vem do Netlify (`HEAD`/`BRANCH`). Em produção é o `main`; num Deploy Preview é o branch do PR. Testar o CMS num preview nunca grava no site no ar.
+- Git Gateway, Netlify Identity e `editorial_workflow` continuam iguais (branches `cms/posts/{slug}`).
+- **i18n `multiple_folders`:** cada post e página tem a aba PT à esquerda e a EN à direita. O Decap sempre grava o arquivo EN, mesmo sem tradução (com `title` vazio e campos `null`). O Astro trata isso: uma versão EN sem título/permalink é considerada "não traduzida" e fica fora do site, enquanto em PT os dois campos são obrigatórios (erro de build). Valores `null` viram "vazio" no schema.
+- **Coleções:**
+  - **Posts:** todos os campos atuais, mais Destaque na home, Imagem de capa, Rascunho, Canonical e Redirect From.
+  - **Páginas:** agora numa pasta, então dá para **criar páginas novas**. Têm Menu, Ordem no menu, Modelo (texto, lista de categoria, cards de links), Categoria, Rascunho e Redirect From.
+  - **Medium (arquivo).**
+  - **Configurações:** textos da home, descrição do site e bio do autor em PT/EN (`src/data/site.yml`), Links PT (`src/data/links.yml`) e Links EN (`src/data/links.en.yml`).
+- **Preview:** usa o CSS do site (`/admin/preview.css`), com título, linha fina e corpo do texto como na página publicada.
+- **Testado com o Decap rodando de verdade** (decap-server local, numa cópia descartável do repositório):
+  - as coleções listam 69 posts, 17 páginas e 10 artigos do Medium;
+  - criar um post só em PT gravou `posts/pt-br/AAAA-MM-DD-slug.md` e um `posts/en/...` vazio, e o build passou com o post no ar e sem versão EN;
+  - editar a Sobre manteve `menuOrder`, `redirect_from` e o texto;
+  - salvar posts e páginas com tweet, iframes e `onclick` (PM3) manteve o texto idêntico.
+
+### Para a virada (Fase 8)
+
+- Apagar os arquivos do Jekyll na raiz, inclusive o `admin/` antigo: no `astro dev` o Vite serve `admin/config.yml` da raiz no lugar do gerado.
+- Avisar o fluxo do Marketing Brain / `revisor-anti-ia`: os posts passam a ir para `src/content/posts/pt-br/` (o `CONTENT_ENGINE.md` já está atualizado).
+
 ### Redirects atuais (devem virar 301 no `_redirects`)
 
 | De | Para |

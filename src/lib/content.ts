@@ -1,9 +1,12 @@
+import { texts } from './settings';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { site } from '../site.config';
 import { defaultLang, languages, type Lang } from '../i18n/ui';
 
-export type Post = CollectionEntry<'posts'>;
-export type PageEntry = CollectionEntry<'pages'>;
+type Required<E extends { data: object }> = E & { data: E['data'] & { title: string; permalink: string } };
+/** Post/página com título e permalink (versões sem tradução ficam de fora das listas). */
+export type Post = Required<CollectionEntry<'posts'>>;
+export type PageEntry = Required<CollectionEntry<'pages'>>;
 export type MediumEntry = CollectionEntry<'medium'>;
 type Localized = Post | PageEntry;
 
@@ -59,13 +62,24 @@ export function absoluteUrl(path: string) {
 
 const byDateDesc = (a: Post, b: Post) => entryDate(b).getTime() - entryDate(a).getTime();
 
-export async function getPosts(lang: Lang) {
-  const all = await getCollection('posts', (p) => langOf(p) === lang && (showDrafts || !p.data.draft));
+/**
+ * Versão publicável: tem título e permalink. No idioma padrão isso é obrigatório (erro de build);
+ * em EN, um arquivo sem título/permalink é um post ainda não traduzido e fica de fora.
+ */
+function isPublishable<E extends CollectionEntry<'posts'> | CollectionEntry<'pages'>>(entry: E): entry is E & Required<E> {
+  if (entry.data.draft && !showDrafts) return false;
+  const ok = Boolean(entry.data.title && entry.data.permalink);
+  if (!ok && langOf(entry) === defaultLang) throw new Error(`${entry.collection}/${entry.id}: "title" e "permalink" são obrigatórios em português`);
+  return ok;
+}
+
+export async function getPosts(lang: Lang): Promise<Post[]> {
+  const all = (await getCollection('posts')).filter((p) => langOf(p) === lang && isPublishable(p)) as Post[];
   return all.sort(byDateDesc);
 }
 
-export async function getPages(lang: Lang) {
-  return getCollection('pages', (p) => langOf(p) === lang && (showDrafts || !p.data.draft));
+export async function getPages(lang: Lang): Promise<PageEntry[]> {
+  return (await getCollection('pages')).filter((p) => langOf(p) === lang && isPublishable(p)) as PageEntry[];
 }
 
 /** Itens do menu do header: páginas com `menu`, na ordem de `menuOrder`. */
@@ -80,11 +94,8 @@ export async function getMenu(lang: Lang) {
 /** Versões do mesmo conteúdo em cada idioma, para hreflang e para o seletor PT/EN. */
 export async function getAlternates(entry: Localized): Promise<Partial<Record<Lang, string>>> {
   const key = translationKey(entry);
-  const siblings =
-    entry.collection === 'posts'
-      ? await getCollection('posts', (p) => translationKey(p) === key && (showDrafts || !p.data.draft))
-      : await getCollection('pages', (p) => translationKey(p) === key && (showDrafts || !p.data.draft));
-  return Object.fromEntries(siblings.map((s) => [langOf(s), normalizePermalink(s.data.permalink)]));
+  const siblings = (await getCollection(entry.collection)).filter((p) => translationKey(p) === key && isPublishable(p));
+  return Object.fromEntries(siblings.map((s) => [langOf(s), normalizePermalink(s.data.permalink as string)]));
 }
 
 const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', '#39': "'" };
@@ -114,7 +125,7 @@ export function truncate(text: string, max = 160) {
 export function metaDescription(entry: Post | PageEntry | MediumEntry, lang: Lang) {
   if (entry.data.description) return entry.data.description.replace(/\s+/g, ' ').trim();
   if (entry.collection === 'posts') return truncate(excerpt(entry));
-  return site.description[lang];
+  return texts(lang).description;
 }
 
 /** Tempo de leitura como no post.html: palavras / 265, mínimo 1. */

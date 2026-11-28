@@ -1,5 +1,6 @@
 ---
 // Home e páginas /pageN/ da listagem (paginação do Jekyll: /page2/, /page3/...).
+import { emphasis, texts } from '../lib/settings';
 import Base from '../layouts/Base.astro';
 import PostRow from './PostRow.astro';
 import CategoryChips from './CategoryChips.astro';
@@ -22,15 +23,15 @@ const isFirst = page === 1;
 <Base
   lang={lang}
   title={isFirst ? undefined : `${s.pageLabel} ${page}`}
-  description={site.description[lang]}
+  description={texts(lang).description}
   path={pagePath(lang, page)}
   alternates={isFirst ? { 'pt-br': homePath['pt-br'], en: homePath.en } : {}}
 >
   <div class="wrap">
     {isFirst ? (
       <div class="hero">
-        <h1 set:html={s.heroTitle} />
-        <p>{s.heroSub}</p>
+        <h1 set:html={emphasis(texts(lang).hero_title)} />
+        <p>{texts(lang).hero_subtitle}</p>
       </div>
     ) : (
       <header class="article-head">

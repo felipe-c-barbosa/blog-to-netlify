@@ -31,7 +31,7 @@ let jsonLd: Record<string, unknown>[] = [];
 if (isAbout) jsonLd = [profile({ mainEntity: person })];
 if (template === 'links') {
   // Igual ao _includes/links.html: sameAs vem dos itens marcados com `sameas: true`
-  const sameAs = getLinks().groups.flatMap((g) => g.items).filter((i) => i.sameas).map((i) => i.url);
+  const sameAs = getLinks(lang).groups.flatMap((g) => g.items).filter((i) => i.sameas).map((i) => i.url);
   jsonLd = [profile({ name: d.title, url: absoluteUrl(path), mainEntity: { ...person, sameAs } })];
 }
 const hasBody = Boolean(entry.body?.trim());

@@ -1,3 +1,4 @@
+import { texts } from './settings';
 import { site } from '../site.config';
 import { homePath, type Lang } from '../i18n/ui';
 import { absoluteUrl, entryDate, getPosts } from './content';
@@ -28,7 +29,7 @@ export async function rss(lang: Lang) {
     <title>${esc(site.title)}</title>
     <atom:link href="${self}" rel="self" type="application/rss+xml"/>
     <link>${absoluteUrl(homePath[lang])}</link>
-    <description>${esc(site.description[lang])}</description>
+    <description>${esc(texts(lang).description)}</description>
     <language>${lang === 'en' ? 'en' : 'pt-BR'}</language>
     <pubDate>${rfc822(new Date())}</pubDate>${items}
   </channel>

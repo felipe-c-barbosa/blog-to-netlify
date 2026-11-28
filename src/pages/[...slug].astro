@@ -55,6 +55,6 @@ if (template === 'category' && category) alternates = { 'pt-br': categoryPath('p
   <PageLayout entry={item.entry} lang={lang} alternates={alternates}>
     <Fragment set:html={html} />
     {template === 'category' && category && <CategoryList slot="after" lang={lang} category={category} posts={categoryPosts} />}
-    {template === 'links' && <LinksList slot="after" />}
+    {template === 'links' && <LinksList slot="after" lang={lang} />}
   </PageLayout>
 )}

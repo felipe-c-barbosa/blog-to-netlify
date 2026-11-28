@@ -2,8 +2,10 @@
 // Página /links: porte de _includes/links.html (mesmos cards, ícones e eventos de clique).
 import { getLinks } from '../lib/links';
 import { defaultLinkIcon, linkIcons } from '../lib/link-icons';
+import type { Lang } from '../i18n/ui';
 
-const links = getLinks();
+export interface Props { lang: Lang }
+const links = getLinks(Astro.props.lang);
 const isExternal = (url: string) => url.includes('://') || url.startsWith('mailto:');
 ---
 <div class="links-page">
