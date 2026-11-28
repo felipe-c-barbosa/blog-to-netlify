@@ -1,0 +1,63 @@
+---
+import Base from '../layouts/Base.astro';
+import PostRow from './PostRow.astro';
+import { categoryLabel, formatDate, homePath, t, type Lang } from '../i18n/ui';
+import { site } from '../site.config';
+import { entryDate, excerpt, getPosts, normalizePermalink, readingTime } from '../lib/content';
+
+export interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang);
+const posts = await getPosts(lang);
+// Destaque: o post marcado como `featured` mais recente; se nenhum estiver marcado, o mais recente.
+const featured = posts.find((p) => p.data.featured) ?? posts[0];
+const list = posts.filter((p) => p !== featured).slice(0, 10); // paginação /pageN/ entra na Fase 3
+const categoryBase = lang === 'en' ? '/en/' : '/';
+---
+<Base
+  lang={lang}
+  description={site.description[lang]}
+  path={homePath[lang]}
+  alternates={{ 'pt-br': homePath['pt-br'], en: homePath.en }}
+>
+  <div class="wrap">
+    <div class="hero">
+      <h1 set:html={s.heroTitle} />
+      <p>{s.heroSub}</p>
+    </div>
+
+    {featured && (
+      <a class="featured" href={normalizePermalink(featured.data.permalink)}>
+        <div class="featured-art" aria-hidden="true">
+          {featured.data.image ? <img src={featured.data.image} alt="" loading="eager" /> : <div class="grid-lines"></div>}
+        </div>
+        <div class="featured-body">
+          <div class="meta"><span class="cat">{categoryLabel[lang][featured.data.categories]}</span></div>
+          <h2>{featured.data.title}</h2>
+          <p>{featured.data.description ?? excerpt(featured.body)}</p>
+          <div class="meta">
+            <time datetime={entryDate(featured).toISOString().slice(0, 10)}>{formatDate(entryDate(featured), lang)}</time>
+            <span class="dot"></span>
+            <span>{readingTime(featured.body).minutes} {s.minRead}</span>
+          </div>
+        </div>
+      </a>
+    )}
+
+    <div class="list-head">
+      <h2>{s.allPosts}</h2>
+      <nav class="chips" aria-label={s.filterAria}>
+        <a class="chip" href={homePath[lang]} aria-current="page">{s.all}</a>
+        {(['marketing', 'produto', 'business'] as const).map((c) => (
+          <a class="chip" href={`${categoryBase}${c}/`}>{categoryLabel[lang][c]}</a>
+        ))}
+      </nav>
+    </div>
+    {list.length ? (
+      <ul class="posts">{list.map((post) => <PostRow post={post} lang={lang} />)}</ul>
+    ) : (
+      <p class="empty">{s.empty}</p>
+    )}
+    <div class="list-end"></div>
+  </div>
+</Base>

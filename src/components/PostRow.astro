@@ -1,0 +1,22 @@
+---
+import { categoryLabel, formatDate, t, type Lang } from '../i18n/ui';
+import { entryDate, excerpt, normalizePermalink, readingTime, type Post } from '../lib/content';
+
+export interface Props { post: Post; lang: Lang }
+const { post, lang } = Astro.props;
+const date = entryDate(post);
+const summary = post.data.description ?? excerpt(post.body);
+---
+<li class="post-row" data-cat={post.data.categories}>
+  <a href={normalizePermalink(post.data.permalink)}>
+    <time datetime={date.toISOString().slice(0, 10)}>{formatDate(date, lang)}</time>
+    <div>
+      <h3>{post.data.title}</h3>
+      <p>{summary}</p>
+    </div>
+    <div class="side">
+      <span class="cat">{categoryLabel[lang][post.data.categories]}</span>
+      <span class="min">{readingTime(post.body).minutes} {t(lang).minRead}</span>
+    </div>
+  </a>
+</li>

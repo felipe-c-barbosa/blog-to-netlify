@@ -1,0 +1,51 @@
+---
+// Modelo de página (layout: page no Jekyll): sem data, sem tempo de leitura e sem navegação entre posts.
+// Também usado pelos artigos antigos do Medium, que no Jekyll já usavam layout: page.
+import Base from './Base.astro';
+import { site } from '../site.config';
+import type { Lang } from '../i18n/ui';
+import { absoluteUrl, metaDescription, normalizePermalink, type MediumEntry, type PageEntry } from '../lib/content';
+
+export interface Props {
+  entry: PageEntry | MediumEntry;
+  lang: Lang;
+  alternates?: Partial<Record<Lang, string>>;
+}
+const { entry, lang, alternates = {} } = Astro.props;
+const d = entry.data;
+const path = normalizePermalink(d.permalink);
+const eyebrow = entry.collection === 'pages' ? entry.data.menu : undefined;
+const isAbout = path === '/sobre/' || path === '/en/about/';
+
+const jsonLd = isAbout
+  ? [{
+      '@context': 'https://schema.org',
+      '@type': 'ProfilePage',
+      '@id': absoluteUrl(path),
+      mainEntity: { '@type': 'Person', '@id': `${site.url}/#person`, name: site.author, url: `${site.url}/sobre/` },
+    }]
+  : [];
+---
+<Base
+  lang={lang}
+  title={d.title}
+  description={metaDescription(entry, lang)}
+  path={path}
+  canonical={'canonical' in d ? d.canonical : undefined}
+  image={'image' in d ? d.image : undefined}
+  alternates={alternates}
+  jsonLd={jsonLd}
+>
+  <div class="wrap">
+    <header class="article-head">
+      {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+      <h1>{d.title}</h1>
+      {d.description && <p class="lead">{d.description}</p>}
+    </header>
+    <div class="article-grid no-toc">
+      <article class="prose">
+        <slot />
+      </article>
+    </div>
+  </div>
+</Base>

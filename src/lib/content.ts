@@ -1,0 +1,129 @@
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { site } from '../site.config';
+import { defaultLang, languages, type Lang } from '../i18n/ui';
+
+export type Post = CollectionEntry<'posts'>;
+export type PageEntry = CollectionEntry<'pages'>;
+export type MediumEntry = CollectionEntry<'medium'>;
+type Localized = Post | PageEntry;
+
+const showDrafts = import.meta.env.DEV;
+
+/** Idioma pela pasta: posts/pt-br/... ou posts/en/... (Medium só existe em PT). */
+export function langOf(entry: { id: string; collection: string }): Lang {
+  if (entry.collection === 'medium') return defaultLang;
+  const first = entry.id.split('/')[0] as Lang;
+  return languages.includes(first) ? first : defaultLang;
+}
+
+/** Nome do arquivo sem a pasta do idioma: é a chave que liga PT e EN. */
+export function translationKey(entry: { id: string }) {
+  return entry.id.split('/').slice(1).join('/') || entry.id;
+}
+
+/** Data do post: campo `date` ou, como no Jekyll, o prefixo AAAA-MM-DD do nome do arquivo. */
+export function entryDate(entry: Post | MediumEntry): Date {
+  if (entry.data.date) return entry.data.date;
+  const m = entry.id.match(/(\d{4})-(\d{2})-(\d{2})/);
+  if (!m) throw new Error(`Sem data em ${entry.id}: adicione "date" no front matter`);
+  return new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
+}
+
+/** Data no formato do Jekyll (date_to_xmlschema): 2026-04-12T00:00:00+00:00 */
+export function xmlDate(d: Date) {
+  return d.toISOString().replace(/\.\d{3}Z$/, '+00:00');
+}
+
+/** Permalink sempre com "/" inicial (um post antigo tinha "drops-reativando-substack"). */
+export function normalizePermalink(p: string) {
+  return p.startsWith('/') ? p : `/${p}`;
+}
+
+/**
+ * Parâmetro da rota [...slug] para um permalink, reproduzindo os arquivos que o Jekyll gera:
+ *   /sobre/                  → "sobre"          → sobre/index.html
+ *   /drops-reativando-substack → "drops-reativando-substack.html" → arquivo .html
+ *   /404.html                → "404.html"
+ */
+export function routeSlug(permalink: string): string | undefined {
+  const p = normalizePermalink(permalink);
+  if (p === '/') return undefined;
+  const trimmed = p.replace(/^\/+/, '');
+  if (trimmed.endsWith('/')) return trimmed.replace(/\/+$/, '');
+  return trimmed.endsWith('.html') ? trimmed : `${trimmed}.html`;
+}
+
+export function absoluteUrl(path: string) {
+  return new URL(normalizePermalink(path), site.url).href;
+}
+
+const byDateDesc = (a: Post, b: Post) => entryDate(b).getTime() - entryDate(a).getTime();
+
+export async function getPosts(lang: Lang) {
+  const all = await getCollection('posts', (p) => langOf(p) === lang && (showDrafts || !p.data.draft));
+  return all.sort(byDateDesc);
+}
+
+export async function getPages(lang: Lang) {
+  return getCollection('pages', (p) => langOf(p) === lang && (showDrafts || !p.data.draft));
+}
+
+/** Itens do menu do header: páginas com `menu`, na ordem de `menuOrder`. */
+export async function getMenu(lang: Lang) {
+  const pages = await getPages(lang);
+  return pages
+    .filter((p) => p.data.menu)
+    .sort((a, b) => a.data.menuOrder - b.data.menuOrder)
+    .map((p) => ({ label: p.data.menu as string, href: normalizePermalink(p.data.permalink) }));
+}
+
+/** Versões do mesmo conteúdo em cada idioma, para hreflang e para o seletor PT/EN. */
+export async function getAlternates(entry: Localized): Promise<Partial<Record<Lang, string>>> {
+  const key = translationKey(entry);
+  const siblings =
+    entry.collection === 'posts'
+      ? await getCollection('posts', (p) => translationKey(p) === key && (showDrafts || !p.data.draft))
+      : await getCollection('pages', (p) => translationKey(p) === key && (showDrafts || !p.data.draft));
+  return Object.fromEntries(siblings.map((s) => [langOf(s), normalizePermalink(s.data.permalink)]));
+}
+
+/** Texto puro do primeiro parágrafo (o `excerpt` do Jekyll), sem markdown nem HTML. */
+export function excerpt(body = '') {
+  const block = body
+    .replace(/\r/g, '')
+    .split(/\n\s*\n/)
+    .map((b) => b.trim())
+    .find(Boolean);
+  if (!block) return '';
+  return block
+    .replace(/<[^>]+>/g, '')
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/\{:[^}]*\}/g, '')
+    .replace(/^#{1,6}\s+/gm, '')
+    .replace(/[*_`]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/** `truncate: 160` do Liquid: corta em 157 caracteres e adiciona "...". */
+export function truncate(text: string, max = 160) {
+  return text.length > max ? `${text.slice(0, max - 3)}...` : text;
+}
+
+/** Meta description igual ao head.html: description → excerpt (só posts) → descrição do site. */
+export function metaDescription(entry: Post | PageEntry | MediumEntry, lang: Lang) {
+  if (entry.data.description) return entry.data.description.replace(/\s+/g, ' ').trim();
+  if (entry.collection === 'posts') return truncate(excerpt(entry.body));
+  return site.description[lang];
+}
+
+/** Tempo de leitura como no post.html: palavras / 265, mínimo 1. */
+export function readingTime(body = '') {
+  const words = body
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/[#*_`>\[\]()!-]/g, ' ')
+    .split(/\s+/)
+    .filter(Boolean).length;
+  return { words, minutes: Math.max(1, Math.floor(words / 265)) };
+}

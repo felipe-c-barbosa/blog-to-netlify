@@ -1,0 +1,152 @@
+---
+import Base from './Base.astro';
+import { site } from '../site.config';
+import { categoryLabel, formatDate, homePath, t, type Lang } from '../i18n/ui';
+import { absoluteUrl, entryDate, metaDescription, normalizePermalink, readingTime, xmlDate, type Post } from '../lib/content';
+
+export interface Props {
+  post: Post;
+  lang: Lang;
+  alternates: Partial<Record<Lang, string>>;
+  headings: { depth: number; slug: string; text: string }[];
+  prev?: Post;
+  next?: Post;
+}
+const { post, lang, alternates, headings, prev, next } = Astro.props;
+const s = t(lang);
+const d = post.data;
+const path = normalizePermalink(d.permalink);
+const url = absoluteUrl(path);
+const published = entryDate(post);
+const modified = d.last_modified_at ?? published;
+const description = metaDescription(post, lang);
+const { words, minutes } = readingTime(post.body);
+const otherLang = lang === 'pt-br' ? 'en' : 'pt-br';
+const otherUrl = alternates[otherLang];
+const toc = headings.filter((h) => h.depth === 2);
+const categoryPath = lang === 'pt-br' ? `/${d.categories}/` : undefined;
+
+const blogPosting = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  '@id': url,
+  headline: d.title,
+  description,
+  datePublished: xmlDate(published),
+  dateModified: xmlDate(modified),
+  wordCount: words,
+  inLanguage: lang === 'en' ? 'en' : 'pt-BR',
+  author: {
+    '@type': 'Person',
+    '@id': `${site.url}/#person`,
+    name: d.author,
+    url: `${site.url}/sobre/`,
+    sameAs: ['https://www.linkedin.com/in/felipecardosobarbosa', 'https://twitter.com/felipecb_'],
+  },
+  publisher: { '@type': 'Person', '@id': `${site.url}/#person`, name: site.author, url: `${site.url}/sobre/` },
+  url,
+  mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+  keywords: d.categories,
+  image: d.image ? new URL(d.image, site.url).href : site.image,
+};
+const breadcrumb = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl(homePath[lang]) },
+    ...(categoryPath ? [{ '@type': 'ListItem', position: 2, name: d.categories, item: absoluteUrl(categoryPath) }] : []),
+    { '@type': 'ListItem', position: categoryPath ? 3 : 2, name: d.title, item: url },
+  ],
+};
+---
+<Base
+  lang={lang}
+  title={d.title}
+  description={description}
+  path={path}
+  canonical={d.canonical}
+  type="article"
+  image={d.image}
+  published={published}
+  modified={modified}
+  alternates={alternates}
+  jsonLd={[blogPosting, breadcrumb]}
+>
+  <div class="wrap">
+    <header class="article-head">
+      <div class="crumbs">
+        <a href={homePath[lang]}>Blog</a><span aria-hidden="true">/</span>
+        {categoryPath ? <a class="cat" href={categoryPath}>{categoryLabel[lang][d.categories]}</a> : <span class="cat">{categoryLabel[lang][d.categories]}</span>}
+      </div>
+      <h1>{d.title}</h1>
+      {d.description && <p class="lead">{d.description}</p>}
+      <div class="byline">
+        <img class="avatar" src={site.logo} alt="" width="40" height="40" />
+        <div>
+          <strong>{d.author}</strong>
+          <div class="meta">
+            <time datetime={xmlDate(published)}>{formatDate(published, lang)}</time>
+            <span class="dot"></span>
+            <span>{minutes} {s.minRead}</span>
+          </div>
+        </div>
+      </div>
+      {otherUrl && (
+        <a class="translation-note" href={otherUrl} hreflang={otherLang === 'en' ? 'en' : 'pt-BR'} data-lang-switch={otherLang}>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg>
+          {s.readOther}
+        </a>
+      )}
+    </header>
+
+    <div class:list={['article-grid', { 'no-toc': toc.length < 2 }]}>
+      <div>
+        <article class="prose">
+          <slot />
+        </article>
+        <div class="post-end">
+          <div class="author-card">
+            <img class="avatar" src={site.logo} alt="" width="40" height="40" />
+            <div>
+              <strong>{d.author}</strong>
+              <p>{s.authorBio}</p>
+              <p><a href={s.aboutPath}>{s.authorMore}</a></p>
+            </div>
+          </div>
+          {(prev || next) && (
+            <nav class="post-nav" aria-label={s.postNav}>
+              {prev && <a href={normalizePermalink(prev.data.permalink)}><small>{s.prev}</small><strong>{prev.data.title}</strong></a>}
+              {next && <a class="next" href={normalizePermalink(next.data.permalink)}><small>{s.next}</small><strong>{next.data.title}</strong></a>}
+            </nav>
+          )}
+        </div>
+      </div>
+      {toc.length >= 2 && (
+        <aside class="toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">{s.onThisPage}</h2>
+          <ol>
+            {toc.map((h) => <li><a href={`#${h.slug}`} data-toc={h.slug}>{h.text}</a></li>)}
+          </ol>
+        </aside>
+      )}
+    </div>
+  </div>
+</Base>
+
+<script>
+  // Destaca no índice a seção que está sendo lida
+  const links = new Map<string, HTMLAnchorElement>();
+  document.querySelectorAll<HTMLAnchorElement>('[data-toc]').forEach((a) => links.set(a.dataset.toc!, a));
+  if (links.size && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          links.forEach((a, id) => a.classList.toggle('active', id === e.target.id));
+        }
+      },
+      { rootMargin: '-20% 0px -70% 0px' },
+    );
+    links.forEach((_, id) => { const h = document.getElementById(id); if (h) io.observe(h); });
+  }
+</script>

@@ -67,6 +67,27 @@ O protótipo está em `prototipo/prototipo-blog.html` e é a referência dos com
 - A home não tem eyebrow ("Blog · desde 2017" foi removido).
 - **Header:** o menu fica direto no header em desktop. O hambúrguer só aparece abaixo de 920px de largura (celular e tablet em pé). Entre 920 e 1100px a busca vira só ícone para tudo caber em uma linha.
 
+## Fase 2: fundação Astro
+
+- **Astro 7.4.12** (o plano falava em Astro 5, mas o 7 é a versão estável atual). Ele exige Node ≥ 22.23.4, e o Netlify usa `NODE_VERSION = "22"`.
+- O processador de Markdown padrão (Sätteri) foi testado com trechos reais dos posts. Ele preserva HTML bruto (iframes, scripts de tweet, `onclick` do Segment), tabelas GFM, âncoras nos títulos, destaque de código e aspas/travessões tipográficos.
+- **URLs:** cada conteúdo é publicado no `permalink` do front matter (`src/pages/[...slug].astro`). Permalinks sem barra final viram arquivo `.html`, como no Jekyll (`integrations/html-permalinks.mjs`).
+- **SEO:** `src/components/SEO.astro` reproduz o `head.html`. Na amostra, title, description, canonical, og:type, og:image, H1 e os tipos de JSON-LD ficaram idênticos ao baseline. Entraram também hreflang e og:locale:alternate.
+- **Tracking:** `src/components/Tracking.astro`, com GA4, HubSpot e Segment copiados literalmente.
+- **Footer:** `src/components/SharedFooter.astro`, com o mesmo HTML, classes e CSS do `_includes/shared-footer.html`. Só os textos mudam em EN.
+- **Indexação:** em deploy preview e branch deploy (`CONTEXT` do Netlify) toda página recebe `noindex`. Produção é indexada normalmente.
+- **CSP:** `gist.github.com` foi adicionado ao `script-src`.
+- **Conteúdo de amostra:** 4 posts, as 4 páginas do menu e `/en/contact/`. São substituídos pela importação completa na Fase 3.
+
+### Pendências mapeadas para a Fase 3
+
+- Script de importação com parser YAML de verdade (há títulos e descrições em várias linhas), removendo `layout:` e os `{:target=...}`.
+- Abrir links externos em nova aba no lugar dos `{:target="_blank"}`.
+- Paginação `/pageN/`, páginas de categoria (`/marketing/`, `/produto/`, `/business/`, e as versões EN), Medium, Links, Livros, Vagas, feed, sitemap, robots, llms.txt, `_redirects`.
+- Copiar `images/` e `files/` para `public/`.
+- IDs dos títulos: o kramdown remove acentos (ex.: `#ttulo`), e o Sätteri os mantém. É preciso conferir as âncoras usadas em links internos (ex.: `#desconto` na página da PM3).
+- Gists: o embed carrega CSS de `github.githubassets.com`, que hoje é bloqueado pelo `style-src`.
+
 ### Redirects atuais (devem virar 301 no `_redirects`)
 
 | De | Para |

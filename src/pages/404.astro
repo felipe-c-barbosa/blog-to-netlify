@@ -1,0 +1,21 @@
+---
+// Netlify serve /404.html para qualquer URL inexistente (antes: 404.md no Jekyll).
+import Base from '../layouts/Base.astro';
+import PostRow from '../components/PostRow.astro';
+import { t } from '../i18n/ui';
+import { getPosts } from '../lib/content';
+
+const lang = 'pt-br';
+const s = t(lang);
+const posts = (await getPosts(lang)).slice(0, 5);
+---
+<Base lang={lang} title={s.notFoundTitle} description={s.notFoundText} path="/404.html" noindex>
+  <div class="wrap">
+    <header class="article-head">
+      <h1>{s.notFoundTitle}</h1>
+      <p class="lead">{s.notFoundText}</p>
+    </header>
+    <ul class="posts">{posts.map((post) => <PostRow post={post} lang={lang} />)}</ul>
+    <div class="list-end"></div>
+  </div>
+</Base>
