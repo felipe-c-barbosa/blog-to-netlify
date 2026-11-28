@@ -46,10 +46,10 @@ const hasBody = Boolean(entry.body?.trim());
   alternates={alternates}
   jsonLd={jsonLd}
 >
-  <div class="wrap">
+  <div class="wrap" data-pagefind-body>
     <header class="article-head">
-      {eyebrow && <p class="eyebrow">{eyebrow}</p>}
-      <h1>{d.title}</h1>
+      {eyebrow && <p class="eyebrow" data-pagefind-ignore>{eyebrow}</p>}
+      <h1 data-pagefind-meta="title">{d.title}</h1>
       {d.description && template !== 'links' && <p class="lead">{d.description}</p>}
     </header>
     <div class="article-grid no-toc">
@@ -60,7 +60,7 @@ const hasBody = Boolean(entry.body?.trim());
           </article>
         )}
         <!-- Conteúdo gerado (lista de categoria, cards de /links) depois do texto da página -->
-        <slot name="after" />
+        <div data-pagefind-ignore><slot name="after" /></div>
       </div>
     </div>
   </div>

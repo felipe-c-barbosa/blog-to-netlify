@@ -2,6 +2,7 @@
 import { site } from '../site.config';
 import { homePath, t, type Lang } from '../i18n/ui';
 import { getMenu } from '../lib/content';
+import Search from './Search.astro';
 
 export interface Props {
   lang: Lang;
@@ -31,6 +32,7 @@ const langLinks = [
     </nav>
 
     <div class="tools">
+      <Search lang={lang} />
       <nav class="lang-switch" aria-label={s.language}>
         {langLinks.map((l) => (
           <a href={l.href} hreflang={l.code === 'pt-br' ? 'pt-BR' : 'en'} lang={l.code === 'pt-br' ? 'pt-BR' : 'en'} aria-current={l.code === lang ? 'true' : undefined} data-lang-switch={l.code}>{l.label}</a>

@@ -73,15 +73,17 @@ const breadcrumb = {
   alternates={alternates}
   jsonLd={[blogPosting, breadcrumb]}
 >
-  <div class="wrap">
+  <div class="wrap" data-pagefind-body>
+    <span hidden data-pagefind-meta="category">{categoryLabel[lang][d.categories]}</span>
+    <span hidden data-pagefind-meta="date">{formatDate(published, lang)}</span>
     <header class="article-head">
-      <div class="crumbs">
+      <div class="crumbs" data-pagefind-ignore>
         <a href={homePath[lang]}>Blog</a><span aria-hidden="true">/</span>
         {categoryPath ? <a class="cat" href={categoryPath}>{categoryLabel[lang][d.categories]}</a> : <span class="cat">{categoryLabel[lang][d.categories]}</span>}
       </div>
-      <h1>{d.title}</h1>
+      <h1 data-pagefind-meta="title">{d.title}</h1>
       {d.description && <p class="lead">{d.description}</p>}
-      <div class="byline">
+      <div class="byline" data-pagefind-ignore>
         <img class="avatar" src={site.logo} alt="" width="40" height="40" />
         <div>
           <strong>{d.author}</strong>
@@ -93,7 +95,7 @@ const breadcrumb = {
         </div>
       </div>
       {otherUrl && (
-        <a class="translation-note" href={otherUrl} hreflang={otherLang === 'en' ? 'en' : 'pt-BR'} data-lang-switch={otherLang}>
+        <a data-pagefind-ignore class="translation-note" href={otherUrl} hreflang={otherLang === 'en' ? 'en' : 'pt-BR'} data-lang-switch={otherLang}>
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg>
           {s.readOther}
         </a>
@@ -105,7 +107,7 @@ const breadcrumb = {
         <article class="prose">
           <slot />
         </article>
-        <div class="post-end">
+        <div class="post-end" data-pagefind-ignore>
           <div class="author-card">
             <img class="avatar" src={site.logo} alt="" width="40" height="40" />
             <div>
@@ -123,7 +125,7 @@ const breadcrumb = {
         </div>
       </div>
       {toc.length >= 2 && (
-        <aside class="toc" aria-labelledby="toc-title">
+        <aside data-pagefind-ignore class="toc" aria-labelledby="toc-title">
           <h2 id="toc-title">{s.onThisPage}</h2>
           <ol>
             {toc.map((h) => <li><a href={`#${h.slug}`} data-toc={h.slug}>{h.text}</a></li>)}

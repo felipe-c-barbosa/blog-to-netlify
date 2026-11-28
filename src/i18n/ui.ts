@@ -38,6 +38,13 @@ export const ui = {
     older: 'Mais antigos',
     categoryTitle: 'Artigos sobre {cat}',
     categoryIntro: 'Aqui você encontrará todos os meus artigos sobre {cat}.',
+    search: 'Buscar',
+    searchLabel: 'Buscar no blog',
+    searchPlaceholder: 'Buscar textos…',
+    searchEmpty: 'Nada encontrado para essa busca.',
+    searchHint: 'Use ↑ ↓ para navegar e Enter para abrir',
+    searchResults: 'resultados',
+    searchClose: 'Fechar busca',
   },
   en: {
     skip: 'Skip to content',
@@ -70,6 +77,13 @@ export const ui = {
     older: 'Older',
     categoryTitle: 'Posts about {cat}',
     categoryIntro: 'All my writing about {cat}, in English.',
+    search: 'Search',
+    searchLabel: 'Search the blog',
+    searchPlaceholder: 'Search posts…',
+    searchEmpty: 'Nothing found for that search.',
+    searchHint: 'Use ↑ ↓ to navigate and Enter to open',
+    searchResults: 'results',
+    searchClose: 'Close search',
   },
 } as const;
 
