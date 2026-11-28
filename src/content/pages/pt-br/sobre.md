@@ -73,7 +73,7 @@ Responsável pelo lançamento de novas funcionalidades, pesquisa de mercado, def
 
 ### Analista de Marketing de Produto @ Plataformatec (setembro 2018 - janeiro 2020)
 
-Trabalhei na *squad* multidisciplinar focada no mercado brasileiro e fui responsável pelo [Marketing de Produto](/marketing-de-produto/){target="_blank"} dentro do time.
+Trabalhei na *squad* multidisciplinar focada no mercado brasileiro e fui responsável pelo [Marketing de Produto](/marketing-de-produto/) dentro do time.
 
 Fui responsável por levar ao mercado novos produtos e conectá-los às necessidades dos clientes, desenvolver análises competitivas, posicionamento de produto, comunicação com o mercado e planos de lançamento. 
 

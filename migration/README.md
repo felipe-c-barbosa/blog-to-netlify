@@ -146,6 +146,14 @@ Testes feitos contra produção e contra o Deploy Preview do PR #41. Para isso, 
   - editar a Sobre manteve `menuOrder`, `redirect_from` e o texto;
   - salvar posts e páginas com tweet, iframes e `onclick` (PM3) manteve o texto idêntico.
 
+## Fase 6: inglês
+
+- **Traduzidos:** Sobre (`/en/about/`), Links (`/en/links/`, com os cards em `src/data/links.en.yml`), Contato (`/en/contact/`) e os 14 posts da lista acima, com slugs em inglês (ex.: `/en/what-is-go-to-market/`). O post em destaque na home EN é o de Go-to-Market.
+- **Links internos:** nos textos em inglês, links para posts que também foram traduzidos apontam para a versão EN. Os demais seguem para o original em PT, com "(in Portuguese)" quando faz sentido.
+- **Contexto brasileiro:** referências a PM3, cupons e cursos em português foram mantidas, com a observação de que o curso é em português.
+- **Verificado:** 124 páginas no build, hreflang PT↔EN em cada par, sitemap com 84 alternates, `/en/feed.xml` com os 14 posts, 0 links internos quebrados, paridade do PT intacta.
+- **Automação de tradução** (GitHub Action com a API do Claude): decidido não fazer agora. Fica para depois da virada.
+
 ### Para a virada (Fase 8)
 
 - Apagar os arquivos do Jekyll na raiz, inclusive o `admin/` antigo: no `astro dev` o Vite serve `admin/config.yml` da raiz no lugar do gerado.

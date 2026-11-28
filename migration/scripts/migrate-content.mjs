@@ -103,9 +103,9 @@ function cleanBody(body, file) {
     stats.headingIds++;
     return `<a id="${id}"></a>\n\n${hashes} ${text}`;
   });
-  // Atributos IAL: {:target="_blank"}, {:target=""_blank}, {: .classe} etc. Links externos passam a
+  // Atributos IAL: {:target="_blank"}, {:target=""_blank}, {target="_blank"}, {: .classe} etc. Links externos passam a
   // abrir em nova aba automaticamente no Astro (src/lib/html.ts).
-  out = out.replace(/\{:[^}\n]*\}/g, () => {
+  out = out.replace(/\{:[^}\n]*\}|\{target\s*=\s*"[^"]*"\}/g, () => {
     stats.ial++;
     return '';
   });

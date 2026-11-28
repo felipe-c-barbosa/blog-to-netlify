@@ -1,24 +1,21 @@
 # Conteúdo da página /en/links (versão em inglês). Editável pelo Decap em /admin → "Configurações" → "Links (EN)".
-# Tradução de src/data/links.yml: mantenha as mesmas URLs, troque textos e descrições.
+# Mesmo formato de src/data/links.yml. Links para páginas que só existem em português avisam "(in Portuguese)".
 # Cada item aceita:
 #   label       (obrigatório) texto do link
 #   url         (obrigatório) URL interna começando com "/" ou externa com "https://"
 #   description (opcional)    linha de apoio abaixo do label
-#   icon        (opcional)    nome do ícone: veja _includes/link-icon.html
-#   featured    (opcional)    true = card em destaque (fundo roxo)
+#   icon        (opcional)    linkedin, twitter, github, mail, rss, briefcase, user, folder, pencil, book, mic
+#   featured    (opcional)    true = card em destaque
 #   sameas      (opcional)    true = entra no schema.org sameAs (só perfis seus em outras redes)
-#
-# Links internos (começando com "/") abrem na mesma aba.
-# Links externos abrem em nova aba com rel="noopener noreferrer".
 
 profile:
-  intro: "Todos os meus canais, conteúdos e formas de falar comigo em um lugar só."
+  intro: "All my channels, writing and ways to reach me in one place."
 
 groups:
-  - title: "Onde me encontrar"
+  - title: "Find me"
     items:
       - label: "LinkedIn"
-        description: "Onde eu posto com mais frequência"
+        description: "Where I post most often"
         url: "https://www.linkedin.com/in/felipecardosobarbosa/"
         icon: linkedin
         sameas: true
@@ -32,58 +29,54 @@ groups:
         icon: github
         sameas: true
 
-  - title: "Trabalhe comigo"
+  - title: "Work with me"
     items:
-      - label: "Consultoria"
-        description: "Marketing de Produto para empresas B2B"
+      - label: "Consulting"
+        description: "Product Marketing for B2B companies"
         url: "https://consultoria.felipebarbosa.me"
         icon: briefcase
         featured: true
-      - label: "Fale comigo"
-        description: "Chat ou formulário, respondo rápido"
-        url: "/contato/"
+      - label: "Get in touch"
+        description: "Chat or form, I reply quickly"
+        url: "/en/contact/"
         icon: mail
-      - label: "Quem eu sou"
-        url: "/sobre/"
+      - label: "About me"
+        url: "/en/about/"
         icon: user
-      - label: "Portfolio"
-        description: "Exemplos públicos do meu trabalho"
-        url: "/portfolio/"
-        icon: folder
 
-  - title: "O que eu escrevo"
+  - title: "What I write about"
     items:
-      - label: "Artigos sobre Marketing"
-        url: "/marketing/"
+      - label: "Posts about Marketing"
+        url: "/en/marketing/"
         icon: pencil
-      - label: "Artigos sobre Produto"
-        url: "/produto/"
+      - label: "Posts about Product"
+        url: "/en/product/"
         icon: pencil
-      - label: "Artigos sobre Business"
-        url: "/business/"
+      - label: "Posts about Business"
+        url: "/en/business/"
         icon: pencil
-      - label: "Assine o RSS"
-        description: "O blog inteiro no seu leitor"
-        url: "/feed.xml"
+      - label: "Subscribe via RSS"
+        description: "The English posts in your feed reader"
+        url: "/en/feed.xml"
         icon: rss
 
-  - title: "Materiais e listas"
+  - title: "Resources and lists (in Portuguese)"
     items:
-      - label: "Livros para Profissionais"
-        description: "Minha biblioteca técnica e de gestão"
+      - label: "Books for professionals"
+        description: "My business and management library"
         url: "/livros-para-profissionais/"
         icon: book
-      - label: "Leituras recentes"
+      - label: "Recent reading"
         url: "/leituras-recentes/"
         icon: book
-      - label: "Vagas de Product Marketing"
-        description: "Vagas em empresas brasileiras"
+      - label: "Product Marketing jobs"
+        description: "Openings at Brazilian companies"
         url: "/product-marketing/vagas.html"
         icon: briefcase
-      - label: "Colaborações"
-        description: "Eventos, podcasts, artigos e webinars"
+      - label: "Talks and features"
+        description: "Events, podcasts, articles and webinars"
         url: "/eventos-podcasts-artigos-webinars/"
         icon: mic
-      - label: "Artigos antigos do Medium"
+      - label: "Old Medium articles"
         url: "/medium/"
         icon: pencil
