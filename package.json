@@ -10,7 +10,6 @@
     "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
     "check": "astro check",
-    "migrate:content": "node migration/scripts/migrate-content.mjs",
     "parity": "node migration/scripts/compare.mjs",
     "check:links": "node migration/scripts/check-links.mjs dist"
   },

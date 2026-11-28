@@ -5,7 +5,7 @@
 #   label       (obrigatório) texto do link
 #   url         (obrigatório) URL interna começando com "/" ou externa com "https://"
 #   description (opcional)    linha de apoio abaixo do label
-#   icon        (opcional)    nome do ícone: veja _includes/link-icon.html
+#   icon        (opcional)    nome do ícone: veja src/lib/link-icons.ts
 #   featured    (opcional)    true = card em destaque (fundo roxo)
 #   sameas      (opcional)    true = entra no schema.org sameAs (só perfis seus em outras redes)
 #

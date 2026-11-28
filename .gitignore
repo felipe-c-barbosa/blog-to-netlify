@@ -1,12 +1,4 @@
 *.DS_Store
-*.gem
-.bundle
-.sass-cache
-.jekyll-cache/
-.ruby-version
-_site
-vendor/
-Gemfile.lock
 
 # Astro
 node_modules/

@@ -24,7 +24,7 @@ Inspirado em iniciativas como a [Elixir Radar](https://elixir-radar.com/) onde �
 ## Vagas
 <ul class="jobs">
   <li>
-    <p class="job-title"><a href="https://www.felipebarbosa.me" onclick="analytics.track('clicked-job-felipebarbosa')" target="_blank" rel="noopener">Em Atualização</a></p>
+    <p class="job-title"><a href="https://www.felipebarbosa.me" onclick="track('clicked_job_felipebarbosa')" target="_blank" rel="noopener">Em Atualização</a></p>
     <p class="job-meta">São Paulo, São Paulo, Brasil · Publicado em 26/06/2022</p>
   </li>
 </ul>

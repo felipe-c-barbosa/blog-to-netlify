@@ -13,6 +13,13 @@ import yaml from 'js-yaml';
 const ROOT = new URL('../../', import.meta.url).pathname;
 const r = (...p) => join(ROOT, ...p);
 
+// Histórico: este script importou o conteúdo do Jekyll até a virada (Fase 8). Os arquivos do Jekyll foram
+// apagados e src/content/ passou a ser a fonte. Rodar agora apagaria o conteúdo, então ele para aqui.
+if (!existsSync(r('_posts'))) {
+  console.error('Os arquivos do Jekyll (_posts/) não existem mais: src/content/ é a fonte do conteúdo. Nada foi alterado.');
+  process.exit(1);
+}
+
 // ---------- Decisões registradas em migration/README.md ----------
 const FEATURED_POST = '2026-04-12-o-que-e-go-to-market.md';
 // Página do desconto PM3 reativada: o post deixa de redirecionar /desconto-curso-pm3/ para ele.
@@ -104,6 +111,8 @@ const stats = { ial: 0, headingIds: 0 };
 /** Limpa sintaxe específica do kramdown que o Markdown do Astro não entende. */
 function cleanBody(body, file) {
   let out = body;
+  // Eventos do Segment no conteúdo → window.track (GA4); nomes de evento do GA4 usam "_" em vez de "-"
+  out = out.replace(/analytics\.track\('([\w-]+)'\)/g, (_, name) => `track('${name.replace(/-/g, '_')}')`);
   // `## Título {#id}` → âncora explícita + título (o kramdown aceitava o id no próprio título)
   out = out.replace(/^(#{1,6})\s+(.*?)\s*\{#([\w-]+)\}\s*$/gm, (_, hashes, text, id) => {
     stats.headingIds++;
@@ -177,7 +186,7 @@ for (const [src, cfg] of Object.entries(PAGES)) {
   if (cfg.jobs) {
     // Lista de vagas (_data/job.json) congelada em HTML; editável depois pelo CMS como texto da página.
     const items = jobs
-      .map((j) => `  <li>\n    <p class="job-title"><a href="${j.url}" onclick="analytics.track('clicked-job-${j.track}')" target="_blank" rel="noopener">${j.title}</a></p>\n    <p class="job-meta">${j.location} · ${j.date}</p>\n  </li>`)
+      .map((j) => `  <li>\n    <p class="job-title"><a href="${j.url}" onclick="track('clicked_job_${String(j.track).replace(/-/g, '_')}')" target="_blank" rel="noopener">${j.title}</a></p>\n    <p class="job-meta">${j.location} · ${j.date}</p>\n  </li>`)
       .join('\n');
     body = body.replace(/\{% if site\.data\.job %\}[\s\S]*?\{% endif %\}/, `<ul class="jobs">\n${items}\n</ul>`);
   }

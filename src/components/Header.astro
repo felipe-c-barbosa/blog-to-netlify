@@ -103,13 +103,13 @@ const langLinks = [
       const next = current === 'dark' ? 'light' : 'dark';
       root.dataset.theme = next;
       try { localStorage.setItem('fb-theme', next); } catch {}
-      (window as any).analytics?.track?.('theme_toggle', { theme: next });
+      (window as any).track?.('theme_toggle', { theme: next });
     }),
   );
 
   document.querySelectorAll<HTMLAnchorElement>('[data-lang-switch]').forEach((a) =>
     a.addEventListener('click', () => {
-      (window as any).analytics?.track?.('language_switch', { to: a.dataset.langSwitch });
+      (window as any).track?.('language_switch', { to: a.dataset.langSwitch });
     }),
   );
 </script>

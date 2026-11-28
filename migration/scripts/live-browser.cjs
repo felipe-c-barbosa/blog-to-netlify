@@ -1,9 +1,9 @@
-// Abre páginas com embeds e confere GA4, Segment, HubSpot, eventos analytics.track e violações de CSP.
+// Abre páginas com embeds e confere GA4 (page_view + eventos de track()), HubSpot e violações de CSP.
 // Uso: ONLY=prev PREVIEW=https://... node migration/scripts/live-browser.cjs   (ONLY=prod para produção)
 const { chromium } = require('playwright');
 const ORIGINS = { prod: 'https://felipebarbosa.me', prev: process.env.PREVIEW ?? 'https://deploy-preview-41--felipebarbosablog.netlify.app' };
 const PAGES = ['/', '/en/', '/startups-negocios-politica-sociedade/', '/medium/route-setup-javascript/', '/segura-o-churn/', '/desmistificando-product-led-growth/', '/cursos-growth/', '/miopia-em-marketing-e-posicionamento/', '/links/', '/desconto-curso-pm3/'];
-const TRACK = { gtag: /googletagmanager\.com\/gtag\/js/, ga4_hit: /(google-analytics\.com|www\.google\.com)\/g\/collect/, segment_js: /cdn\.segment\.com\/analytics\.js/, segment_page: /api\.segment\.io\/v1\/(p|batch)/, segment_track: /api\.segment\.io\/v1\/(t|batch)/, hubspot: /js-na1\.hs-scripts\.com\/50933491\.js/ };
+const TRACK = { gtag: /googletagmanager\.com\/gtag\/js/, ga4_hit: /(google-analytics\.com|www\.google\.com)\/g\/collect/, segment: /segment\.(com|io)/, hubspot: /js-na1\.hs-scripts\.com\/50933491\.js/ };
 (async () => {
   const b = await chromium.launch({ proxy: { server: process.env.HTTPS_PROXY } });
   for (const [env, origin] of Object.entries(ORIGINS).filter(([e]) => e === (process.env.ONLY ?? e))) {
@@ -16,21 +16,23 @@ const TRACK = { gtag: /googletagmanager\.com\/gtag\/js/, ga4_hit: /(google-analy
       const csp = new Set();
       p.on('request', (r) => { for (const [k, re] of Object.entries(TRACK)) if (re.test(r.url())) seen[k]++; });
       p.on('console', (m) => { const t = m.text(); if (/Content Security Policy/i.test(t) && !/app\.netlify\.com/.test(t)) csp.add(t.replace(/\s+/g, ' ').slice(0, 170)); });
-      const segmentBodies = [];
-      p.on('request', (r) => { if (/api\.segment\.io/.test(r.url())) segmentBodies.push(r.postData() ?? ''); });
+      // O GA4 manda o nome do evento como en=... na URL ou no corpo (quando agrupa vários eventos)
+      const gaHits = [];
+      p.on('request', (r) => { if (TRACK.ga4_hit.test(r.url())) gaHits.push(decodeURIComponent(r.url() + '\n' + (r.postData() ?? ''))); });
+      const sent = (name) => gaHits.some((x) => x.includes(`en=${name}`));
       try { await p.goto(origin + path, { waitUntil: 'load', timeout: 45000 }); } catch (e) { console.log(`${path}: ERRO ${e.message.split('\n')[0]}`); await ctx.close(); continue; }
       await p.waitForTimeout(4000);
       let extra = '';
       if (path === '/desconto-curso-pm3/') {
-        const link = p.locator('a[onclick*="clicked-desconto"]').first();
-        if (await link.count()) { await link.click(); await p.waitForTimeout(2500); extra = ` | clicked-desconto enviado: ${segmentBodies.some((x) => x.includes('clicked-desconto'))}`; }
+        const link = p.locator('a[onclick*="clicked_desconto"]').first();
+        if (await link.count()) { await link.click(); await p.waitForTimeout(2500); extra = ` | clicked_desconto enviado: ${sent('clicked_desconto')}`; }
       }
       if (path === '/links/') {
         await p.evaluate(() => { const a = document.querySelector('.link-card[href^="/"]'); a?.addEventListener('click', (e) => e.preventDefault(), { once: true }); a?.click(); });
         await p.waitForTimeout(2500);
-        extra = ` | links-page-click enviado: ${segmentBodies.some((x) => x.includes('links-page-click'))}`;
+        extra = ` | links_page_click enviado: ${sent('links_page_click')}`;
       }
-      const tracked = Object.entries(seen).filter(([k]) => !k.startsWith('segment_track')).map(([k, n]) => `${k}:${n ? 'ok' : '—'}`).join(' ');
+      const tracked = Object.entries(seen).map(([k, n]) => (k === 'segment' ? `segment:${n ? 'AINDA CARREGA' : 'removido'}` : `${k}:${n ? 'ok' : '—'}`)).join(' ');
       console.log(`${path}  ${tracked}${extra}`);
       for (const c of csp) console.log(`   CSP: ${c}`);
       await ctx.close();

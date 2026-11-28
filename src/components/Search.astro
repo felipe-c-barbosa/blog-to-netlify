@@ -102,7 +102,7 @@ const s = t(Astro.props.lang);
     input.focus();
     input.select();
     loadPagefind().catch(() => {});
-    (window as any).analytics?.track?.('search_open');
+    (window as any).track?.('search_open');
   }
 
   function close() {
@@ -118,7 +118,7 @@ const s = t(Astro.props.lang);
 
   list.addEventListener('click', (e) => {
     const a = (e.target as Element).closest('a');
-    if (a) (window as any).analytics?.track?.('search_result_click', { query: input.value.trim(), url: a.getAttribute('href') });
+    if (a) (window as any).track?.('search_result_click', { search_term: input.value.trim(), link_url: a.getAttribute('href') });
   });
 
   document.addEventListener('keydown', (e) => {

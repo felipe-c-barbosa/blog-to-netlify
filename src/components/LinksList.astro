@@ -42,14 +42,11 @@ const isExternal = (url: string) => url.includes('://') || url.startsWith('mailt
 </div>
 
 <script>
-  // Rastreia qual link converte (mesmo evento do Jekyll: Segment "links-page-click" + GA4 "links_page_click")
+  // Rastreia qual link converte (mesmo evento GA4 do Jekyll: "links_page_click")
   document.querySelector('.links-page')?.addEventListener('click', (e) => {
     const card = (e.target as Element).closest<HTMLAnchorElement>('.link-card');
     if (!card) return;
-    const payload = { label: card.getAttribute('data-link-label'), url: card.getAttribute('href') };
-    const w = window as any;
-    w.analytics?.track?.('links-page-click', payload);
-    w.gtag?.('event', 'links_page_click', { link_label: payload.label, link_url: payload.url });
+    (window as any).track?.('links_page_click', { link_label: card.getAttribute('data-link-label'), link_url: card.getAttribute('href') });
   });
 </script>
 

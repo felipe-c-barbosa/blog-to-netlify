@@ -5,8 +5,8 @@ permalink: /desconto-curso-pm3/
 
 Se você quer ir direto para as opções de desconto:
 
-- Para o desconto do curso de Product Management <a href="#desconto" onclick="analytics.track('clicked-desconto')">clique aqui</a>.
-- Para o desconto do curso de Product Discovery <a href="#desconto-discovery" onclick="analytics.track('clicked-desconto-descovery')">clique aqui</a>. 
+- Para o desconto do curso de Product Management <a href="#desconto" onclick="track('clicked_desconto')">clique aqui</a>.
+- Para o desconto do curso de Product Discovery <a href="#desconto-discovery" onclick="track('clicked_desconto_descovery')">clique aqui</a>. 
 
 <h2>Estude para se tornar um profissional de produto mais qualificado na PM3</h2>
 
@@ -62,19 +62,19 @@ Cada link dá desconto de 10% para os cursos de Product Management e de Product 
 
 Esse cupom é para quem quer parcelar o curso em 6x e ter 6 meses de acesso.
 
-<a class="button" style="color: #ffffff; background-color: #0099ff;" href="https://www.cursospm3.com.br/a/24975/BY7VEvg8" rel="nofollow" onclick="analytics.track('clicked-desconto-seis-meses')" target="_blank">Cupom de 10% de Desconto para 06 meses de acesso.</a>
+<a class="button" style="color: #ffffff; background-color: #0099ff;" href="https://www.cursospm3.com.br/a/24975/BY7VEvg8" rel="nofollow" onclick="track('clicked_desconto_seis_meses')" target="_blank">Cupom de 10% de Desconto para 06 meses de acesso.</a>
 
 **Desconto de 10% para 12 meses de acesso**
 
 Esse cupom é para quem quer parcelar o curso em 12x e ter 12 meses de acesso.
 
-<a class="button" style="color: #ffffff; background-color: #0099ff;" href="https://www.cursospm3.com.br/a/24974/BY7VEvg8" rel="nofollow" onclick="analytics.track('clicked-desconto-doze-meses')" target="_blank">Cupom de 10% de Desconto para 12 meses de acesso.</a>
+<a class="button" style="color: #ffffff; background-color: #0099ff;" href="https://www.cursospm3.com.br/a/24974/BY7VEvg8" rel="nofollow" onclick="track('clicked_desconto_doze_meses')" target="_blank">Cupom de 10% de Desconto para 12 meses de acesso.</a>
 
 **Desconto de 10% (à vista) para 06 meses de acesso**
 
 Esse cupom é para quem quer pagar à vista e ter 6 meses de acesso.
 
-<a class="button" style="color: #ffffff; background-color: #0099ff;" href="https://www.cursospm3.com.br/a/33924/BY7VEvg8" rel="nofollow" onclick="analytics.track('clicked-desconto-a-vista')" target="_blank">Cupom de 10% de Desconto (à vista) para 06 meses de acesso.</a>
+<a class="button" style="color: #ffffff; background-color: #0099ff;" href="https://www.cursospm3.com.br/a/33924/BY7VEvg8" rel="nofollow" onclick="track('clicked_desconto_a_vista')" target="_blank">Cupom de 10% de Desconto (à vista) para 06 meses de acesso.</a>
 
 <h3 id="desconto-discovery">Cupons de desconto para o curso de Product Discovery</h3>
 
@@ -82,13 +82,13 @@ Esse cupom é para quem quer pagar à vista e ter 6 meses de acesso.
 
 Esse cupom é para quem quer pagar à vista e ter 6 meses de acesso.
 
-<a class="button" style="color: #ffffff; background-color: #0099ff;" href="https://www.cursospm3.com.br/a/30788/BY7VEvg8" rel="nofollow" onclick="analytics.track('clicked-desconto-a-vista-discovery')" target="_blank">Cupom de 10% de Desconto para pagamentos à vista.</a>
+<a class="button" style="color: #ffffff; background-color: #0099ff;" href="https://www.cursospm3.com.br/a/30788/BY7VEvg8" rel="nofollow" onclick="track('clicked_desconto_a_vista_discovery')" target="_blank">Cupom de 10% de Desconto para pagamentos à vista.</a>
 
 **Desconto de 10% para parcelar em 4x**
 
 Esse cupom é para quem quer parcelar o curso em 4x e ter 6 meses de acesso.
 
-<a class="button" style="color: #ffffff; background-color: #0099ff;" href="https://www.cursospm3.com.br/a/30787/BY7VEvg8" rel="nofollow" onclick="analytics.track('clicked-desconto-quatro-vezes-discovery')" target="_blank">Cupom de 10% de Desconto para pagamentos em 4x.</a>
+<a class="button" style="color: #ffffff; background-color: #0099ff;" href="https://www.cursospm3.com.br/a/30787/BY7VEvg8" rel="nofollow" onclick="track('clicked_desconto_quatro_vezes_discovery')" target="_blank">Cupom de 10% de Desconto para pagamentos em 4x.</a>
 
 <h2>Quer saber mais sobre minha experiência com o curso e com a PM3?</h2>
 

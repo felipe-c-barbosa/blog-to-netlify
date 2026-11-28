@@ -70,10 +70,10 @@ O protótipo está em `prototipo/prototipo-blog.html` e é a referência dos com
 ## Fase 2: fundação Astro
 
 - **Astro 7.4.12** (o plano falava em Astro 5, mas o 7 é a versão estável atual). Ele exige Node ≥ 22.23.4, e o Netlify usa `NODE_VERSION = "22"`.
-- O processador de Markdown padrão (Sätteri) foi testado com trechos reais dos posts. Ele preserva HTML bruto (iframes, scripts de tweet, `onclick` do Segment), tabelas GFM, âncoras nos títulos, destaque de código e aspas/travessões tipográficos.
+- O processador de Markdown padrão (Sätteri) foi testado com trechos reais dos posts. Ele preserva HTML bruto (iframes, scripts de tweet, `onclick` de eventos), tabelas GFM, âncoras nos títulos, destaque de código e aspas/travessões tipográficos.
 - **URLs:** cada conteúdo é publicado no `permalink` do front matter (`src/pages/[...slug].astro`). Permalinks sem barra final viram arquivo `.html`, como no Jekyll (`integrations/html-permalinks.mjs`).
 - **SEO:** `src/components/SEO.astro` reproduz o `head.html`. Na amostra, title, description, canonical, og:type, og:image, H1 e os tipos de JSON-LD ficaram idênticos ao baseline. Entraram também hreflang e og:locale:alternate.
-- **Tracking:** `src/components/Tracking.astro`, com GA4, HubSpot e Segment copiados literalmente.
+- **Tracking:** `src/components/Tracking.astro`, com GA4 e HubSpot (IDs iguais aos do Jekyll). O Segment foi removido na Fase 8 (ver abaixo).
 - **Footer:** `src/components/SharedFooter.astro`, com o mesmo HTML, classes e CSS do `_includes/shared-footer.html`. Só os textos mudam em EN.
 - **Indexação:** em deploy preview e branch deploy (`CONTEXT` do Netlify) toda página recebe `noindex`. Produção é indexada normalmente.
 - **CSP:** `gist.github.com` foi adicionado ao `script-src`.
@@ -122,7 +122,7 @@ Testes feitos contra produção e contra o Deploy Preview do PR #41. Para isso, 
   - os 17 redirects são 301 reais (em produção, 11 são meta refresh);
   - todas as 101 páginas HTML do preview têm `noindex`.
 - **Headers:** os de segurança são idênticos aos de produção, e `www` → apex continua. Os assets `/_astro/*` têm cache imutável.
-- **Tracking e CSP** (`migration/scripts/live-browser.cjs`): GA4, Segment (page + `links-page-click` + `clicked-desconto`) e HubSpot disparam em todas as páginas testadas. Não há violação de CSP nos embeds (tweet, gist, YouTube, LinkedIn, Slideshare, Giphy).
+- **Tracking e CSP** (`migration/scripts/live-browser.cjs`): GA4, Segment (page + `links-page-click` + `clicked-desconto`) e HubSpot disparavam em todas as páginas testadas. Não há violação de CSP nos embeds (tweet, gist, YouTube, LinkedIn, Slideshare, Giphy).
 - **Dois problemas que existem hoje em produção** foram corrigidos na CSP:
   - **GA4:** o gtag envia os hits para `https://www.google.com/g/collect`, e o `connect-src` bloqueava esse destino. No teste automatizado de produção nenhum hit de GA4 saiu. `https://www.google.com` foi adicionado ao `connect-src`.
   - **Gists:** o script (`gist.github.com`, `script-src`) e o CSS (`github.githubassets.com`, `style-src`) eram bloqueados.
@@ -158,22 +158,33 @@ Testes feitos contra produção e contra o Deploy Preview do PR #41. Para isso, 
 
 - **Busca:** Pagefind 1.6.0. O índice é gerado no build (`astro build && pagefind --site dist`), um por idioma, com 94 páginas em PT e 17 em EN. Entram título, categoria, data e texto de posts, páginas e artigos do Medium; ficam fora listas, menus, rodapé, bloco do autor e índice lateral.
   - **Uso:** ⌘K / Ctrl+K ou `/` abre, as setas movem o foco entre os resultados, Enter abre o resultado e Esc fecha.
-  - **Tracking:** eventos `search_open` e `search_result_click` no Segment.
+  - **Tracking:** eventos `search_open` e `search_result_click` (hoje via `track()` no GA4).
   - **Corrigido no caminho:** o Pagefind passou a ser carregado uma única vez. Em conexões lentas a busca final era anulada (visto no Deploy Preview).
 - **Lighthouse (mobile, Deploy Preview):**
   - **Performance:** 92–94, com LCP de 1,6–1,8 s e CLS ≈ 0.
   - **Acessibilidade e SEO:** acessibilidade 98–100 antes das correções abaixo, e SEO 100 no build local (o preview tem `noindex` de propósito).
-  - **Ponto de atenção:** o que segura a performance abaixo de 95 é o tempo de bloqueio (TBT 250–320 ms), sobretudo do gtag/GA4 (~370 ms de JS) e do Segment (~200 ms). Esses scripts foram mantidos intactos de propósito.
+  - **Ponto de atenção:** o que segura a performance abaixo de 95 é o tempo de bloqueio (TBT 250–320 ms), sobretudo do gtag/GA4 (~370 ms de JS) e do Segment (~200 ms). Esses scripts foram mantidos intactos de propósito (o Segment saiu depois, na Fase 8).
 - **Acessibilidade:** axe-core (WCAG 2 A/AA + boas práticas) sem violações nos temas claro e escuro, inclusive com a busca aberta. Nenhuma página tem salto de nível de título.
   - **Footer:** os `<h4>` têm `aria-level="2"`, com visual e classes iguais aos da Consultoria.
   - **Listagens e 404:** ganharam um `<h2>` só para leitores de tela.
   - **Post de GTM:** o texto pulava de `##` para `####` e foi corrigido em PT (pelo script de importação) e em EN.
 - **Revisão visual:** tabelas (ex.: GTM Canvas) legíveis no celular, embeds e páginas com tema escuro conferidos, sem rolagem horizontal.
 
-### Para a virada (Fase 8)
+## Fase 8: virada
 
-- Apagar os arquivos do Jekyll na raiz, inclusive o `admin/` antigo: no `astro dev` o Vite serve `admin/config.yml` da raiz no lugar do gerado.
-- Avisar o fluxo do Marketing Brain / `revisor-anti-ia`: os posts passam a ir para `src/content/posts/pt-br/` (o `CONTENT_ENGINE.md` já está atualizado).
+- **Segment removido** (não é mais usado). Saíram o snippet, o `analytics.page()`, os `analytics.track()` e os hosts da CSP.
+  - **`window.track(nome, params)`** (em `Tracking.astro`) passa a ser o ponto único de eventos personalizados e envia para o GA4. Para incluir o PostHog no futuro, basta acrescentar a chamada ali.
+  - **Eventos (nomes no padrão do GA4, com `_`):** `clicked_desconto*` e `clicked_job_*` (no conteúdo, via `onclick="track('...')"`), `links_page_click`, `theme_toggle`, `language_switch`, `search_open`, `search_result_click`.
+  - **Carregamento:** GA4 e HubSpot continuam no `<head>`, assíncronos, como cada fornecedor recomenda. Adiar para depois do load faria o GA4 perder visitas curtas.
+- **Conteúdo:** o `main` não tinha nada novo. O `src/content/` passou a ser a fonte, e o `migrate-content.mjs` virou histórico: ele se recusa a rodar sem `_posts/`.
+- **Arquivos do Jekyll apagados:** `_posts`, `_layouts`, `_includes`, `_sass`, `_data`, `css`, o `admin/` antigo, `medium/`, `product-marketing/`, `images/`, `files/` (as duas pastas já estavam em `public/`), as páginas `.md` da raiz, `index.html`, `feed.xml`, `robots.txt`, `llms.txt`, `favicon.ico`, `_config.yml`, `Gemfile`, `_headers` e `.ruby-version`.
+- **Verificado depois da limpeza:** paridade 123/123 (106 iguais + 17 redirects), 0 links internos quebrados, 111 páginas na busca e eventos do GA4 chegando (`page_view`, `clicked_desconto`, `theme_toggle`), sem nenhuma requisição ao Segment.
+- **Depois do merge:**
+  - testes ao vivo em produção (`live-urls.mjs`, `live-browser.cjs`, login no `/admin/`);
+  - reenviar o sitemap no Search Console e no Bing;
+  - acompanhar cobertura, 404 e tráfego orgânico;
+  - avisar o fluxo do Marketing Brain / `revisor-anti-ia`: os posts passam a ir para `src/content/posts/pt-br/` (o `CONTENT_ENGINE.md` já está atualizado).
+- **Rollback:** no painel do Netlify, "Publish deploy" no último deploy do Jekyll (instantâneo), ou revert do merge.
 
 ### Redirects atuais (devem virar 301 no `_redirects`)
 

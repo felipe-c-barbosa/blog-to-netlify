@@ -1,10 +1,12 @@
 ---
-// Copiado literalmente de _includes/head.html (Jekyll). Não alterar IDs nem a ordem:
-// HubSpot (chat + forms), GA4 e Segment (inclui analytics.page() e os analytics.track() usados no conteúdo).
+// Scripts de tracking (IDs iguais aos do Jekyll): GA4 e HubSpot (chat + forms).
+// Carregamento conforme a recomendação de cada fornecedor: no <head>, assíncrono, sem adiar para depois
+// do load (adiar faz perder visitas curtas e o tempo de engajamento do GA4).
+//
+// window.track(nome, params) é o ponto único de eventos personalizados: componentes e o conteúdo
+// (onclick="track('clicked_desconto')") chamam só ele. Hoje envia para o GA4; para incluir outra
+// ferramenta no futuro (ex.: PostHog), basta acrescentar a chamada aqui.
 ---
-<!-- Hubspot Tracker -->
-<script is:inline type="text/javascript" id="hs-script-loader" async defer src="//js-na1.hs-scripts.com/50933491.js"></script>
-
 <!-- Analytics GA4 -->
 <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-QQNXJB6LH4"></script>
 <script is:inline>
@@ -12,15 +14,12 @@
 	function gtag() { dataLayer.push(arguments); }
 	gtag('js', new Date());
 	gtag('config', 'G-QQNXJB6LH4');
+
+	// Nomes de evento do GA4 aceitam só letras, números e "_"
+	window.track = function (name, params) {
+		gtag('event', String(name).replace(/[^A-Za-z0-9_]/g, '_'), params || {});
+	};
 </script>
 
-<!-- Segment -->
-<script is:inline>
-	!function () {
-		var analytics = window.analytics = window.analytics || []; if (!analytics.initialize) if (analytics.invoked) window.console && console.error && console.error("Segment snippet included twice."); else {
-			analytics.invoked = !0; analytics.methods = ["trackSubmit", "trackClick", "trackLink", "trackForm", "pageview", "identify", "reset", "group", "track", "ready", "alias", "debug", "page", "once", "off", "on"]; analytics.factory = function (t) { return function () { var e = Array.prototype.slice.call(arguments); e.unshift(t); analytics.push(e); return analytics } }; for (var t = 0; t < analytics.methods.length; t++) { var e = analytics.methods[t]; analytics[e] = analytics.factory(e) } analytics.load = function (t) { var e = document.createElement("script"); e.type = "text/javascript"; e.async = !0; e.src = ("https:" === document.location.protocol ? "https://" : "http://") + "cdn.segment.com/analytics.js/v1/" + t + "/analytics.min.js"; var n = document.getElementsByTagName("script")[0]; n.parentNode.insertBefore(e, n) }; analytics.SNIPPET_VERSION = "4.0.0";
-			analytics.load("xd0xhS5YNq6ISZIAzTJ8azaCFWkUpbiM");
-			analytics.page();
-		}
-	}();
-</script>
+<!-- Hubspot Tracker -->
+<script is:inline type="text/javascript" id="hs-script-loader" async defer src="//js-na1.hs-scripts.com/50933491.js"></script>
