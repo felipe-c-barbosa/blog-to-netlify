@@ -42,15 +42,21 @@ const s = t(Astro.props.lang);
   const list = document.getElementById('searchResults') as HTMLUListElement;
   const count = document.getElementById('searchCount') as HTMLElement;
   let opener: HTMLElement | null = null;
-  let pagefind: Pagefind | null = null;
+  let loading: Promise<Pagefind> | null = null;
   let active = -1;
 
-  async function loadPagefind() {
-    if (pagefind) return pagefind;
-    const url = '/pagefind/pagefind.js';
-    pagefind = (await import(/* @vite-ignore */ url)) as Pagefind;
-    await pagefind.options({ excerptLength: 24 });
-    return pagefind;
+  // Uma única promessa: várias teclas digitadas antes do índice carregar não podem reconfigurar
+  // o Pagefind no meio das buscas (isso anulava a busca final em conexões mais lentas).
+  function loadPagefind() {
+    if (!loading) {
+      const url = '/pagefind/pagefind.js';
+      loading = import(/* @vite-ignore */ url).then(async (pf: Pagefind) => {
+        await pf.options({ excerptLength: 24 });
+        return pf;
+      });
+      loading.catch(() => { loading = null; });
+    }
+    return loading;
   }
 
   const escapeHtml = (v: string) => v.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c] as string);
@@ -107,7 +113,7 @@ const s = t(Astro.props.lang);
   document.querySelectorAll('[data-search-open]').forEach((b) => b.addEventListener('click', open));
   dialog.querySelector('[data-search-close]')?.addEventListener('click', close);
   dialog.addEventListener('click', (e) => { if (e.target === dialog) close(); });
-  input.addEventListener('input', () => { run().catch(() => {}); });
+  input.addEventListener('input', () => { run().catch((err) => console.error('Busca indisponível', err)); });
 
   list.addEventListener('click', (e) => {
     const a = (e.target as Element).closest('a');
