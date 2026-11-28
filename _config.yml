@@ -70,6 +70,7 @@ sass:
 plugins: [jekyll-paginate, jekyll-sitemap, jekyll-redirect-from]
 exclude:
   - CONTENT_ENGINE.md
+  - migration
   - README.md
   - LICENSE
   - Gemfile
