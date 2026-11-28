@@ -6,3 +6,4 @@
 .ruby-version
 _site
 vendor/
+Gemfile.lock
