@@ -29,7 +29,9 @@ I recently saw that the activity PMs believe takes up most of their day is stake
 
 It seems natural. After all, Product is usually illustrated with this diagram:
 
-![Product Management Venn diagram](https://3lsqjy1sj7i027fcn749gutj-wpengine.netdna-ssl.com/wp-content/uploads/2018/03/f5a1115a-9fbd-4fbd-b734-debc30915def_pasted20image200-300x246.png)
+![Product Management Venn diagram: Business, Tech and UX, with the PM at the intersection](/images/posts/venn-product-management-en.svg)
+
+*Diagram by [Martin Eriksson, Mind the Product (2011)](https://www.mindtheproduct.com/what-exactly-is-a-product-manager/), redrawn for this blog.*
 
 If your function is seen as the one in the middle of other functions, it is fairly obvious that you will spend much of your time making sure people in those other areas understand, listen to and are aligned with your decisions.
 

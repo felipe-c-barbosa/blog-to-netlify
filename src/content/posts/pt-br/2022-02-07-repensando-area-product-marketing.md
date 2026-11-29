@@ -29,7 +29,9 @@ Esses tempos vi que a atividade que os PMs acreditam consumir mais tempo no seu 
 
 Parece natural, afinal, a área de Produto costuma estar ilustrada através desse diagrama aqui:
 
-![Diagrama Venn de Product Management](https://3lsqjy1sj7i027fcn749gutj-wpengine.netdna-ssl.com/wp-content/uploads/2018/03/f5a1115a-9fbd-4fbd-b734-debc30915def_pasted20image200-300x246.png)
+![Diagrama de Venn de Product Management: Negócio, Tecnologia e UX, com o PM na interseção](/images/posts/venn-product-management-pt.svg)
+
+*Diagrama de [Martin Eriksson, Mind the Product (2011)](https://www.mindtheproduct.com/what-exactly-is-a-product-manager/), redesenhado para este blog.*
 
 Se sua área é vista como a que está no meio de outras áreas é meio óbvio que você precisará estar boa parte do seu tempo fazendo com que pessoas dessas outras áreas entendam, escutem e estejam alinhadas nas suas decisões.
 

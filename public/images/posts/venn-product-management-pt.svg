@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 470" role="img" aria-labelledby="t d">
+  <title id="t">Diagrama de Venn de Product Management</title>
+  <desc id="d">Três círculos que se cruzam: Negócio, Tecnologia e UX. Na interseção dos três está o PM (Product Manager). Diagrama original de Martin Eriksson, Mind the Product, 2011.</desc>
+  <style>
+    text { font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .label { font-size: 26px; font-weight: 700; fill: #17141F; }
+    .pm { font-size: 22px; font-weight: 800; fill: #FFFFFF; letter-spacing: .5px; }
+  </style>
+  <rect x="1" y="1" width="598" height="468" rx="18" fill="#FAF9FC" stroke="#E6E1EE" stroke-width="2"/>
+  <circle cx="300" cy="175" r="140" fill="#3F04BF" fill-opacity=".16" stroke="#3F04BF" stroke-width="3"/>
+  <circle cx="219" cy="315" r="140" fill="#F25C05" fill-opacity=".16" stroke="#F25C05" stroke-width="3"/>
+  <circle cx="381" cy="315" r="140" fill="#7C5CFA" fill-opacity=".16" stroke="#7C5CFA" stroke-width="3"/>
+  <text class="label" x="300" y="110" text-anchor="middle">Negócio</text>
+  <text class="label" x="168" y="365" text-anchor="middle">Tecnologia</text>
+  <text class="label" x="432" y="365" text-anchor="middle">UX</text>
+  <rect x="266" y="248" width="68" height="40" rx="20" fill="#17141F"/>
+  <text class="pm" x="300" y="276" text-anchor="middle">PM</text>
+</svg>
