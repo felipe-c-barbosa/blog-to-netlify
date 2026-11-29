@@ -2,7 +2,7 @@
 
 Meu nome é Felipe e sou Product Marketing Manager no Nubank e também embaixador da Product Marketing Alliance no Brasil na cidade de São Paulo.
 
-Meu linkedin é https://www.linkedin.com/in/felipecardosobarbosa/ e você pode entrar em contato comigo por email felipe[at]felipebarbosa.me ou me chamar [diretamente via chat](https://www.felipebarbosa.me/sobre/#hs-chat-open).
+Meu linkedin é https://www.linkedin.com/in/felipecardosobarbosa/ e você pode entrar em contato comigo por email felipe[at]felipebarbosa.me.
 
 # Sobre esse site
 

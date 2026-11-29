@@ -5,4 +5,4 @@ menu: Contact
 menuOrder: 4
 ---
 
-You can talk to me through the [chat](#hs-chat-open) here on the site. I usually reply quickly.
+You can reach me on [LinkedIn](https://www.linkedin.com/in/felipecardosobarbosa/). I usually reply quickly.

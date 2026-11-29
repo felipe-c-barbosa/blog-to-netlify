@@ -283,7 +283,7 @@ Não quero que seja visto como "tudo aqui é o certo e se você faz diferente es
 
 É mais um artigo onde resolvi colocar no "papel" respostas para algumas dúvidas que costumo escutar sobre Marketing de Produto e a atuação de PMMs nas empresas.
 
-Espero que possa ajudar a comunidade e caso você tenha outras dúvidas e quiser conversar só me [chamar no chat](#hs-chat-open).
+Espero que possa ajudar a comunidade e caso você tenha outras dúvidas e quiser conversar só me [chamar no LinkedIn](https://www.linkedin.com/in/felipecardosobarbosa/).
 
 ---
 

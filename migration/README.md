@@ -73,7 +73,7 @@ O protótipo está em `prototipo/prototipo-blog.html` e é a referência dos com
 - O processador de Markdown padrão (Sätteri) foi testado com trechos reais dos posts. Ele preserva HTML bruto (iframes, scripts de tweet, `onclick` de eventos), tabelas GFM, âncoras nos títulos, destaque de código e aspas/travessões tipográficos.
 - **URLs:** cada conteúdo é publicado no `permalink` do front matter (`src/pages/[...slug].astro`). Permalinks sem barra final viram arquivo `.html`, como no Jekyll (`integrations/html-permalinks.mjs`).
 - **SEO:** `src/components/SEO.astro` reproduz o `head.html`. Na amostra, title, description, canonical, og:type, og:image, H1 e os tipos de JSON-LD ficaram idênticos ao baseline. Entraram também hreflang e og:locale:alternate.
-- **Tracking:** `src/components/Tracking.astro`, com GA4 e HubSpot (IDs iguais aos do Jekyll). O Segment foi removido na Fase 8 (ver abaixo).
+- **Tracking:** `src/components/Tracking.astro`, com GA4 (ID igual ao do Jekyll). O Segment foi removido na Fase 8 e o HubSpot depois da virada (ver abaixo).
 - **Footer:** `src/components/SharedFooter.astro`, com o mesmo HTML, classes e CSS do `_includes/shared-footer.html`. Só os textos mudam em EN.
 - **Indexação:** em deploy preview e branch deploy (`CONTEXT` do Netlify) toda página recebe `noindex`. Produção é indexada normalmente.
 - **CSP:** `gist.github.com` foi adicionado ao `script-src`.
@@ -175,7 +175,8 @@ Testes feitos contra produção e contra o Deploy Preview do PR #41. Para isso, 
 - **Segment removido** (não é mais usado). Saíram o snippet, o `analytics.page()`, os `analytics.track()` e os hosts da CSP.
   - **`window.track(nome, params)`** (em `Tracking.astro`) passa a ser o ponto único de eventos personalizados e envia para o GA4. Para incluir o PostHog no futuro, basta acrescentar a chamada ali.
   - **Eventos (nomes no padrão do GA4, com `_`):** `clicked_desconto*` e `clicked_job_*` (no conteúdo, via `onclick="track('...')"`), `links_page_click`, `theme_toggle`, `language_switch`, `search_open`, `search_result_click`.
-  - **Carregamento:** GA4 e HubSpot continuam no `<head>`, assíncronos, como cada fornecedor recomenda. Adiar para depois do load faria o GA4 perder visitas curtas.
+  - **Carregamento:** GA4 continua no `<head>`, assíncrono, como o Google recomenda. Adiar para depois do load faria o GA4 perder visitas curtas.
+- **HubSpot removido (depois da virada):** saíram o script (chat, forms e tracking), os hosts da CSP e a exceção das âncoras `#hs-` no `check:links`. Os 12 links "me chame no chat" do conteúdo (Contato, Sobre, Colaborações, desconto PM3, Product Stars e 3 posts, em PT e EN) passaram a apontar para o LinkedIn.
 - **Conteúdo:** o `main` não tinha nada novo. O `src/content/` passou a ser a fonte, e o `migrate-content.mjs` virou histórico: ele se recusa a rodar sem `_posts/`.
 - **Arquivos do Jekyll apagados:** `_posts`, `_layouts`, `_includes`, `_sass`, `_data`, `css`, o `admin/` antigo, `medium/`, `product-marketing/`, `images/`, `files/` (as duas pastas já estavam em `public/`), as páginas `.md` da raiz, `index.html`, `feed.xml`, `robots.txt`, `llms.txt`, `favicon.ico`, `_config.yml`, `Gemfile`, `_headers` e `.ruby-version`.
 - **Verificado depois da limpeza:** paridade 123/123 (106 iguais + 17 redirects), 0 links internos quebrados, 111 páginas na busca e eventos do GA4 chegando (`page_view`, `clicked_desconto`, `theme_toggle`), sem nenhuma requisição ao Segment.

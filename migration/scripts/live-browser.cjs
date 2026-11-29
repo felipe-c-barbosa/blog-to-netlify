@@ -1,9 +1,9 @@
-// Abre páginas com embeds e confere GA4 (page_view + eventos de track()), HubSpot e violações de CSP.
+// Abre páginas com embeds e confere GA4 (page_view + eventos de track()), a ausência de Segment e HubSpot e violações de CSP.
 // Uso: ONLY=prev PREVIEW=https://... node migration/scripts/live-browser.cjs   (ONLY=prod para produção)
 const { chromium } = require('playwright');
 const ORIGINS = { prod: 'https://felipebarbosa.me', prev: process.env.PREVIEW ?? 'https://deploy-preview-41--felipebarbosablog.netlify.app' };
 const PAGES = ['/', '/en/', '/startups-negocios-politica-sociedade/', '/medium/route-setup-javascript/', '/segura-o-churn/', '/desmistificando-product-led-growth/', '/cursos-growth/', '/miopia-em-marketing-e-posicionamento/', '/links/', '/desconto-curso-pm3/'];
-const TRACK = { gtag: /googletagmanager\.com\/gtag\/js/, ga4_hit: /(google-analytics\.com|www\.google\.com)\/g\/collect/, segment: /segment\.(com|io)/, hubspot: /js-na1\.hs-scripts\.com\/50933491\.js/ };
+const TRACK = { gtag: /googletagmanager\.com\/gtag\/js/, ga4_hit: /(google-analytics\.com|www\.google\.com)\/g\/collect/, segment: /segment\.(com|io)/, hubspot: /hs-scripts\.com|hubspot\.com|hsappstatic\.net|usemessages\.com/ };
 (async () => {
   const b = await chromium.launch({ proxy: { server: process.env.HTTPS_PROXY } });
   for (const [env, origin] of Object.entries(ORIGINS).filter(([e]) => e === (process.env.ONLY ?? e))) {
@@ -32,7 +32,7 @@ const TRACK = { gtag: /googletagmanager\.com\/gtag\/js/, ga4_hit: /(google-analy
         await p.waitForTimeout(7000); // o GA4 agrupa eventos e envia em lote alguns segundos depois
         extra = ` | links_page_click enviado: ${sent('links_page_click')}`;
       }
-      const tracked = Object.entries(seen).map(([k, n]) => (k === 'segment' ? `segment:${n ? 'AINDA CARREGA' : 'removido'}` : `${k}:${n ? 'ok' : '—'}`)).join(' ');
+      const tracked = Object.entries(seen).map(([k, n]) => (['segment', 'hubspot'].includes(k) ? `${k}:${n ? 'AINDA CARREGA' : 'removido'}` : `${k}:${n ? 'ok' : '—'}`)).join(' ');
       console.log(`${path}  ${tracked}${extra}`);
       for (const c of csp) console.log(`   CSP: ${c}`);
       await ctx.close();

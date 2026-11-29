@@ -69,7 +69,7 @@ for (const file of walk(dir)) {
     const target = url.pathname === page && url.hash ? { file } : resolve(url.pathname);
     if (!target) { problems.push({ page, href, problem: 'página não existe' }); continue; }
     const hash = decodeURIComponent(url.hash.slice(1));
-    if (hash && !hash.startsWith('hs-') && !ids(target.file).has(hash)) problems.push({ page, href, problem: `âncora #${hash} não existe` });
+    if (hash && !ids(target.file).has(hash)) problems.push({ page, href, problem: `âncora #${hash} não existe` });
   }
 }
 
