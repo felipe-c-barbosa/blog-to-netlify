@@ -207,9 +207,7 @@ Esse [artigo do Userlist mostra na prática essas 10 etapas](https://userlist.io
 9. Layer On a Trend (but Be Careful)
 10. Capture Your Positioning so It Can Be Shared (Positioning Canvas)
 
-No livro (e no artigo da Userlist) você terá todos os detalhes mas tem um template que a [April traz em um artigo do Hackernoon](https://hackernoon.com/obviously-awesome-a-product-positioning-exercise-604e8ced841e) que é bem interessante:
-
-![Positioning Template](https://hackernoon.com/hn-images/1*Dk84FmRW-j3bAcfQ2DefrA.png)
+No livro (e no artigo da Userlist) você terá todos os detalhes mas tem um template que a [April traz em um artigo do Hackernoon](https://hackernoon.com/obviously-awesome-a-product-positioning-exercise-604e8ced841e) que é bem interessante e vale a leitura.
 
 Um outro modelo bem famoso é o do livro *Crossing the Chasm*, do Geoffrey Moore. O *<a href="https://www.felipebarbosa.me/positioning-statement-o-que-e-como-escrever/" target="_blank" rel="noopener noreferrer">Positioning Statement Template</a>*:
 
