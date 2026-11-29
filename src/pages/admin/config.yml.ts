@@ -107,7 +107,7 @@ const config = {
         { label: 'Ordem no menu', name: 'menuOrder', widget: 'number', value_type: 'int', required: false, default: 99, i18n: 'duplicate' },
         {
           label: 'Modelo', name: 'template', widget: 'select', required: false, i18n: 'duplicate',
-          options: [{ label: 'Lista de posts de uma categoria', value: 'category' }, { label: 'Cards de /links', value: 'links' }],
+          options: [{ label: 'Lista de posts de uma categoria', value: 'category' }, { label: 'Cards de /links', value: 'links' }, { label: 'Formulário de contato', value: 'contact' }],
           hint: 'Vazio = página de texto. "Lista de posts" mostra, depois do texto, os posts da categoria escolhida abaixo.',
         },
         { label: 'Categoria (para "Lista de posts")', name: 'category', widget: 'select', required: false, options: categoryOptions, i18n: 'duplicate' },

@@ -65,8 +65,9 @@ const pages = defineCollection({
     description: translatable,
     menu: translatable,
     menuOrder: z.preprocess(emptyToUndefined, z.number().default(99)),
-    // Páginas com conteúdo gerado: "category" lista os posts de `category`; "links" renderiza src/data/links.yml
-    template: optionalEnum(['category', 'links']),
+    // Páginas com conteúdo gerado: "category" lista os posts de `category`; "links" renderiza src/data/links.yml;
+    // "contact" mostra o formulário de contato (Netlify Forms, src/components/ContactForm.astro)
+    template: optionalEnum(['category', 'links', 'contact']),
     category: optionalEnum(['marketing', 'produto', 'business']),
     draft: optionalBool,
     image: translatable,
