@@ -7,7 +7,8 @@ import CategoryChips from './CategoryChips.astro';
 import Pagination from './Pagination.astro';
 import { categoryLabel, formatDate, homePath, pagePath, t, type Lang } from '../i18n/ui';
 import { site } from '../site.config';
-import { entryDate, excerpt, normalizePermalink, readingTime, type Post } from '../lib/content';
+import { artSvg, type ArtCategory } from '../lib/art';
+import { entryDate, excerpt, normalizePermalink, readingTime, translationKey, type Post } from '../lib/content';
 
 export interface Props {
   lang: Lang;
@@ -19,6 +20,11 @@ export interface Props {
 const { lang, featured, posts, page, totalPages } = Astro.props;
 const s = t(lang);
 const isFirst = page === 1;
+// Arte do destaque: gerada a partir do slug e da categoria do post (src/lib/art.ts), salvo se houver imagem de capa.
+// A semente é a chave do arquivo (igual em PT e EN), então o mesmo post tem a mesma arte nos dois idiomas.
+const featuredArt = featured && !featured.data.image
+  ? artSvg({ seed: translationKey(featured), category: featured.data.categories as ArtCategory, width: 600, height: 270, idPrefix: 'featured', iconScale: 0.3 })
+  : undefined;
 ---
 <Base
   lang={lang}
@@ -43,7 +49,7 @@ const isFirst = page === 1;
     {isFirst && featured && (
       <a class="featured" href={normalizePermalink(featured.data.permalink)}>
         <div class="featured-art" aria-hidden="true">
-          {featured.data.image ? <img src={featured.data.image} alt="" loading="eager" /> : <div class="grid-lines"></div>}
+          {featured.data.image ? <img src={featured.data.image} alt="" loading="eager" /> : <Fragment set:html={featuredArt} />}
         </div>
         <div class="featured-body">
           <div class="meta"><span class="cat">{categoryLabel[lang][featured.data.categories]}</span></div>

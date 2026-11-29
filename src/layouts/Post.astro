@@ -3,6 +3,7 @@ import Base from './Base.astro';
 import { texts } from '../lib/settings';
 import { site } from '../site.config';
 import { categoryLabel, formatDate, homePath, t, type Lang } from '../i18n/ui';
+import { ogImageUrl } from '../lib/og';
 import { absoluteUrl, entryDate, metaDescription, normalizePermalink, readingTime, xmlDate, type Post } from '../lib/content';
 
 export interface Props {
@@ -48,7 +49,7 @@ const blogPosting = {
   url,
   mainEntityOfPage: { '@type': 'WebPage', '@id': url },
   keywords: d.categories,
-  image: d.image ? new URL(d.image, site.url).href : site.image,
+  image: d.image ? new URL(d.image, site.url).href : ogImageUrl(path),
 };
 const breadcrumb = {
   '@context': 'https://schema.org',

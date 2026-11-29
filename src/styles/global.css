@@ -144,11 +144,7 @@ button { font: inherit; color: inherit; }
     linear-gradient(135deg, var(--brand), color-mix(in srgb, var(--brand) 55%, var(--footer)));
 }
 .featured-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.featured-art .grid-lines {
-  position: absolute; inset: 0; opacity: .22;
-  background-image: linear-gradient(var(--bg) 1px, transparent 1px), linear-gradient(90deg, var(--bg) 1px, transparent 1px);
-  background-size: 32px 32px;
-}
+.featured-art svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .featured-body { padding: 32px; display: flex; flex-direction: column; gap: 14px; justify-content: center; }
 .featured-body h2 { font-size: 1.6rem; line-height: 1.2; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
 .featured-body p { margin: 0; color: var(--muted); line-height: 1.6; }

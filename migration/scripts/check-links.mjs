@@ -55,6 +55,11 @@ const problems = [];
 for (const file of walk(dir)) {
   const html = readFileSync(file, 'utf8');
   const page = '/' + relative(dir, file).replace(/index\.html$/, '');
+  // Imagem de compartilhamento gerada no build (/og/...png) precisa existir
+  for (const [, src] of html.matchAll(/<meta property="og:image" content="([^"]+)"/g)) {
+    const url = new URL(src, 'https://felipebarbosa.me');
+    if (HOSTS.includes(url.hostname) && !existsSync(join(dir, decodeURIComponent(url.pathname)))) problems.push({ page, href: src, problem: 'og:image não existe' });
+  }
   const main = html.match(/<main[\s\S]*<\/main>/)?.[0] ?? html.match(/<div id="main"[\s\S]*<footer/)?.[0] ?? html;
   for (const [, href] of main.matchAll(/<a\s[^>]*href="([^"]+)"/g)) {
     let url;

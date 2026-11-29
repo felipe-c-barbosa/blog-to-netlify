@@ -3,6 +3,7 @@
 import { site } from '../site.config';
 import { languages, ogLocale, type Lang } from '../i18n/ui';
 import { absoluteUrl, xmlDate } from '../lib/content';
+import { OG_HEIGHT, OG_WIDTH, ogImageUrl } from '../lib/og';
 
 export interface Props {
   lang: Lang;
@@ -24,7 +25,8 @@ const fullTitle = title ? `${title} | ${site.title}` : site.homeTitle[lang];
 const ogTitle = title ?? site.title;
 const url = absoluteUrl(path);
 const canonicalUrl = canonical ?? url;
-const ogImage = image ? new URL(image, site.url).href : site.image;
+// Imagem de capa do CMS, se houver; senão a imagem gerada no build para esta página (src/lib/og.ts)
+const ogImage = image ? new URL(image, site.url).href : ogImageUrl(path);
 
 // Netlify define CONTEXT no build. Branch deploys e deploy previews nunca são indexados.
 const ctx = process.env.CONTEXT;
@@ -54,6 +56,9 @@ const xDefault = alternates['pt-br'] ? absoluteUrl(alternates['pt-br']) : undefi
 <meta property="og:locale" content={ogLocale[lang]} />
 {hasPair && altEntries.filter(([l]) => l !== lang).map(([l]) => <meta property="og:locale:alternate" content={ogLocale[l]} />)}
 <meta property="og:image" content={ogImage} />
+{!image && <meta property="og:image:width" content={String(OG_WIDTH)} />}
+{!image && <meta property="og:image:height" content={String(OG_HEIGHT)} />}
+<meta property="og:image:alt" content={ogTitle} />
 <meta name="twitter:image" content={ogImage} />
 
 <!-- Google, Bing, Pinterest, Majestic and Facebook Meta Verification -->
