@@ -1,0 +1,18 @@
+---
+import { pagePath, t, type Lang } from '../i18n/ui';
+
+export interface Props { lang: Lang; current: number; total: number }
+const { lang, current, total } = Astro.props;
+const s = t(lang);
+---
+{total > 1 && (
+  <nav class="pagination" aria-label={s.pagination}>
+    {current > 1
+      ? <a class="btn" href={pagePath(lang, current - 1)} rel="prev">← {s.newer}</a>
+      : <span class="btn" aria-disabled="true">← {s.newer}</span>}
+    <span class="count">{s.pageOf.replace('{n}', String(current)).replace('{total}', String(total))}</span>
+    {current < total
+      ? <a class="btn" href={pagePath(lang, current + 1)} rel="next">{s.older} →</a>
+      : <span class="btn" aria-disabled="true">{s.older} →</span>}
+  </nav>
+)}

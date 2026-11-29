@@ -1,3 +1,0 @@
-# DEPRECATED: security headers are defined in netlify.toml ([[headers]]).
-# This file is intentionally not published by Jekyll (underscore prefix).
-# Do not add headers here — keep a single source of truth in netlify.toml.

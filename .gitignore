@@ -1,7 +1,8 @@
 *.DS_Store
-*.gem
-.bundle
-.sass-cache
-.jekyll-cache/
-.ruby-version
-_site
+
+# Astro
+node_modules/
+dist/
+.astro/
+# Gerado por npm run parity
+migration/baseline/astro-urls.json

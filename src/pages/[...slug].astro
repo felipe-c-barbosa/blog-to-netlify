@@ -1,0 +1,60 @@
+---
+// Publica cada post, página e artigo do Medium exatamente no `permalink` do front matter,
+// como o Jekyll faz hoje (PT na raiz, EN com permalink começando em /en/).
+import { getCollection, type CollectionEntry } from 'astro:content';
+import PostLayout from '../layouts/Post.astro';
+import PageLayout from '../layouts/Page.astro';
+import CategoryList from '../components/CategoryList.astro';
+import LinksList from '../components/LinksList.astro';
+import { categoryPath, languages } from '../i18n/ui';
+import { getAlternates, getPages, getPosts, langOf, routeSlug } from '../lib/content';
+import { enhanceHtml } from '../lib/html';
+
+type Item =
+  | { kind: 'post'; entry: CollectionEntry<'posts'>; prev?: CollectionEntry<'posts'>; next?: CollectionEntry<'posts'> }
+  | { kind: 'page'; entry: CollectionEntry<'pages'> }
+  | { kind: 'medium'; entry: CollectionEntry<'medium'> };
+
+export async function getStaticPaths() {
+  const items: Item[] = [];
+  for (const lang of languages) {
+    const posts = await getPosts(lang); // mais recente primeiro
+    // Como no Jekyll: "previous" é o post mais antigo, "next" o mais novo
+    posts.forEach((entry, i) => items.push({ kind: 'post', entry, prev: posts[i + 1], next: posts[i - 1] }));
+    (await getPages(lang)).forEach((entry) => items.push({ kind: 'page', entry }));
+  }
+  (await getCollection('medium')).forEach((entry) => items.push({ kind: 'medium', entry }));
+
+  const seen = new Map<string, string>();
+  return items.map((item) => {
+    const slug = routeSlug(item.entry.data.permalink);
+    const key = slug ?? '/';
+    if (seen.has(key)) throw new Error(`Permalink duplicado "${item.entry.data.permalink}" em ${seen.get(key)} e ${item.entry.id}`);
+    seen.set(key, item.entry.id);
+    return { params: { slug }, props: { item } };
+  });
+}
+
+const { item } = Astro.props as { item: Item };
+const lang = langOf(item.entry);
+const html = enhanceHtml(item.entry.rendered?.html ?? '');
+const headings = item.entry.rendered?.metadata?.headings ?? [];
+let alternates = item.kind === 'medium' ? {} : await getAlternates(item.entry);
+
+const template = item.kind === 'page' ? item.entry.data.template : undefined;
+const category = item.kind === 'page' ? item.entry.data.category : undefined;
+const categoryPosts = template === 'category' && category ? (await getPosts(lang)).filter((p) => p.data.categories === category) : [];
+// Páginas de categoria em PT têm par gerado em EN (src/pages/en/[category].astro)
+if (template === 'category' && category) alternates = { 'pt-br': categoryPath('pt-br', category), en: categoryPath('en', category) };
+---
+{item.kind === 'post' ? (
+  <PostLayout post={item.entry} lang={lang} alternates={alternates} headings={headings} prev={item.prev} next={item.next}>
+    <Fragment set:html={html} />
+  </PostLayout>
+) : (
+  <PageLayout entry={item.entry} lang={lang} alternates={alternates}>
+    <Fragment set:html={html} />
+    {template === 'category' && category && <CategoryList slot="after" lang={lang} category={category} posts={categoryPosts} />}
+    {template === 'links' && <LinksList slot="after" lang={lang} />}
+  </PageLayout>
+)}

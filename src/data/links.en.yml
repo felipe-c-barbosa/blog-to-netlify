@@ -1,0 +1,82 @@
+# Conteúdo da página /en/links (versão em inglês). Editável pelo Decap em /admin → "Configurações" → "Links (EN)".
+# Mesmo formato de src/data/links.yml. Links para páginas que só existem em português avisam "(in Portuguese)".
+# Cada item aceita:
+#   label       (obrigatório) texto do link
+#   url         (obrigatório) URL interna começando com "/" ou externa com "https://"
+#   description (opcional)    linha de apoio abaixo do label
+#   icon        (opcional)    linkedin, twitter, github, mail, rss, briefcase, user, folder, pencil, book, mic
+#   featured    (opcional)    true = card em destaque
+#   sameas      (opcional)    true = entra no schema.org sameAs (só perfis seus em outras redes)
+
+profile:
+  intro: "All my channels, writing and ways to reach me in one place."
+
+groups:
+  - title: "Find me"
+    items:
+      - label: "LinkedIn"
+        description: "Where I post most often"
+        url: "https://www.linkedin.com/in/felipecardosobarbosa/"
+        icon: linkedin
+        sameas: true
+        featured: true
+      - label: "X / Twitter"
+        url: "https://twitter.com/felipecb_"
+        icon: twitter
+        sameas: true
+      - label: "GitHub"
+        url: "https://github.com/felipe-c-barbosa"
+        icon: github
+        sameas: true
+
+  - title: "Work with me"
+    items:
+      - label: "Consulting"
+        description: "Product Marketing for B2B companies"
+        url: "https://consultoria.felipebarbosa.me"
+        icon: briefcase
+        featured: true
+      - label: "Get in touch"
+        description: "Chat or form, I reply quickly"
+        url: "/en/contact/"
+        icon: mail
+      - label: "About me"
+        url: "/en/about/"
+        icon: user
+
+  - title: "What I write about"
+    items:
+      - label: "Posts about Marketing"
+        url: "/en/marketing/"
+        icon: pencil
+      - label: "Posts about Product"
+        url: "/en/product/"
+        icon: pencil
+      - label: "Posts about Business"
+        url: "/en/business/"
+        icon: pencil
+      - label: "Subscribe via RSS"
+        description: "The English posts in your feed reader"
+        url: "/en/feed.xml"
+        icon: rss
+
+  - title: "Resources and lists (in Portuguese)"
+    items:
+      - label: "Books for professionals"
+        description: "My business and management library"
+        url: "/livros-para-profissionais/"
+        icon: book
+      - label: "Recent reading"
+        url: "/leituras-recentes/"
+        icon: book
+      - label: "Product Marketing jobs"
+        description: "Openings at Brazilian companies"
+        url: "/product-marketing/vagas.html"
+        icon: briefcase
+      - label: "Talks and features"
+        description: "Events, podcasts, articles and webinars"
+        url: "/eventos-podcasts-artigos-webinars/"
+        icon: mic
+      - label: "Old Medium articles"
+        url: "/medium/"
+        icon: pencil

@@ -1,0 +1,71 @@
+---
+// Tags de SEO equivalentes às de _includes/head.html, mais hreflang para PT/EN.
+import { site } from '../site.config';
+import { languages, ogLocale, type Lang } from '../i18n/ui';
+import { absoluteUrl, xmlDate } from '../lib/content';
+
+export interface Props {
+  lang: Lang;
+  title?: string; // sem o sufixo " | Felipe Barbosa"
+  description: string;
+  path: string; // permalink da página (base do og:url e do canonical)
+  canonical?: string; // canonical explícito (ex.: artigos do Medium)
+  type?: 'website' | 'article';
+  image?: string;
+  published?: Date;
+  modified?: Date;
+  alternates?: Partial<Record<Lang, string>>;
+  noindex?: boolean;
+}
+
+const { lang, title, description, path, canonical, type = 'website', image, published, modified, alternates = {}, noindex = false } = Astro.props;
+
+const fullTitle = title ? `${title} | ${site.title}` : site.homeTitle[lang];
+const ogTitle = title ?? site.title;
+const url = absoluteUrl(path);
+const canonicalUrl = canonical ?? url;
+const ogImage = image ? new URL(image, site.url).href : site.image;
+
+// Netlify define CONTEXT no build. Branch deploys e deploy previews nunca são indexados.
+const ctx = process.env.CONTEXT;
+const isPreview = ctx === 'deploy-preview' || ctx === 'branch-deploy';
+const robots = noindex || isPreview ? 'noindex' : undefined;
+
+const altEntries = languages.filter((l) => alternates[l]).map((l) => [l, absoluteUrl(alternates[l] as string)] as const);
+const hasPair = altEntries.length > 1;
+const xDefault = alternates['pt-br'] ? absoluteUrl(alternates['pt-br']) : undefined;
+---
+<title>{fullTitle}</title>
+<meta name="description" content={description} />
+{robots && <meta name="robots" content={robots} />}
+
+<!-- Open Graph Tags -->
+<meta property="og:title" content={ogTitle} />
+<meta property="og:site_name" content={site.title} />
+<meta property="og:type" content={type} />
+{published && <meta property="article:published_time" content={xmlDate(published)} />}
+{published && <meta property="article:modified_time" content={xmlDate(modified ?? published)} />}
+{type === 'article' && <meta property="article:author" content={`${site.url}/sobre/`} />}
+<meta property="og:description" content={description} />
+<meta property="og:url" content={url} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content={`@${site.twitter}`} />
+<meta name="twitter:creator" content={`@${site.twitter}`} />
+<meta property="og:locale" content={ogLocale[lang]} />
+{hasPair && altEntries.filter(([l]) => l !== lang).map(([l]) => <meta property="og:locale:alternate" content={ogLocale[l]} />)}
+<meta property="og:image" content={ogImage} />
+<meta name="twitter:image" content={ogImage} />
+
+<!-- Google, Bing, Pinterest, Majestic and Facebook Meta Verification -->
+<meta name="google-site-verification" content="wAtOt92GCvuANIDEh57uq0aeHzYwrz0sEUcsaV3N5cw" />
+<meta name="msvalidate.01" content="0B1F01B24803CA31E5C061EF7B0A4028" />
+<meta name="p:domain_verify" content="d72cf7bc337b684cc4d1534088677fda" />
+<meta property="fb:pages" content="240597259611282" />
+
+<!-- Canonical + idiomas -->
+<link rel="canonical" href={canonicalUrl} />
+{hasPair && altEntries.map(([l, href]) => <link rel="alternate" hreflang={l === 'pt-br' ? 'pt-BR' : l} href={href} />)}
+{hasPair && xDefault && <link rel="alternate" hreflang="x-default" href={xDefault} />}
+
+<!-- RSS -->
+<link rel="alternate" type="application/rss+xml" title={site.title} href={`${site.url}/feed.xml`} />

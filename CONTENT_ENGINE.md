@@ -9,7 +9,7 @@ Um draft só pode virar branch `cms/posts/{slug}` quando cumprir todos os pontos
 1. Brief preenchido no Marketing Brain.
 2. Comparação com o corpus de estilo do Felipe.
 3. `anti-ai-lint --profile felipe_barbosa --report --gate blog-publish` com gate aprovado.
-4. Frontmatter pronto com `layout`, `title`, `author`, `permalink` e `categories`.
+4. Front matter pronto com `title`, `author`, `permalink` e `categories` (o campo `layout` deixou de existir na versão em Astro).
 
 ## Fluxo recomendado
 
@@ -18,7 +18,7 @@ Um draft só pode virar branch `cms/posts/{slug}` quando cumprir todos os pontos
 3. Gerar o draft em `temp/` no Marketing Brain.
 4. Rodar o scorecard e o gate no `revisor-anti-ia`.
 5. Criar a branch `cms/posts/{slug}`.
-6. Salvar o post em `_posts/YYYY-MM-DD-{slug}.md`.
+6. Salvar o post em `src/content/posts/pt-br/AAAA-MM-DD-{slug}.md`. A tradução, quando houver, vai em `src/content/posts/en/` com o mesmo nome de arquivo e um permalink começando em `/en/`.
 7. Abrir e revisar no DecapCMS.
 
 ## Revisão humana de 10-20 minutos

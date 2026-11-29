@@ -1,0 +1,1833 @@
+[
+  {
+    "url": "/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Felipe Barbosa - Marketing, Produto e Estratégia de Negócios.",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Um blog sobre Marketing, Produto e Estratégia.",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/12-livros-que-todos-os-profissionais-de-product-marketing-deveriam-ler/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "12 livros que todos os profissionais de product marketing deveriam ler | Felipe Barbosa",
+    "description": "Esse artigo eu publiquei originalmente no blog do Product Marketing Brasil.",
+    "canonical": "https://felipebarbosa.me/12-livros-que-todos-os-profissionais-de-product-marketing-deveriam-ler/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "12 livros que todos os profissionais de product marketing deveriam ler",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/2015-rdsummit-produto/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "O ano é 2015 e isso era falado sobre produto no RD Summit | Felipe Barbosa",
+    "description": "Foi no ano de 2015 que comecei a me interessar e estudar sobre Product Management. Nesse mesmo ano fui pela segunda vez no RD Summit e resolvi priorizar as p...",
+    "canonical": "https://felipebarbosa.me/2015-rdsummit-produto/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "O ano é 2015 e isso era falado sobre produto no RD Summit",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/404.html",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Alguma coisa errada aconteceu! | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/404.html",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Alguma coisa errada aconteceu!",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/5-comunidades-para-profissionais-de-marketing-de-produto/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "5 comunidades para profissionais de Marketing de Produto | Felipe Barbosa",
+    "description": "Já compartilhei anteriormente 12 livros que todos profissionais de Marketing de Produto deveriam ler. Agora quero dar dicas de comunidades onde é possível se...",
+    "canonical": "https://felipebarbosa.me/5-comunidades-para-profissionais-de-marketing-de-produto/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "5 comunidades para profissionais de Marketing de Produto",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/automacao-de-marketing-101/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Automação de Marketing 101 | Felipe Barbosa",
+    "description": "Eu costumo escrever aqui sobre Marketing sempre levando mais para um lado de Product Marketing ou assuntos mais estratégicos. Falo pouco sobre algum assunto ...",
+    "canonical": "https://felipebarbosa.me/automacao-de-marketing-101/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Automação de Marketing 101",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/b2b/",
+    "kind": "redirect",
+    "target": "/business/"
+  },
+  {
+    "url": "/breve-historia-account-based-marketing/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Uma breve história minha com Account Based Marketing | Felipe Barbosa",
+    "description": "Mexendo em uns arquivos antigos encontrei um ebook chamado “ABM: The key to B2B Success” do ano de 2015! Como nos últimos anos trabalhei em empresas que ou i...",
+    "canonical": "https://felipebarbosa.me/breve-historia-account-based-marketing/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Uma breve história minha com Account Based Marketing",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/business/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Artigos sobre Business | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/business/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Artigos sobre Business",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/carreira-marketing-produto/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Minha carreira em Marketing e Produto | Felipe Barbosa",
+    "description": "Esse mês de janeiro começou com muitas mudanças profissionais que também afetaram decisões sobre minha vida pessoal. No fim do ano passado eu estava tendo um...",
+    "canonical": "https://felipebarbosa.me/carreira-marketing-produto/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Minha carreira em Marketing e Produto",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/chatgpt-gtm/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "O mercado tech não aprende com os erros - o caso do GTM do ChatGPT | Felipe Barbosa",
+    "description": "O mercado tech não aprende com os erros. E o caso do ChatGPT mostra isso. Mas antes, vamos voltar no tempo. Vocês lembram onde estavam quando o Slack teve to...",
+    "canonical": "https://felipebarbosa.me/chatgpt-gtm/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "O mercado tech não aprende com os erros - o caso do GTM do ChatGPT",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/cliente-satisfeito/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Cliente Satisfeito... e daí? | Felipe Barbosa",
+    "description": "Esse texto eu escrevi em um blog pessoal que tive chamado V13 Marketing. O texto é de janeiro de 2011 e achei interessante revisitá-lo. Vamos lá?",
+    "canonical": "https://felipebarbosa.me/cliente-satisfeito/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Cliente Satisfeito... e daí?",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/como-posicionar-produtos-de-tecnologia/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Como posicionar produtos de tecnologia | Felipe Barbosa",
+    "description": "Esse artigo eu publiquei originalmente no blog do Product Marketing Brasil. Ele é inspirado na parte sobre Posicionamento do livro Crossing the Chasm.",
+    "canonical": "https://felipebarbosa.me/como-posicionar-produtos-de-tecnologia/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Como posicionar produtos de tecnologia",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/concorrencia-produto/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Como lidar com a concorrência ao seu produto? | Felipe Barbosa",
+    "description": "Tenho a lembrança de uma vez escutar de um professor que definir a concorrência da sua empresa e do seu produto era uma questão de escolha.",
+    "canonical": "https://felipebarbosa.me/concorrencia-produto/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Como lidar com a concorrência ao seu produto?",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/contato/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Quer entrar em contato comigo? | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/contato/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Quer entrar em contato comigo?",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/curso-pm3-review/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Vale a pena fazer o curso de Product Management da PM3? Uma review. | Felipe Barbosa",
+    "description": "Eu fiquei um bom tempo pensando se deveria ou não comprar o curso de Product Management da PM3 mas em janeiro desse ano (2020), depois de uma mudança profiss...",
+    "canonical": "https://felipebarbosa.me/curso-pm3-review/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Vale a pena fazer o curso de Product Management da PM3? Uma review.",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/cursos-growth/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Cursos de Growth para profissionais de Marketing e Produto | Felipe Barbosa",
+    "description": "Hoje vi uma postagem no LinkedIn sobre um Product Manager do Google Maps falando que vê no mercado um monte de gente oferecendo cursos caros com hacks sobre ...",
+    "canonical": "https://felipebarbosa.me/cursos-growth/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Cursos de Growth para profissionais de Marketing e Produto",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/cursos-marketing-de-produto/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Cursos de Marketing de Produto | Felipe Barbosa",
+    "description": "Product Marketing é uma atividade que tem ganhado destaque no mercado brasileiro e cada vez mais pessoas se interessam em começar a trabalhar como Product Ma...",
+    "canonical": "https://felipebarbosa.me/cursos-marketing-de-produto/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Cursos de Marketing de Produto",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/data/",
+    "kind": "redirect",
+    "target": "/business/"
+  },
+  {
+    "url": "/definicao-produto-marketing/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "O que é um Produto? Uma Visão da Literatura de Marketing | Felipe Barbosa",
+    "description": "Se você perguntar para a maioria dos executivos, founders ou gerentes o que é o produto deles, a resposta intuitiva quase sempre vem em formato de objeto fís...",
+    "canonical": "https://felipebarbosa.me/definicao-produto-marketing/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "O que é um Produto? Uma Visão da Literatura de Marketing",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/desconto-curso-pm3/",
+    "kind": "redirect",
+    "target": "/curso-pm3-review/"
+  },
+  {
+    "url": "/desmistificando-product-led-growth/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Desmistificando o Product Led Growth | Felipe Barbosa",
+    "description": "Com certeza Product Led Growth (PLG) vai ser o assunto no universo das startups SaaS aqui no Brasil. Ano passado com o tema no RD Summit, agora com a própria...",
+    "canonical": "https://felipebarbosa.me/desmistificando-product-led-growth/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Desmistificando o Product Led Growth",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/developer-marketing/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Developer Marketing | Felipe Barbosa",
+    "description": "Em diferentes fases da minha vida profissional eu trabalhei em produtos que tinham como público pessoas técnicas. O perfil era desde pessoas desenvolvedoras ...",
+    "canonical": "https://felipebarbosa.me/developer-marketing/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Developer Marketing",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/drops-reativando-substack.html",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Drops #1: Reativando meu Substack, Sparkling Sales Engineer e Reposicionamento | Felipe Barbosa",
+    "description": "Drops, um novo segmento de conteúdo que replica minhas publicações no Substack com posts focados em abordar temas diversos de maneira breve e compartilhar links importantes.",
+    "canonical": "https://felipebarbosa.me/drops-reativando-substack",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Drops #1: Reativando meu Substack, Sparkling Sales Engineer e Reposicionamento",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/duvidas-comuns-product-marketing/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Dúvidas comuns sobre Product Marketing nas empresas | Felipe Barbosa",
+    "description": "Desde 2018 eu procuro participar de comunidades, eventos, encontros e conversas com profissionais e empresas implementando ou desenvolvendo a disciplina de P...",
+    "canonical": "https://felipebarbosa.me/duvidas-comuns-product-marketing/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Dúvidas comuns sobre Product Marketing nas empresas",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/elementos-estrategia-product-led-growth/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Elementos de uma estratégia de Product Led Growth | Felipe Barbosa",
+    "description": "No texto que escrevi sobre Product Led Growth eu falei de algumas atividades que já eram comuns em empresas SaaS antes de se falar sobre PLG. Agora quero ser...",
+    "canonical": "https://felipebarbosa.me/elementos-estrategia-product-led-growth/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Elementos de uma estratégia de Product Led Growth",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/essencia-estrategica-posicionamento/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "A Essência Estratégica do Posicionamento | Felipe Barbosa",
+    "description": "No cenário competitivo e saturado do mercado atual, onde os consumidores são constantemente bombardeados com uma infinidade de opções, destacar-se tornou-se ...",
+    "canonical": "https://felipebarbosa.me/essencia-estrategica-posicionamento/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "A Essência Estratégica do Posicionamento",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/estrategia-go-to-market/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Pensando a estratégia de Go-To-Market | Felipe Barbosa",
+    "description": "Caso você trabalhe em times de Marketing ou Produto já deve ter ouvido o termo Go-To-Market (GTM). Com uma preocupação maior nas empresas de tecnologia em se...",
+    "canonical": "https://felipebarbosa.me/estrategia-go-to-market/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Pensando a estratégia de Go-To-Market",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/eventos-podcasts-artigos-webinars/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Colaborações em eventos, podcasts, artigos e webinars | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/eventos-podcasts-artigos-webinars/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Colaborações em eventos, podcasts, artigos e webinars",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/exemplo-estrutura-onboarding-produto/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Exemplo real de como pensar a estrutura do Onboarding do seu produto | Felipe Barbosa",
+    "description": "Esses dias eu estava mexendo pelos meus arquivos no Google Drive e encontrei uma pasta com muitos arquivos criados quando trabalhei no Route. Um criado no in...",
+    "canonical": "https://felipebarbosa.me/exemplo-estrutura-onboarding-produto/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Exemplo real de como pensar a estrutura do Onboarding do seu produto",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/feed.xml",
+    "kind": "file"
+  },
+  {
+    "url": "/ferramentas/",
+    "kind": "redirect",
+    "target": "/sobre/"
+  },
+  {
+    "url": "/fluencia-tecnologica/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Fluência Tecnológica - Você fala esse novo idioma? | Felipe Barbosa",
+    "description": "Transformação Digital é a buzzword do momento. Mas qualquer transformação vai depender de quanto as pessoas estão preparadas para mudar.",
+    "canonical": "https://felipebarbosa.me/fluencia-tecnologica/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Fluência Tecnológica - Você fala esse novo idioma?",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/growth-hacking-marketing/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Growth Hacking é Marketing! | Felipe Barbosa",
+    "description": "Até o final de 2013 eu nunca havia ouvido falar sobre Growth Hacking. A primeira vez que ouvi foi em uma conversa a respeito de uma vaga para trabalhar com M...",
+    "canonical": "https://felipebarbosa.me/growth-hacking-marketing/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Growth Hacking é Marketing!",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/hacking-growth/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "A opinião mais sincera do livro Hacking Growth que você vai ler | Felipe Barbosa",
+    "description": "Acompanho o Sean Ellis e o Morgan Brown faz um tempo já mas confesso que esse livro não me atraiu em um primeiro momento. Me perguntava: Será que vale a pena...",
+    "canonical": "https://felipebarbosa.me/hacking-growth/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "A opinião mais sincera do livro Hacking Growth que você vai ler",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/ia-dia-a-dia-profissional-marketing/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Um breve texto sobre uso de IA no dia a dia do profissional de Marketing | Felipe Barbosa",
+    "description": "Nas últimas semanas eu mergulhei mais profundamente no universo de Inteligência Artificial. Se no ano passado eu estava molhando os pés aos poucos esse ano m...",
+    "canonical": "https://felipebarbosa.me/ia-dia-a-dia-profissional-marketing/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Um breve texto sobre uso de IA no dia a dia do profissional de Marketing",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/ia-product-marketing-guia-pmm/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Como usar IA no trabalho de Product Marketing: guia prático para PMMs | Felipe Barbosa",
+    "description": "Tem duas conversas sobre IA e PMM que me cansam. A primeira: “a IA vai substituir os PMMs.” A segunda: “a IA é apenas uma ferramenta, não muda nada de fundam...",
+    "canonical": "https://felipebarbosa.me/ia-product-marketing-guia-pmm/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Como usar IA no trabalho de Product Marketing: guia prático para PMMs",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/incerteza-certa/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "A incerteza certa | Felipe Barbosa",
+    "description": "Estou lendo um livro chamado Not a Scientist: How Politicians Mistake, Misrepresent, and Utterly Mangle Science onde o autor mostra como políticos jogam com ...",
+    "canonical": "https://felipebarbosa.me/incerteza-certa/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "A incerteza certa",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/jobs-to-be-done-definicao/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Jobs To Be Done, uma definição | Felipe Barbosa",
+    "description": "Sei que por aí existem diversos textos bem completos sobre a definição de Jobs To Be Done além de livros muito bons sobre o assunto. Então, por que resolvi e...",
+    "canonical": "https://felipebarbosa.me/jobs-to-be-done-definicao/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Jobs To Be Done, uma definição",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/jobs-to-be-done-product-led-growth/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Usando Jobs To Be Done em Product Led Growth | Felipe Barbosa",
+    "description": "Esse artigo eu publiquei no dia 12 de dezembro de 2019 no Medium da JTBD+. Nele eu falo sobre como a teoria do Jobs To Be Done e Product Led Growth combinam ...",
+    "canonical": "https://felipebarbosa.me/jobs-to-be-done-product-led-growth/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Usando Jobs To Be Done em Product Led Growth",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/jobs-to-be-done-product-marketing/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Usando Jobs To Be Done em Product Marketing | Felipe Barbosa",
+    "description": "Quando falamos sobre Jobs To Be Done é comum estarmos nos referindo ao seu uso para inovação e desenvolvimento de novos produtos. Mas será que a teoria só po...",
+    "canonical": "https://felipebarbosa.me/jobs-to-be-done-product-marketing/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Usando Jobs To Be Done em Product Marketing",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/lancamento-de-novidades-produto/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "A importância de ter um processo de lançamentos de novidades do produto | Felipe Barbosa",
+    "description": "Na minha experiência profissional eu já me envolvi ativamente com lançamentos de produtos e de funcionalidades, mas apesar disso nunca tinha parado para refl...",
+    "canonical": "https://felipebarbosa.me/lancamento-de-novidades-produto/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "A importância de ter um processo de lançamentos de novidades do produto",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/leituras-recentes/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Quais os livros que tenho lido recentemente? | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/leituras-recentes/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Quais os livros que tenho lido recentemente?",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/leituras-recomendadas/",
+    "kind": "redirect",
+    "target": "/leituras-recentes/"
+  },
+  {
+    "url": "/links/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Todos os meus links | Felipe Barbosa",
+    "description": "Todos os meus canais, conteúdos e formas de falar comigo em um lugar só. Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/links/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Todos os meus links",
+    "jsonLd": [
+      "Person",
+      "ProfilePage",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/linktree/",
+    "kind": "redirect",
+    "target": "/links/"
+  },
+  {
+    "url": "/livros-para-profissionais/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Livros Técnicos e de Gestão para Profissionais | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/livros-para-profissionais/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Livros Técnicos e de Gestão para Profissionais",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/livros-para-profissionais/livros-marketing.html",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Enciclopédia Estratégica do Marketing: Uma Análise da Biblioteca Essencial | Felipe Barbosa",
+    "description": "Uma dissecção da biblioteca essencial para o profissional de marketing moderno, categorizada por paradigmas de pensamento.",
+    "canonical": "https://felipebarbosa.me/livros-para-profissionais/livros-marketing",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Enciclopédia Estratégica do Marketing: Uma Análise da Biblioteca Essencial",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/livros-para-profissionais/livros-produto.html",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Análise Crítica e Curadoria do Cânone de Gestão de Produtos: Um Relatório Profundo sobre a Bibliografia | Felipe Barbosa",
+    "description": "Uma análise detalhada e tabela consolidada dos livros da minha biblioteca, cobrindo desde metodologias ágeis até psicologia do usuário.",
+    "canonical": "https://felipebarbosa.me/livros-para-profissionais/livros-produto",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Análise Crítica e Curadoria do Cânone de Gestão de Produtos: Um Relatório Profundo sobre a Bibliografia",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/livros-para-profissionais/livros-startups.html",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Análise Sistêmica da Bibliografia Essencial para o Ecossistema de Startups | Felipe Barbosa",
+    "description": "Da validação de hipóteses à engenharia de crescimento exponencial: um mapa das principais obras do ecossistema de startups.",
+    "canonical": "https://felipebarbosa.me/livros-para-profissionais/livros-startups",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Análise Sistêmica da Bibliografia Essencial para o Ecossistema de Startups",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/llms.txt",
+    "kind": "file"
+  },
+  {
+    "url": "/marca-estrategia-acoes/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Marca, estratégia e ações, o que vem primeiro? | Felipe Barbosa",
+    "description": "Ontem cometi o “erro” de responder a um tweet do Líder de Estratégia em Produto da Basecamp no qual ele fazia um contraponto aos ataques a Apple sobre ela la...",
+    "canonical": "https://felipebarbosa.me/marca-estrategia-acoes/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Marca, estratégia e ações, o que vem primeiro?",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/marketing-de-produto/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Marketing de Produto é o Marketing raiz | Felipe Barbosa",
+    "description": "Hoje em dia quando se fala em Marketing é comum associarmos a Mídia, Publicidade, Propaganda e tudo que envolve Promoção. Nem sempre foi assim: houve uma épo...",
+    "canonical": "https://felipebarbosa.me/marketing-de-produto/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Marketing de Produto é o Marketing raiz",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/marketing-de-produtos-enterprise/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "1 ano trabalhando com Marketing de produtos Enterprise | Felipe Barbosa",
+    "description": "Esses tempos me perguntaram quais eram as diferenças que eu via no meu trabalho com Marketing durante meu tempo no Route e na Umbler e agora no Grupo A no ti...",
+    "canonical": "https://felipebarbosa.me/marketing-de-produtos-enterprise/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "1 ano trabalhando com Marketing de produtos Enterprise",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/marketing-em-startups-vida-real/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Marketing nas Startups da vida real | Felipe Barbosa",
+    "description": "Durante a faculdade de Administração eu lembro que quando líamos e conversávamos sobre casos de sucesso de gestão, os exemplos eram sempre a General Eletric,...",
+    "canonical": "https://felipebarbosa.me/marketing-em-startups-vida-real/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Marketing nas Startups da vida real",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/marketing-estrategico-tatico-operacional/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Precisamos falar sobre Marketing estratégico, tático e operacional | Felipe Barbosa",
+    "description": "O universo do Marketing de tempo em tempo testa minha paciência com relação a alguns especialistas por aí.",
+    "canonical": "https://felipebarbosa.me/marketing-estrategico-tatico-operacional/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Precisamos falar sobre Marketing estratégico, tático e operacional",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/marketing/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Artigos sobre Marketing | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/marketing/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Artigos sobre Marketing",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/medium/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Artigos antigos publicados no Medium | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/medium/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Artigos antigos publicados no Medium",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/medium/a-era-do-marketing-de-xalala/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "A Era do Marketing de Xalalá | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/medium/a-era-do-marketing-de-xalala/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "A Era do Marketing de Xalalá",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/medium/follow-these-steps-and-send-your-first-email-using-route/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Follow these steps and send your first email using Route | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipecbarbosa.medium.com/follow-these-steps-and-send-your-first-email-using-route-46eba0e88330",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Follow these steps and send your first email using Route",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/medium/learn-everything-about-route-email-feature/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Learn everything about Route Email feature | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipecbarbosa.medium.com/learn-everything-about-route-email-feature-7fbee4c11183",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Learn everything about Route Email feature",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/medium/o-jornalista-o-marketeiro-e-o-poder-da-des-informacao/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "O Jornalista, O Marketeiro e o Poder da (Des)Informação. | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/medium/o-jornalista-o-marketeiro-e-o-poder-da-des-informacao/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "O Jornalista, O Marketeiro e o Poder da (Des)Informação.",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/medium/o-marketing-nas-startups/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "O Marketing Nas Startups | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/medium/o-marketing-nas-startups/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "O Marketing Nas Startups",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/medium/route-setup-javascript/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Route Setup - JavaScript | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipecbarbosa.medium.com/route-setup-javascript-90fe2faab574",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Route Setup - JavaScript",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/medium/understanding-your-audience-better-with-personas/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Understanding your audience better with personas | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipecbarbosa.medium.com/understanding-your-audience-better-with-personas-6608a559d71f",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Understanding your audience better with personas",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/medium/using-keywords-like-a-pro/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Using keywords like a pro | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipecbarbosa.medium.com/using-keywords-like-a-pro-fc05c003f144",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Using keywords like a pro",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/medium/what-are-the-benefits-of-marketing-automation/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "What are the benefits of Marketing Automation? | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipecbarbosa.medium.com/what-are-the-benefits-of-marketing-automation-edcc0ac4a43f",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "What are the benefits of Marketing Automation?",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/medium/why-is-content-marketing-important-to-marketing-automation/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Why is content marketing important to Marketing Automation? | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipecbarbosa.medium.com/why-is-content-marketing-important-to-marketing-automation-402317035bc4",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Why is content marketing important to Marketing Automation?",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/miopia-em-marketing-e-posicionamento/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Posicionamento e Miopia em Marketing - Como seu produto pode conquistar um lugar privilegiado na mente dos seus clientes | Felipe Barbosa",
+    "description": "Existem dois conceitos dentro de Marketing que eu gosto muito: Miopia em Marketing e Posicionamento. São duas ideias que surgiram mais ou menos no fim da déc...",
+    "canonical": "https://felipebarbosa.me/miopia-em-marketing-e-posicionamento/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Posicionamento e Miopia em Marketing - Como seu produto pode conquistar um lugar privilegiado na mente dos seus clientes",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/naming-marcas-produtos/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "O que você precisa saber sobre naming de Marcas e Produtos | Felipe Barbosa",
+    "description": "Nos últimos meses tenho estudado sobre a criação e definição de nomes de produtos e marcas. Resolvi escrever esse artigo para compartilhar o que tenho encont...",
+    "canonical": "https://felipebarbosa.me/naming-marcas-produtos/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "O que você precisa saber sobre naming de Marcas e Produtos",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/nos-tornamos-refens-pesquisas/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Nos tornamos reféns das pesquisas? | Felipe Barbosa",
+    "description": "Esse artigo eu escrevi em 2011 para um blog que eu colaborava chamado Amo Marketing. Volta e meia eu me pegava pensando sobre esse texto porque lembro que ge...",
+    "canonical": "https://felipebarbosa.me/nos-tornamos-refens-pesquisas/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Nos tornamos reféns das pesquisas?",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/novo-blog/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Finalmente meu novo blog está no ar | Felipe Barbosa",
+    "description": "Esse é o novo felipebarbosa.me.",
+    "canonical": "https://felipebarbosa.me/novo-blog/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Finalmente meu novo blog está no ar",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/o-produto/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "O produto é mais que o produto | Felipe Barbosa",
+    "description": "Tanto na teoria quanto na prática um produto é sempre mais que o produto. O que quero dizer com isso? Que cada produto que consumimos ou desenvolvemos existe...",
+    "canonical": "https://felipebarbosa.me/o-produto/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "O produto é mais que o produto",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/o-que-e-go-to-market/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "O que é Go-to-Market: guia definitivo e frameworks para PMMs | Felipe Barbosa",
+    "description": "Você já viu um produto tecnicamente bom fracassar no mercado? Eu já. Várias vezes.",
+    "canonical": "https://felipebarbosa.me/o-que-e-go-to-market/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "O que é Go-to-Market: guia definitivo e frameworks para PMMs",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/o-que-e-marketing/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "O que é Marketing? | Felipe Barbosa",
+    "description": "Esses dias vi uma imagem circulando pelo LinkedIn e Twitter comparando Marketing e Branding. A imagem tinha coisas como “Branding é longo prazo” e “Marketing...",
+    "canonical": "https://felipebarbosa.me/o-que-e-marketing/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "O que é Marketing?",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/o-que-o-pied-piper-deveria-fazer-para-melhorar-a-retencao-de-usuarios/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "O que o Pied Piper deveria fazer para melhorar a retenção de usuários? | Felipe Barbosa",
+    "description": "Esse post é uma tradução autorizada do artigo What Pied Piper should be doing to boost retention publicado no blog da Amplitude e escrito por Aditya Vempaty....",
+    "canonical": "https://felipebarbosa.me/o-que-o-pied-piper-deveria-fazer-para-melhorar-a-retencao-de-usuarios/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "O que o Pied Piper deveria fazer para melhorar a retenção de usuários?",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/pacoca-jobs-to-be-done/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Paçocas e o Jobs To Be Done | Felipe Barbosa",
+    "description": "Dia 17/01 fui em um evento aqui em São Paulo da Product School sobre Jobs To Be Done (JTBD). Durante a conversa e os exemplos percebi que a questão do JTBD m...",
+    "canonical": "https://felipebarbosa.me/pacoca-jobs-to-be-done/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Paçocas e o Jobs To Be Done",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/page10/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Felipe Barbosa - Marketing, Produto e Estratégia de Negócios.",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/page10/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Um blog sobre Marketing, Produto e Estratégia.",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/page11/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Felipe Barbosa - Marketing, Produto e Estratégia de Negócios.",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/page11/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Um blog sobre Marketing, Produto e Estratégia.",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/page12/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Felipe Barbosa - Marketing, Produto e Estratégia de Negócios.",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/page12/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Um blog sobre Marketing, Produto e Estratégia.",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/page13/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Felipe Barbosa - Marketing, Produto e Estratégia de Negócios.",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/page13/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Um blog sobre Marketing, Produto e Estratégia.",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/page14/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Felipe Barbosa - Marketing, Produto e Estratégia de Negócios.",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/page14/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Um blog sobre Marketing, Produto e Estratégia.",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/page2/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Felipe Barbosa - Marketing, Produto e Estratégia de Negócios.",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/page2/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Um blog sobre Marketing, Produto e Estratégia.",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/page3/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Felipe Barbosa - Marketing, Produto e Estratégia de Negócios.",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/page3/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Um blog sobre Marketing, Produto e Estratégia.",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/page4/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Felipe Barbosa - Marketing, Produto e Estratégia de Negócios.",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/page4/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Um blog sobre Marketing, Produto e Estratégia.",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/page5/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Felipe Barbosa - Marketing, Produto e Estratégia de Negócios.",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/page5/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Um blog sobre Marketing, Produto e Estratégia.",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/page6/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Felipe Barbosa - Marketing, Produto e Estratégia de Negócios.",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/page6/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Um blog sobre Marketing, Produto e Estratégia.",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/page7/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Felipe Barbosa - Marketing, Produto e Estratégia de Negócios.",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/page7/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Um blog sobre Marketing, Produto e Estratégia.",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/page8/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Felipe Barbosa - Marketing, Produto e Estratégia de Negócios.",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/page8/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Um blog sobre Marketing, Produto e Estratégia.",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/page9/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Felipe Barbosa - Marketing, Produto e Estratégia de Negócios.",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/page9/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Um blog sobre Marketing, Produto e Estratégia.",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/pirate-metrics/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "AARRR - Medindo seu funil de Marketing e Vendas com as Pirate Metrics | Felipe Barbosa",
+    "description": "Esse post eu publiquei pela primeira vez no blog do Publicitários Social Clube, em 2014. Depois em 2015 eu acrescentei informações e publiquei na primeira ve...",
+    "canonical": "https://felipebarbosa.me/pirate-metrics/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "AARRR - Medindo seu funil de Marketing e Vendas com as Pirate Metrics",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/porque-o-uber-nao-e-um-taxi/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Porque o Uber não é um táxi? | Felipe Barbosa",
+    "description": "Esse texto eu escrevi em 2015, logo que o Uber estava chegando no Brasil e, principalmente, começando a operar em Porto Alegre. Era algo novo e estava naquel...",
+    "canonical": "https://felipebarbosa.me/porque-o-uber-nao-e-um-taxi/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Porque o Uber não é um táxi?",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/portfolio/",
+    "kind": "redirect",
+    "target": "/sobre/"
+  },
+  {
+    "url": "/positioning-statement-o-que-e-como-escrever/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Positioning statement: o que é e como escrever o seu | Felipe Barbosa",
+    "description": "A maioria das empresas que diz ter um positioning statement não tem. Tem um slogan. Ou uma descrição de produto. Ou uma frase genérica que poderia descrever ...",
+    "canonical": "https://felipebarbosa.me/positioning-statement-o-que-e-como-escrever/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Positioning statement: o que é e como escrever o seu",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/predictable-revenue-para-profissionais-de-marketing/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Predictable Revenue para profissionais de marketing | Felipe Barbosa",
+    "description": "A primeira vez que ouvi falar sobre o livro Predictable Revenue e sobre o Aaron Ross foi em algum momento de 2014. Não lembro bem ao certo quando.",
+    "canonical": "https://felipecbarbosa.medium.com/predictable-revenue-para-profissionais-de-marketing-787a8d216bfc",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Predictable Revenue para profissionais de marketing",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/product-led-growth-estrategia-operacoes-tatica/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Product Led Growth na perspectiva de estratégia, operações e táticas | Felipe Barbosa",
+    "description": "Eu já escrevi dois outros artigos sobre Product Led Growth, um tentando desmistificar a atividade e outro falando sobre elementos da estratégia. Agora quero ...",
+    "canonical": "https://felipebarbosa.me/product-led-growth-estrategia-operacoes-tatica/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Product Led Growth na perspectiva de estratégia, operações e táticas",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/product-marketing-empresas-b2b-b2c/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Product Marketing em empresas B2B e B2C. Qual a diferença? | Felipe Barbosa",
+    "description": "Desde que comecei a exercer profissionalmente alguma função dentro do Marketing eu trabalhei em empresas que tinham como clientes outras empresas. Mas no iní...",
+    "canonical": "https://felipebarbosa.me/product-marketing-empresas-b2b-b2c/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Product Marketing em empresas B2B e B2C. Qual a diferença?",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/product-marketing/vagas-html.html",
+    "kind": "redirect",
+    "target": "/product-marketing/vagas.html"
+  },
+  {
+    "url": "/product-marketing/vagas.html",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Vagas de Marketing de Produto em empresas Brasileiras | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/product-marketing/vagas.html",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Vagas de Marketing de Produto em empresas Brasileiras",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/product-stars-materiais/",
+    "kind": "redirect",
+    "target": "/sobre/"
+  },
+  {
+    "url": "/produto/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Artigos sobre Produto | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/produto/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Artigos sobre Produto",
+    "jsonLd": [
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/reflexao-outcomes-outputs/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Uma reflexão sobre Outputs e Outcomes | Felipe Barbosa",
+    "description": "Desde o ano passado tenho acompanhado que há no meio de desenvolvimento e gerenciamento de produto muitas pessoas falando sobre uma mudança do pensamento de ...",
+    "canonical": "https://felipebarbosa.me/reflexao-outcomes-outputs/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Uma reflexão sobre Outputs e Outcomes",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/repensando-area-papel-pmm/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Uma reflexão sobre a área de Product Marketing e o papel da pessoa PMM | Felipe Barbosa",
+    "description": "Nos últimos tempos eu tenho pensado muito sobre a área de Product Marketing nas empresas e no papel da pessoa de Marketing de Produto. Claro que minha percep...",
+    "canonical": "https://felipebarbosa.me/repensando-area-papel-pmm/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Uma reflexão sobre a área de Product Marketing e o papel da pessoa PMM",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/robots.txt",
+    "kind": "file"
+  },
+  {
+    "url": "/route-startup-fail/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Startup Fail - O que erramos no Route? | Felipe Barbosa",
+    "description": "Alguns meses atrás eu comecei a escrever um texto contando a minha experiência no Route onde o foco era o que eu acreditava que fizemos errado.",
+    "canonical": "https://felipebarbosa.me/route-startup-fail/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Startup Fail - O que erramos no Route?",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/segura-o-churn/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Segura o churn, amarra o churn | Felipe Barbosa",
+    "description": "Em 2017 eu falei brincando em uma conversa com colegas de trabalho de que escreveria um texto sobre churn fazendo uma paródia da música da banda É o Tchan! q...",
+    "canonical": "https://felipebarbosa.me/segura-o-churn/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Segura o churn, amarra o churn",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/sitemap.xml",
+    "kind": "file"
+  },
+  {
+    "url": "/sobre/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Quem é o Felipe Cardoso Barbosa? | Felipe Barbosa",
+    "description": "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios.",
+    "canonical": "https://felipebarbosa.me/sobre/",
+    "ogType": "website",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Quem é o Felipe Cardoso Barbosa?",
+    "jsonLd": [
+      "Person",
+      "ProfilePage",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/social/",
+    "kind": "redirect",
+    "target": "/links/"
+  },
+  {
+    "url": "/startups-negocios-politica-sociedade/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Startups, negócios, política e sociedade | Felipe Barbosa",
+    "description": "Nessa semana, que começou no dia 26/04/2021, começamos a ver o desdobramento de um caso na empresa Basecamp onde uma lista de nova diretrizes no trabalho, pu...",
+    "canonical": "https://felipebarbosa.me/startups-negocios-politica-sociedade/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Startups, negócios, política e sociedade",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/startups-percepcao-realidade/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Um pequeno texto sobre startups, percepção e realidade | Felipe Barbosa",
+    "description": "Crescimento e sucesso de startups é sempre algo muito difícil de analisar de fora.",
+    "canonical": "https://felipebarbosa.me/startups-percepcao-realidade/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Um pequeno texto sobre startups, percepção e realidade",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/startups/",
+    "kind": "redirect",
+    "target": "/business/"
+  },
+  {
+    "url": "/t-shaped-marketer-2020/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "T-Shaped Marketer, meu novo resultado na pesquisa da Growth Tribe | Felipe Barbosa",
+    "description": "Em 2019 eu postei aqui um texto falando do resultado do teste da Growth Tribe sobre T-Shaped Marketer. Resolvi fazer o teste novamente e ver como fui depois ...",
+    "canonical": "https://felipebarbosa.me/t-shaped-marketer-2020/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "T-Shaped Marketer, meu novo resultado na pesquisa da Growth Tribe",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/t-shaped-marketer/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "T-Shaped Marketer, meu resultado na pesquisa da Growth Tribe | Felipe Barbosa",
+    "description": "Lembro que foi em 2013, em uma entrevista de emprego, que escutei pela primeira vez sobre o t-shaped professional. Passam-se alguns anos, começa o boom do Gr...",
+    "canonical": "https://felipebarbosa.me/t-shaped-marketer/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "T-Shaped Marketer, meu resultado na pesquisa da Growth Tribe",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/tecnologia-marketing-vendas/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Como a tecnologia pode ajudar a integrar e automatizar seu funil de Marketing e Vendas | Felipe Barbosa",
+    "description": "Em nenhum outro momento da história profissionais de Marketing e Vendas tiveram tantas tecnologias para deixar seu trabalho mais eficiente. A maioria das est...",
+    "canonical": "https://felipebarbosa.me/tecnologia-marketing-vendas/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Como a tecnologia pode ajudar a integrar e automatizar seu funil de Marketing e Vendas",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/tecnologia-resolve-todos-problemas/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "A tecnologia resolve todos os problemas? | Felipe Barbosa",
+    "description": "O uso do VAR (árbitro de vídeo) em determinados jogos nos últimos tempos e de forma massiva durante a Copa do Mundo da Rússia em 2018, e algumas vezes ainda ...",
+    "canonical": "https://felipebarbosa.me/tecnologia-resolve-todos-problemas/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "A tecnologia resolve todos os problemas?",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/tempo-ia-saas/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Em tempos de IA todo mundo tem um SaaS mas essa sempre foi a parte fácil. | Felipe Barbosa",
+    "description": "Resolvi escrever esse texto para dar uma opinião sobre algumas postagens e histórias sendo contadas a respeito do universo de produtos SaaS em tempos de Inte...",
+    "canonical": "https://felipebarbosa.me/tempo-ia-saas/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Em tempos de IA todo mundo tem um SaaS mas essa sempre foi a parte fácil.",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/this-wont-scale/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "This Won't Scale - o livro de Marketing do Drift | Felipe Barbosa",
+    "description": "Essa semana, no dia 28/01, recebi em casa um livro que a equipe de Marketing do Drift ofereceu gratuitamente: This Won’t Scale. É um livro curto, organizado ...",
+    "canonical": "https://felipebarbosa.me/this-wont-scale/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "This Won't Scale - o livro de Marketing do Drift",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/usar-chatgpt-para-conteudo-marketing/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Devemos usar o ChatGPT para gerar conteúdo de Marketing? | Felipe Barbosa",
+    "description": "Não tem como negar que o assunto do momento no Twitter do pessoal de tecnologia é o ChatGPT. De fato é um fenômeno, com milhões de usuários testando e utiliz...",
+    "canonical": "https://felipebarbosa.me/usar-chatgpt-para-conteudo-marketing/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Devemos usar o ChatGPT para gerar conteúdo de Marketing?",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/vendas-e-produto/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Integrando o time de Vendas e o time de Produto | Felipe Barbosa",
+    "description": "Dias atrás li um artigo escrito pelo Raphael Farinazzo com o título 5 ideias de palestras ou artigos sobre produto para você produzir (e me enviar o link). D...",
+    "canonical": "https://felipebarbosa.me/vendas-e-produto/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Integrando o time de Vendas e o time de Produto",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/vendas-enterprise/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Cada quarter uma maratona em vendas enterprise | Felipe Barbosa",
+    "description": "Um tempo atrás eu escrevi o artigo Predictable Revenue para profissionais de marketing, mas finalmente entendi em que a Receita Previsível impacta.",
+    "canonical": "https://felipebarbosa.me/vendas-enterprise/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Cada quarter uma maratona em vendas enterprise",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/visao-marketing-desenvolvimento-produtos/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "A Visão do Marketing no Desenvolvimento de Produtos | Felipe Barbosa",
+    "description": "O desenvolvimento de novos produtos é um motor fundamental para o crescimento e a sustentabilidade de qualquer organização. Em um mercado dinâmico e competit...",
+    "canonical": "https://felipebarbosa.me/visao-marketing-desenvolvimento-produtos/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "A Visão do Marketing no Desenvolvimento de Produtos",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "/voce-nao-startup/",
+    "kind": "page",
+    "lang": "pt-br",
+    "title": "Você não é uma startup | Felipe Barbosa",
+    "description": "Aceitar que você não é uma startup não é nenhum problema. Pode ser até algo bom.",
+    "canonical": "https://felipebarbosa.me/voce-nao-startup/",
+    "ogType": "article",
+    "ogImage": "https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png",
+    "h1": "Você não é uma startup",
+    "jsonLd": [
+      "BlogPosting",
+      "BreadcrumbList",
+      "Person",
+      "WebSite"
+    ]
+  }
+]

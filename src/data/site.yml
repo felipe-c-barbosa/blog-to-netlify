@@ -1,0 +1,12 @@
+# Textos gerais do site, editáveis pelo Decap em /admin → "Configurações" → "Site".
+# Use *asteriscos* no título da home para destacar uma palavra na cor da marca.
+pt-br:
+  hero_title: "Um blog sobre *Marketing*, Produto e Estratégia."
+  hero_subtitle: "Textos sobre Product Marketing, Go-to-Market, posicionamento e o dia a dia de times de produto em empresas B2B e SaaS."
+  description: "Um blog para falar sobre Marketing, Produto e Estratégia de Negócios."
+  author_bio: "Marketing Manager no Nubank, instrutor de Product Marketing na PM3 e embaixador da Product Marketing Alliance no Brasil."
+en:
+  hero_title: "Writing on *Marketing*, Product and Strategy."
+  hero_subtitle: "Notes on Product Marketing, Go-to-Market, positioning and the day-to-day of product teams at B2B and SaaS companies."
+  description: "A blog about Marketing, Product and Business Strategy."
+  author_bio: "Marketing Manager at Nubank, Product Marketing instructor at PM3 and Product Marketing Alliance ambassador in Brazil."

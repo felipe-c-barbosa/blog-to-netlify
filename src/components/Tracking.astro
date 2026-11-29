@@ -1,0 +1,25 @@
+---
+// Scripts de tracking (IDs iguais aos do Jekyll): GA4 e HubSpot (chat + forms).
+// Carregamento conforme a recomendação de cada fornecedor: no <head>, assíncrono, sem adiar para depois
+// do load (adiar faz perder visitas curtas e o tempo de engajamento do GA4).
+//
+// window.track(nome, params) é o ponto único de eventos personalizados: componentes e o conteúdo
+// (onclick="track('clicked_desconto')") chamam só ele. Hoje envia para o GA4; para incluir outra
+// ferramenta no futuro (ex.: PostHog), basta acrescentar a chamada aqui.
+---
+<!-- Analytics GA4 -->
+<script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-QQNXJB6LH4"></script>
+<script is:inline>
+	window.dataLayer = window.dataLayer || [];
+	function gtag() { dataLayer.push(arguments); }
+	gtag('js', new Date());
+	gtag('config', 'G-QQNXJB6LH4');
+
+	// Nomes de evento do GA4 aceitam só letras, números e "_"
+	window.track = function (name, params) {
+		gtag('event', String(name).replace(/[^A-Za-z0-9_]/g, '_'), params || {});
+	};
+</script>
+
+<!-- Hubspot Tracker -->
+<script is:inline type="text/javascript" id="hs-script-loader" async defer src="//js-na1.hs-scripts.com/50933491.js"></script>

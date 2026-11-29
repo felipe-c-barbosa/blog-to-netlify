@@ -1,0 +1,48 @@
+---
+title: Artigos antigos publicados no Medium
+permalink: /medium/
+---
+Aqui você encontrará todos os meus artigos que estavam na minha conta do Medium e migrei pra cá. 
+
+Resolvi tirar minhas publicações do Medium devido a política deles em relação aos seus empregados que tentaram criar um sindicato.
+
+:)
+
+<ul>
+  <li>
+    <a href="https://felipecbarbosa.medium.com/marketing-e-posicionamento-o-que-a-ia-do-chatgpt-tem-a-dizer-99bdd2b92004">Marketing e Posicionamento, o que a IA do ChatGPT tem a dizer?</a>
+  </li>
+  <li>
+    <a href="https://felipecbarbosa.medium.com/how-will-marketing-automation-help-boost-your-roi-a67518e53b1a">How will Marketing Automation Help Boost your ROI?</a>
+  </li>
+  <li>
+    <a href="/medium/follow-these-steps-and-send-your-first-email-using-route/">Follow these steps and send your first email using Route</a>
+  </li>
+  <li>
+    <a href="/medium/learn-everything-about-route-email-feature/">Learn everything about Route Email feature</a>
+  </li>
+  <li>
+    <a href="/medium/route-setup-javascript/">Route Setup - JavaScript</a>
+  </li>
+  <li>
+    <a href="/medium/using-keywords-like-a-pro/">Using keywords like a pro</a>
+  </li>
+  <li>
+    <a href="/medium/understanding-your-audience-better-with-personas/">Understanding your audience better with personas</a>
+  </li>
+  <li>
+    <a href="/medium/why-is-content-marketing-important-to-marketing-automation/">Why is content marketing important to Marketing Automation?</a>
+  </li>
+  <li>
+    <a href="/medium/what-are-the-benefits-of-marketing-automation/">What are the benefits of Marketing Automation?</a>
+  </li>
+  <li>
+    <a href="/medium/a-era-do-marketing-de-xalala/">A Era do Marketing de Xalalá</a>
+  </li>
+  <li>
+    <a href="/medium/o-marketing-nas-startups/">O Marketing Nas Startups</a>
+  </li>
+  <li>
+    <a href="/medium/o-jornalista-o-marketeiro-e-o-poder-da-des-informacao/">O Jornalista, O Marketeiro e o Poder da (Des)Informação</a>
+  </li>
+</ul>

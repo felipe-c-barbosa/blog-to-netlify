@@ -12,9 +12,27 @@ Precisava de algo que fosse flexível, custo baixo (ou gratuito) e que desse par
 
 Gostei bastante da ideia porque era uma opção de hospedagem que seria gratuita e flexível na customização. Resolvi usar também para aprender mais sobre a plataforma Github (e Git) e sites estáticos.
 
-Para esse site eu uso um tema gratuito chamado [Type Theme](https://rohanchandra.github.io/project/type/) que customizei. Esse tema é baseado em [Jekyll](http://jekyllrb.com).
+Em 2026 o blog foi migrado do Jekyll para o [Astro](https://astro.build), com visual novo, versão em inglês (`/en/`), tema claro/escuro e busca ([Pagefind](https://pagefind.app)). O histórico da migração está em [migration/README.md](migration/README.md).
 
-Você pode ver um demo do tema original aqui: [Demo](https://rohanchandra.github.io/type-theme/).
+# Como o site funciona
+
+- **Conteúdo:** Markdown em `src/content/` (`posts/pt-br`, `posts/en`, `pages/pt-br`, `pages/en`, `medium`). A URL de cada post ou página vem do campo `permalink`.
+- **Textos editáveis:** `src/data/site.yml` (home, descrição, bio) e `src/data/links.yml` / `links.en.yml` (página /links).
+- **CMS:** DecapCMS em `/admin/` (Netlify Identity + git-gateway, com fluxo editorial). A configuração é gerada em `src/pages/admin/config.yml.ts`.
+- **Redirects:** os `redirect_from` do front matter viram `dist/_redirects` (301) no build.
+- **Deploy:** Netlify, com `npm run build` e publicação de `dist/`. Headers de segurança e CSP ficam no `netlify.toml`.
+
+```bash
+npm install
+```
+
+```bash
+npm run dev
+```
+
+```bash
+npm run build
+```
 
 # Fluxo editorial
 
