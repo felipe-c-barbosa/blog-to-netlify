@@ -1,0 +1,113 @@
+---
+// Formulário de contato (Netlify Forms). A Netlify detecta o <form data-netlify> no HTML do build:
+// não há API nem form oculto. O mesmo formulário "contato" serve PT e EN (campo oculto "idioma"),
+// então as submissões e a notificação por HTTP POST ficam num lugar só no painel.
+// Os nomes dos campos (nome, email, idioma) são as chaves de `data` no JSON do webhook: não renomear
+// sem atualizar as ferramentas que recebem o POST.
+// Sem JS, o POST nativo vai para a página de sucesso padrão da Netlify; com JS, o envio é por fetch.
+import { t, type Lang } from '../i18n/ui';
+
+export interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang);
+const formName = 'contato';
+---
+<form
+  class="contact-form"
+  name={formName}
+  method="POST"
+  data-netlify="true"
+  netlify-honeypot="bot-field"
+  data-sending={s.formSending}
+  data-success={s.formSuccess}
+  data-error={s.formError}
+>
+  <input type="hidden" name="form-name" value={formName} />
+  <input type="hidden" name="idioma" value={lang} />
+  <p class="contact-form__hp" aria-hidden="true">
+    <label>{s.formHoneypot} <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+  </p>
+  <div class="contact-form__fields">
+    <label class="contact-form__field">
+      <span>{s.formName}</span>
+      <input name="nome" type="text" required autocomplete="name" maxlength="100" />
+    </label>
+    <label class="contact-form__field">
+      <span>{s.formEmail}</span>
+      <input name="email" type="email" required autocomplete="email" inputmode="email" maxlength="200" />
+    </label>
+  </div>
+  <button class="contact-form__submit" type="submit">{s.formSubmit}</button>
+  <p class="contact-form__legal">{s.formLegal}</p>
+  <p class="contact-form__status" role="status" aria-live="polite"></p>
+</form>
+
+<script>
+  // Envio por AJAX como na doc da Netlify: corpo URL-encoded, POST para "/" (permitido pelo CSP: connect-src 'self').
+  document.querySelectorAll<HTMLFormElement>('form.contact-form').forEach((form) => {
+    const button = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
+    const status = form.querySelector<HTMLElement>('.contact-form__status')!;
+    const label = button.textContent;
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      button.disabled = true;
+      button.textContent = form.dataset.sending ?? label;
+      status.textContent = '';
+      form.classList.remove('is-error');
+      try {
+        const res = await fetch('/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: new URLSearchParams(new FormData(form) as unknown as Record<string, string>).toString(),
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        form.classList.add('is-sent');
+        status.textContent = form.dataset.success ?? '';
+        form.querySelectorAll('input, button').forEach((el) => ((el as HTMLInputElement).disabled = true));
+        // Evento recomendado do GA4 para leads (window.track vem de Tracking.astro)
+        (window as any).track?.('generate_lead', { form_name: form.getAttribute('name'), language: document.documentElement.lang });
+      } catch (err) {
+        console.error('Falha ao enviar o formulário', err);
+        form.classList.add('is-error');
+        status.textContent = form.dataset.error ?? '';
+        button.disabled = false;
+        button.textContent = label;
+      }
+    });
+  });
+</script>
+
+<style>
+  .contact-form {
+    max-width: 640px; display: grid; gap: 16px; padding: 24px;
+    border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface);
+  }
+  .contact-form__fields { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .contact-form__field { display: grid; gap: 6px; font-weight: 600; font-size: .9rem; }
+  .contact-form__field input {
+    font: inherit; font-weight: 400; font-size: 1rem; color: var(--fg); background: var(--bg);
+    border: 1px solid var(--line); border-radius: 8px; padding: 11px 12px; width: 100%;
+    transition: border-color .15s, box-shadow .15s;
+  }
+  .contact-form__field input:focus-visible {
+    outline: none; border-color: var(--brand);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand) 25%, transparent);
+  }
+  .contact-form__submit {
+    justify-self: start; border: 1px solid var(--brand); background: var(--brand); color: var(--bg);
+    padding: 11px 22px; border-radius: 8px; font-weight: 600; cursor: pointer; transition: opacity .15s, transform .15s;
+  }
+  .contact-form__submit:hover:not(:disabled) { transform: translateY(-1px); }
+  .contact-form__submit:disabled { opacity: .6; cursor: default; }
+  .contact-form__legal { margin: 0; font-size: .82rem; color: var(--muted); line-height: 1.5; }
+  .contact-form__status { margin: 0; font-weight: 600; }
+  .contact-form__status:empty { display: none; }
+  .contact-form.is-sent .contact-form__status { color: var(--brand); }
+  .contact-form.is-error .contact-form__status { color: var(--accent-ink); }
+  .contact-form.is-sent .contact-form__fields,
+  .contact-form.is-sent .contact-form__submit,
+  .contact-form.is-sent .contact-form__legal { display: none; }
+  /* Honeypot: fora da tela (não display:none, que alguns bots ignoram) */
+  .contact-form__hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+</style>
