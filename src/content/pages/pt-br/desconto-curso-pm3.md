@@ -92,4 +92,4 @@ Esse cupom é para quem quer parcelar o curso em 4x e ter 6 meses de acesso.
 
 <h2>Quer saber mais sobre minha experiência com o curso e com a PM3?</h2>
 
-Caso você queira conversar mais sobre o curso antes de comprar, você pode [clicar aqui para me chamar no chat](#hs-chat-open), deixar um [contato](/contato) ou então ir falar comigo no [LinkedIn](https://www.linkedin.com/in/felipecardosobarbosa/).
+Caso você queira conversar mais sobre o curso antes de comprar, você pode me chamar no [LinkedIn](https://www.linkedin.com/in/felipecardosobarbosa/) ou deixar um [contato](/contato/).

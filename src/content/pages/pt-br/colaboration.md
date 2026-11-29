@@ -179,4 +179,4 @@ Eu gravei uma aula sobre Product Marketing que acabou entrando no curso de Produ
 
 Essas são algumas das minhas colaborações. 
 
-Gosto muito de expor minhas ideias no mercado e se você gostaria de me convidar ou me indicar para trocar uma ideia com a comunidade basta entrar em contato comigo pelo [chat](#hs-chat-open), entrar em contato via página de [Contato](/contato/) ou enviar um email para felipe[at]felipebarbosa.me.
+Gosto muito de expor minhas ideias no mercado e se você gostaria de me convidar ou me indicar para trocar uma ideia com a comunidade basta entrar em contato comigo pelo [LinkedIn](https://www.linkedin.com/in/felipecardosobarbosa/), entrar em contato via página de [Contato](/contato/) ou enviar um email para felipe[at]felipebarbosa.me.

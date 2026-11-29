@@ -283,7 +283,7 @@ I don't want it to be read as "everything here is right and if you do it differe
 
 It is an article where I decided to put on "paper" answers to some questions I often hear about Product Marketing and how PMMs work in companies.
 
-I hope it helps the community. If you have other questions and want to talk, just [reach out on the chat](#hs-chat-open).
+I hope it helps the community. If you have other questions and want to talk, just [reach out on LinkedIn](https://www.linkedin.com/in/felipecardosobarbosa/).
 
 ---
 

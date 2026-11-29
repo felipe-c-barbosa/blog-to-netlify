@@ -32,4 +32,4 @@ Email: felipe [at] felipebarbosa.me
 
 LinkedIn: [https://www.linkedin.com/in/felipecardosobarbosa/](https://www.linkedin.com/in/felipecardosobarbosa/)
 
-Você também pode [clicar aqui para me chamar no chat](#hs-chat-open)!
+Você também pode [me chamar no LinkedIn](https://www.linkedin.com/in/felipecardosobarbosa/)!
