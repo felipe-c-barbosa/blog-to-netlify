@@ -25,11 +25,11 @@ const TRACK = { gtag: /googletagmanager\.com\/gtag\/js/, ga4_hit: /(google-analy
       let extra = '';
       if (path === '/desconto-curso-pm3/') {
         const link = p.locator('a[onclick*="clicked_desconto"]').first();
-        if (await link.count()) { await link.click(); await p.waitForTimeout(2500); extra = ` | clicked_desconto enviado: ${sent('clicked_desconto')}`; }
+        if (await link.count()) { await link.click(); await p.waitForTimeout(7000); extra = ` | clicked_desconto enviado: ${sent('clicked_desconto')}`; }
       }
       if (path === '/links/') {
         await p.evaluate(() => { const a = document.querySelector('.link-card[href^="/"]'); a?.addEventListener('click', (e) => e.preventDefault(), { once: true }); a?.click(); });
-        await p.waitForTimeout(2500);
+        await p.waitForTimeout(7000); // o GA4 agrupa eventos e envia em lote alguns segundos depois
         extra = ` | links_page_click enviado: ${sent('links_page_click')}`;
       }
       const tracked = Object.entries(seen).map(([k, n]) => (k === 'segment' ? `segment:${n ? 'AINDA CARREGA' : 'removido'}` : `${k}:${n ? 'ok' : '—'}`)).join(' ');
