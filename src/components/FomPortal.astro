@@ -1,0 +1,83 @@
+---
+// Robozinho que leva ao felipeomatic.xyz (o "lado máquina" do Felipe), sempre em nova aba.
+// O desenho é o mascote do felipeomatic.xyz (FomMascot.astro naquele repositório), com as cores
+// definidas aqui porque os tokens --fom-* não existem no blog. Os olhos piscam só com CSS; no hover
+// o robô dá um pulinho e os olhos acendem em laranja. Sem animação com prefers-reduced-motion.
+import { t, type Lang } from '../i18n/ui';
+
+export interface Props {
+  lang: Lang;
+  /** Mostra o texto ao lado do robô (usado no menu mobile). */
+  showLabel?: boolean;
+}
+const { lang, showLabel = false } = Astro.props;
+const s = t(lang);
+---
+<a
+  class="icon-btn fom-portal"
+  href="https://felipeomatic.xyz"
+  target="_blank"
+  rel="noopener"
+  aria-label={s.fomPortal}
+  title={s.fomPortalHint}
+  data-fom-portal
+>
+  <svg viewBox="0 0 36 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="14" y="1" width="8" height="2.2" fill="currentColor" class="fp-antenna" />
+    <rect x="2" y="3.5" width="32" height="20.5" rx="2" fill="var(--surface)" stroke="currentColor" stroke-width="1.5" class="fp-shell" />
+    <rect x="29.5" y="5.5" width="2" height="2" class="fp-led" />
+    <rect x="6" y="7.5" width="24" height="12.5" rx="1" stroke="currentColor" stroke-width="1" class="fp-visor" />
+    <rect x="11" y="11" width="4" height="5.5" rx="0.75" class="fp-eye" />
+    <rect x="21" y="11" width="4" height="5.5" rx="0.75" class="fp-eye" />
+  </svg>
+  {showLabel && <span>felipeomatic.xyz <span class="fp-arrow" aria-hidden="true">↗</span></span>}
+</a>
+
+<style>
+  .fom-portal { --fp-visor: #181816; --fp-eye: #f4f1ea; --fp-accent: #d94b18; --fp-glow: #ec5e2b; }
+  .fom-portal svg { width: 24px; height: 17px; overflow: visible; transition: transform .2s cubic-bezier(.2, 0, 0, 1); }
+  .fp-shell { transition: stroke .15s; }
+  .fp-led { fill: var(--fp-accent); animation: fp-led 2.8s ease-in-out infinite; }
+  .fp-visor { fill: var(--fp-visor); }
+  .fp-eye {
+    fill: var(--fp-eye);
+    transform-box: fill-box;
+    transform-origin: center;
+    transition: fill .15s, filter .15s;
+    animation: fp-blink 5.6s cubic-bezier(.4, 0, .2, 1) infinite;
+  }
+  .fom-portal span { white-space: nowrap; }
+  .fp-arrow { color: var(--accent); }
+
+  .fom-portal:hover svg,
+  .fom-portal:focus-visible svg { animation: fp-hop .45s cubic-bezier(.2, 0, 0, 1); }
+  .fom-portal:hover .fp-shell,
+  .fom-portal:focus-visible .fp-shell { stroke: var(--fp-accent); }
+  .fom-portal:hover .fp-eye,
+  .fom-portal:focus-visible .fp-eye { fill: var(--fp-glow); filter: drop-shadow(0 0 2.5px rgba(236, 94, 43, .75)); }
+
+  /* No celular o robô aparece dentro do menu (ver Header.astro), não na barra */
+  @media (max-width: 920px) {
+    :global(.tools) > .fom-portal { display: none; }
+  }
+
+  @keyframes fp-blink {
+    0%, 42%, 47%, 84%, 88%, 92%, 96%, 100% { transform: scaleY(1); }
+    44.5%, 86%, 94% { transform: scaleY(.08); }
+  }
+  @keyframes fp-hop {
+    0% { transform: translateY(0) rotate(0); }
+    35% { transform: translateY(-3px) rotate(-6deg); }
+    65% { transform: translateY(-1px) rotate(5deg); }
+    100% { transform: translateY(0) rotate(0); }
+  }
+  @keyframes fp-led {
+    0%, 100% { opacity: 1; }
+    50% { opacity: .35; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .fp-eye, .fp-led { animation: none; }
+    .fom-portal:hover svg, .fom-portal:focus-visible svg { animation: none; }
+  }
+</style>
