@@ -71,9 +71,7 @@ A história do Uber é bem recente. Aparece como uma alternativa a um serviço q
 
 Por mais que no fim das contas o Uber e o Táxi resolvam o mesmo problema, as pessoas não os percebe da mesma maneira.
 
-Quando pedimos pra alguém pensar no serviço do Uber, é assim que muitos irão imaginar:
-
-![Motorista Uber](https://www.hypeness.com.br/1/2016/06/UBER5.jpg)
+Quando pedimos pra alguém pensar no serviço do Uber, muitos vão imaginar o oposto: um carro limpo, um motorista simpático e uma corrida sem surpresa no preço.
 
 Bom, mas afinal, o que causa essa diferença?
 

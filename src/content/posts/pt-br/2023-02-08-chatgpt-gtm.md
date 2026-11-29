@@ -13,11 +13,7 @@ O produto de fato era diferente.
 
 Mas por volta de 2015 dia sim, outro dia também, tinha uma reportagem sobre o Slack no TechCrunch ou em alguma outra publicação importante do Vale. O caso do Slack era o assunto geral.
 
-Tinha artigos e opiniões em todo lado sobre o crescimento exponencial deles. O gráfico a seguir estava em muitas dessas publicações e é realmente impressionante:
-
-<center>
-<img talt="Crescimento do Slack entre 2013 e 2015" src="https://www.datadeck.com/en/blog/wp-content/uploads/2018/01/slack-1year-Feb12-2015-dau.gif">
-</center>
+Tinha artigos e opiniões em todo lado sobre o crescimento exponencial deles. O gráfico de usuários ativos por dia do Slack, subindo sem parar do lançamento até o começo de 2015, estava em muitas dessas publicações e era realmente impressionante.
 
 Além disso tenho certeza que o caso do Slack foi o principal para surgir o conceito de Product Led Growth. O termo surgiu bem na época.
 
