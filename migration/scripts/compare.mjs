@@ -38,11 +38,26 @@ const EXPECTED = {
 for (let n = 2; n <= 14; n++) EXPECTED[`/page${n}/`] = ['title', 'h1', 'redirect'];
 const FIELDS = ['title', 'description', 'canonical', 'ogType', 'ogImage', 'h1', 'jsonLd'];
 
+// Imagem de compartilhamento: a imagem única do Cloudinary virou uma imagem gerada por página
+// (/og/<slug>.png, ver src/lib/og.ts). Compara já com a URL nova esperada.
+const OLD_OG = 'https://res.cloudinary.com/felipe-barbosa/image/upload/v1677306860/Brand%20Assets/social-image-og-alternative-b.png';
+const ogSlug = (path) => {
+  let p = path.replace(/\.html$/, '').replace(/^\/+|\/+$/g, '');
+  if (p === '404') p = '';
+  p = p.replace(/^(en\/)?page\d+$/, (_, en) => (en ? 'en' : ''));
+  return p === '' ? 'index' : p;
+};
+const withNewOg = (entry) => {
+  const og = `https://felipebarbosa.me/og/${ogSlug(entry.url)}.png`;
+  return JSON.parse(JSON.stringify(entry).replaceAll(OLD_OG, og));
+};
+
 const missing = [];
 const diffs = [];
 const ok = { same: 0, redirect: 0 };
 
-for (const old of before) {
+for (const original of before) {
+  const old = withNewOg(original);
   const now = after.get(old.url);
   const rule = redirectFor(old.url);
   const expected = EXPECTED[old.url] ?? [];

@@ -19,6 +19,7 @@ Em 2026 o blog foi migrado do Jekyll para o [Astro](https://astro.build), com vi
 - **Conteúdo:** Markdown em `src/content/` (`posts/pt-br`, `posts/en`, `pages/pt-br`, `pages/en`, `medium`). A URL de cada post ou página vem do campo `permalink`.
 - **Textos editáveis:** `src/data/site.yml` (home, descrição, bio) e `src/data/links.yml` / `links.en.yml` (página /links).
 - **CMS:** DecapCMS em `/admin/` (Netlify Identity + git-gateway, com fluxo editorial). A configuração é gerada em `src/pages/admin/config.yml.ts`.
+- **Imagens de compartilhamento e arte do destaque:** geradas no build, sem serviço externo. Cada página ganha um PNG 1200×630 em `/og/<slug>.png` (`src/lib/og.ts`, `src/lib/og-render.ts`), com título, categoria, descrição e idioma. O post em destaque na home recebe uma arte geométrica que varia com o post e a categoria (`src/lib/art.ts`). Uma "Imagem de capa" preenchida no CMS tem prioridade sobre as duas.
 - **Redirects:** os `redirect_from` do front matter viram `dist/_redirects` (301) no build.
 - **Deploy:** Netlify, com `npm run build` e publicação de `dist/`. Headers de segurança e CSP ficam no `netlify.toml`.
 

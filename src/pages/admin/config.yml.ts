@@ -81,7 +81,7 @@ const config = {
         { label: 'Description (SEO)', name: 'description', widget: 'text', required: false, i18n: true, hint: 'Meta description ~150–160 caracteres. Se vazio, usa o primeiro parágrafo.' },
         { label: 'Autor', name: 'author', widget: 'hidden', default: site.author, i18n: 'duplicate' },
         { label: 'Destaque na home', name: 'featured', widget: 'boolean', required: false, default: false, i18n: 'duplicate', hint: 'O post marcado mais recente aparece em destaque no topo da home.' },
-        { label: 'Imagem de capa', name: 'image', widget: 'image', required: false, i18n: 'duplicate', hint: 'Opcional. Usada no destaque da home e no compartilhamento (og:image).' },
+        { label: 'Imagem de capa', name: 'image', widget: 'image', required: false, i18n: 'duplicate', hint: 'Opcional. Se ficar vazia, a imagem de compartilhamento e a arte do destaque na home são geradas automaticamente.' },
         { label: 'Last modified at', name: 'last_modified_at', ...optionalDate, i18n: 'duplicate', hint: 'Preencher só quando o conteúdo for de fato atualizado.' },
         { label: 'Rascunho', name: 'draft', widget: 'boolean', required: false, default: false, i18n: 'duplicate', hint: 'Publicado no repositório, mas fora do site.' },
         { label: 'Canonical', name: 'canonical', widget: 'string', required: false, i18n: true, hint: 'Só se o texto foi publicado primeiro em outro site (URL completa).' },
