@@ -49,7 +49,7 @@ During my time at Route our team consumed a lot of that content, and executing i
 
 ## Conditions for an effective PLG strategy
 
-We've seen that it's intuitive, even natural, for SaaS companies to use [Product-Led Growth](/elementos-estrategia-product-led-growth/). But do all of them benefit from it, or are there ideal conditions for betting on this strategy?
+We've seen that it's intuitive, even natural, for SaaS companies to use [Product-Led Growth](/en/elements-of-product-led-growth-strategy/). But do all of them benefit from it, or are there ideal conditions for betting on this strategy?
 
 My view is that there are some conditions, and one of them is market maturity.
 
@@ -97,7 +97,7 @@ Some basics you need to have in place to implement Product-Led Growth:
 
 Anyone using PLG will certainly think of other points, but I see these as the most relevant because they paint the picture of who your [Product Qualified Leads](https://trafficiscurrency.com/product-qualified-leads/) are.
 
-Just as Marketing and Sales have the traditional MQLs (Marketing Qualified Leads) and SQLs (Sales Qualified Leads), in the Product-Led Growth world [PQLs (Product Qualified Leads)](/pirate-metrics/) are the ones that matter most.
+Just as Marketing and Sales have the traditional MQLs (Marketing Qualified Leads) and SQLs (Sales Qualified Leads), in the Product-Led Growth world [PQLs (Product Qualified Leads)](/en/aarrr-pirate-metrics-marketing-sales-funnel/) are the ones that matter most.
 
 You'll find this image in many articles on the subject, but that's because it's really good at explaining it:
 

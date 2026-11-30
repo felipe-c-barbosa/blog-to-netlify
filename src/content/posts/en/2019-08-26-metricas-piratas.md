@@ -272,7 +272,7 @@ So it's important to make it easy for users to share your content across the web
 
 This is the stage where people start thinking about creating something viral.
 
-I'd say the only way to go viral is by producing unforgettable content or an excellent product, that is, one that solves some latent pain in the market and also delivers an experience above the other solutions that do the same [Job To Be Done](/jobs-to-be-done-definicao/) (in Portuguese).
+I'd say the only way to go viral is by producing unforgettable content or an excellent product, that is, one that solves some latent pain in the market and also delivers an experience above the other solutions that do the same [Job To Be Done](/en/jobs-to-be-done-definition/).
 
 Something that, if it vanished overnight, people would miss.
 

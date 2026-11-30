@@ -41,7 +41,7 @@ According to the American Marketing Association, the definition of Marketing is:
 
 As we can see, nothing says Marketing equals advertising and/or paying to get people's attention. Nothing says it's an activity focused on spending a lot of money.
 
-What's clear is that Marketing is everything a company does to create value for everyone. Every company that grows sustainably does so because it delivered value to those who entered the Marketing and Sales funnel (or the [AARRR funnel](/pirate-metrics/), in Portuguese, if you prefer).
+What's clear is that Marketing is everything a company does to create value for everyone. Every company that grows sustainably does so because it delivered value to those who entered the Marketing and Sales funnel (or the [AARRR funnel](/en/aarrr-pirate-metrics-marketing-sales-funnel/), if you prefer).
 
 No company will last long if it doesn't offer value to people, and that goes for the most traditional ones and for the cool Startups that use Growth Hacking.
 

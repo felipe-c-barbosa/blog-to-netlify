@@ -85,7 +85,7 @@ You'll find items from different chapters of these books; after all, their activ
 
 It's a very strategic position, with a key role in getting different teams on the same page.
 
-I've written before about how to [align product teams and sales teams](/vendas-e-produto/) (in Portuguese) and about the challenges these teams need to overcome, much like the ones marketing and sales teams are already more used to facing.
+I've written before about how to [align product teams and sales teams](/en/integrating-sales-and-product-teams/) and about the challenges these teams need to overcome, much like the ones marketing and sales teams are already more used to facing.
 
 **Product Marketing** can be essential as a conductor who leads and supports each of these teams so they do their best work while still playing at the same rhythm and in the same key.
 

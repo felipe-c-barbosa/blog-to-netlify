@@ -7,7 +7,7 @@ author: Felipe Barbosa
 
 Lately I have been thinking a lot about Product Marketing inside companies and about the role of the person doing Product Marketing. Of course my perception is based on my own reality, on what I see around me and what I read on the subject. You may see it differently. But let me share what I have been noticing.
 
-Like [Product Management](/2015-rdsummit-produto/), [Product Marketing](/en/product-marketing/) is usually represented as a Venn diagram, with the function in the center and bigger areas of the company around it:
+Like [Product Management](/en/product-talks-rd-summit-2015/), [Product Marketing](/en/product-marketing/) is usually represented as a Venn diagram, with the function in the center and bigger areas of the company around it:
 
 ![Product Marketing Venn diagram](https://www.productmarketingalliance.com/content/images/2020/01/PMA-Venn-diagram.png)
 
@@ -43,7 +43,7 @@ A while ago I tweeted a provocation:
 
 (In English: "Do you feel that more generalist functions in companies, the ones that depend heavily on other areas, have less autonomy than specialist functions, the ones that mostly depend only on themselves?")
 
-If you think about it, we in Product Marketing are specialists in the discipline of Product Marketing. But it can be broad, and specializing would take us down to things like "[competitive analysis](/concorrencia-produto/) specialist" or "go-to-market specialist". In general, though, our day-to-day involves several business disciplines, which makes us more generalist than other functions.
+If you think about it, we in Product Marketing are specialists in the discipline of Product Marketing. But it can be broad, and specializing would take us down to things like "[competitive analysis](/en/how-to-deal-with-product-competition/) specialist" or "go-to-market specialist". In general, though, our day-to-day involves several business disciplines, which makes us more generalist than other functions.
 
 That means this view of being the glue, sitting between Marketing, Sales, Product and Customer Success, often puts us in a situation where, while those other teams make decisions and get on with their work, we are there pulling in every direction and trying to reach an alignment that isn't always real.
 

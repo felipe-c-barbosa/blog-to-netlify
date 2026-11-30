@@ -55,8 +55,8 @@ The PMM is the conductor of the orchestra. If you are still calibrating what the
 In practice, that means:
 
 * With Product: the PMM turns [jobs-to-be-done](/en/jobs-to-be-done-product-marketing/) and customer insights into messages that communicate real value, not features. They also shape the roadmap by bringing in market signals.
-* With Sales: the PMM delivers playbooks, battle cards, discovery scripts and training. If a rep can't answer "why you and not the competitor?", the GTM failed. Commercial alignment starts when [Sales and Product](/vendas-e-produto/) stop competing over the narrative.
-* With Customer Success: the PMM makes sure the [onboarding](/exemplo-estrutura-onboarding-produto/) team understands the product's aha moment and how to shorten the time it takes customers to see value.
+* With Sales: the PMM delivers playbooks, battle cards, discovery scripts and training. If a rep can't answer "why you and not the competitor?", the GTM failed. Commercial alignment starts when [Sales and Product](/en/integrating-sales-and-product-teams/) stop competing over the narrative.
+* With Customer Success: the PMM makes sure the [onboarding](/en/real-example-product-onboarding-structure/) team understands the product's aha moment and how to shorten the time it takes customers to see value.
 * With Content and Demand Marketing: the PMM defines the narrative and key messages. The content and paid media teams execute from that brief.
 
 If the PMM is writing every post, running every campaign and doing product demos at the same time, the GTM has a structural problem, not an execution problem.
@@ -73,7 +73,7 @@ The ICP defines the company or profile that benefits most from the product and i
 
 But an ICP is not enough. Within the ICP you have personas with different motivations: the economic buyer, the end user, the technical influencer. Each one has different pains.
 
-This is where the **Jobs-to-be-Done (JTBD)** framework comes in. Developed by Clayton Christensen, JTBD starts from a simple premise: people don't buy products, they "hire" them to get a specific job done in their lives or routines. There is a dedicated post with a more formal [definition of Jobs to be Done](/jobs-to-be-done-definicao/), and the [paçoca example](/pacoca-jobs-to-be-done/) is still an easy way into the topic (both in Portuguese).
+This is where the **Jobs-to-be-Done (JTBD)** framework comes in. Developed by Clayton Christensen, JTBD starts from a simple premise: people don't buy products, they "hire" them to get a specific job done in their lives or routines. There is a dedicated post with a more formal [definition of Jobs to be Done](/en/jobs-to-be-done-definition/), and the [paçoca example](/en/pacoca-and-jobs-to-be-done/) is still an easy way into the topic.
 
 A concrete example: a project management startup might define its ICP as "service companies with 20 to 100 employees". But the project manager's functional job is "keep visibility on delivery status without chasing people every day", and the emotional job is "look competent in front of clients". Those are two completely different angles for the same persona, and they lead to completely different messages.
 
@@ -98,7 +98,7 @@ A freemium product signals "trust us before you pay". An enterprise product with
 Packaging defines the sales motion. Three practical questions:
 
 * Can the customer understand what they are paying for, and why the next plan is worth more?
-* Does the packaging reflect the [jobs-to-be-done in a product-led motion](/jobs-to-be-done-product-led-growth/) for different segments?
+* Does the packaging reflect the [jobs-to-be-done in a product-led motion](/en/jobs-to-be-done-product-led-growth/) for different segments?
 * Is the entry plan generous enough for the customer to reach the aha moment before paying?
 
 Poorly calibrated pricing is a silent cause of churn and low conversion. It is also a symptom of not doing the ICP and JTBD work properly.
@@ -114,7 +114,7 @@ The main channel-based go-to-market models:
 * MLG: content, SEO and brand build demand that converts through nurturing. Common in mid-market SaaS.
 * Hybrid PLG + SLG: the product generates users, Sales converts accounts. HubSpot and Atlassian are the most cited examples.
 
-To go deeper on the motion: [elements of a PLG strategy](/elementos-estrategia-product-led-growth/) (in Portuguese) and the layered view of [strategy, operations and tactics in PLG](/en/product-led-growth-strategy-operations-tactics/).
+To go deeper on the motion: [elements of a PLG strategy](/en/elements-of-product-led-growth-strategy/) and the layered view of [strategy, operations and tactics in PLG](/en/product-led-growth-strategy-operations-tactics/).
 
 Choosing a channel is not a matter of preference. It depends on average deal size, solution complexity and market maturity. When the GTM narrative doesn't keep up with the product, the market reacts in public. The [ChatGPT GTM case](/en/chatgpt-gtm/) is a reminder of that.
 
@@ -235,7 +235,7 @@ The checklist blocks include:
 * Product page / landing page updated with the new message
 * Battle cards and one-pager delivered to Sales
 * Sales training done (pitch, objections, discovery questions)
-* [Onboarding](/exemplo-estrutura-onboarding-produto/) sequence updated in CS
+* [Onboarding](/en/real-example-product-onboarding-structure/) sequence updated in CS
 * Analytics and tracking events set up
 * PR and internal communication aligned
 * Launch success criteria defined (what does a successful launch look like at 30/60/90 days?)
@@ -256,6 +256,6 @@ If you are building or reviewing your company's go-to-market strategy right now,
 
 * Read *Obviously Awesome* by April Dunford to go deeper on positioning, and pair it with the guide to the [positioning statement](/en/positioning-statement/) and the [strategic essence of positioning](/en/strategic-essence-of-positioning/) on this blog
 * Read *Crossing the Chasm* by Geoffrey Moore to understand adoption dynamics over time
-* Go deeper on [Jobs to be Done](/jobs-to-be-done-definicao/) and on using [JTBD in Product Marketing](/en/jobs-to-be-done-product-marketing/)
+* Go deeper on [Jobs to be Done](/en/jobs-to-be-done-definition/) and on using [JTBD in Product Marketing](/en/jobs-to-be-done-product-marketing/)
 * Review [Product-Led Growth](/en/demystifying-product-led-growth/) and the [launch process](/en/product-launch-process/) as pieces of the same GTM puzzle
 * Read the other posts about [Marketing](/en/marketing/) on this blog to go beyond theory

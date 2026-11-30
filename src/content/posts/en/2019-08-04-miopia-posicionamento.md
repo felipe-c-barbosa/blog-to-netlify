@@ -74,7 +74,7 @@ It will be clear about:
 If we stop to think about it, there are some other ideas that, every so often, recycle ways of reaching the same conclusion:
 
 - You need to understand **customer pains**.
-- Uncover and understand the [Jobs To Be Done](/jobs-to-be-done-definicao/) (in Portuguese).
+- Uncover and understand the [Jobs To Be Done](/en/jobs-to-be-done-definition/).
 - The company has to be **Customer Centric**
 
 All of this has emerged over time, but it's not much different from what Levitt argued was important when he introduced the concept of **Marketing Myopia**.

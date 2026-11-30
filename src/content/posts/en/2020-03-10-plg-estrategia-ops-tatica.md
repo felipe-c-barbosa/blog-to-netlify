@@ -5,7 +5,7 @@ categories: business
 author: Felipe Barbosa
 ---
 
-I've already written two other articles about Product Led Growth, one trying to [demystify it](/en/demystifying-product-led-growth/) and another about the [elements of the strategy](/elementos-estrategia-product-led-growth/) (in Portuguese). Now I want to explore a part I started to feel was missing from the view of companies whose growth is driven by Marketing and Sales and that want to shift to a Product focus.
+I've already written two other articles about Product Led Growth, one trying to [demystify it](/en/demystifying-product-led-growth/) and another about the [elements of the strategy](/en/elements-of-product-led-growth-strategy/). Now I want to explore a part I started to feel was missing from the view of companies whose growth is driven by Marketing and Sales and that want to shift to a Product focus.
 
 The first thing I want to get out of the way, and I've covered this in another piece, is that **Product Led Growth** as a concept is a recent creation, about 2 years old, by OpenView Partners.
 

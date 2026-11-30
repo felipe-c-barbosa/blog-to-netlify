@@ -7,7 +7,7 @@ author: Felipe Barbosa
 
 When we talk about **Jobs To Be Done**, we usually mean using it for innovation and new product development. **But can the theory only be applied in that context?**
 
-Recently I got this question from someone who read my article [Jobs To Be Done, a definition](/jobs-to-be-done-definicao/) (in Portuguese):
+Recently I got this question from someone who read my article [Jobs To Be Done, a definition](/en/jobs-to-be-done-definition/):
 
 >"I wasn't sure whether the methodology works for products that already exist and have been on the market for a while, to help the sales team better understand a product's advantages and benefits and improve their approach with leads; or only for products being created, to guide the product design or marketing team in developing product features?"
 
