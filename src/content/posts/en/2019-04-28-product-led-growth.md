@@ -72,7 +72,7 @@ We wanted to create an experience where people would start to see the value on t
 
 But how would we deliver value when people didn't even have much of an idea of what we were doing?
 
-We made mistakes on many fronts, and I've already written about the [problems in building our business and our product](/route-startup-fail/) (in Portuguese), but we wanted to leave people to it while they were in the dark.
+We made mistakes on many fronts, and I've already written about the [problems in building our business and our product](/en/route-startup-fail/), but we wanted to leave people to it while they were in the dark.
 
 That doesn't work.
 
