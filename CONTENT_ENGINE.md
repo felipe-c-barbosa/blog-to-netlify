@@ -35,6 +35,7 @@ Regras:
 - Rascunhos (`draft: true`) são ignorados; o post é traduzido quando deixar de ser rascunho.
 - Para corrigir uma tradução, edite a aba EN no Decap normalmente.
 - Para refazer uma tradução ou traduzir posts antigos: GitHub → Actions → "Traduz posts para EN" → Run workflow, informando os arquivos PT em `files` e marcando `force` (refazer) ou `all_missing` (todos os pendentes). Refazer mantém o permalink EN.
+- Depois de traduzir, o workflow também atualiza as versões EN existentes (posts e páginas) que linkavam para a versão PT de algo que acabou de ganhar tradução: o link passa a apontar para o EN e o " (in Portuguese)" logo depois dele sai. Avisos escritos de outro jeito (ex.: "(both in Portuguese)") ficam no texto e aparecem no resumo do job para revisão manual. Rodar o workflow sem nenhuma opção faz só essa atualização de links.
 - Se a tradução falhar na validação, nada é publicado e o GitHub avisa por e-mail; o resumo do job mostra o motivo.
 - Localmente: `node scripts/translate-post.mjs src/content/posts/pt-br/<arquivo>.md --dry-run` (precisa de `OPENROUTER_API_KEY` no ambiente).
 

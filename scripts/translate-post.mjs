@@ -7,6 +7,8 @@
 // Para cada post PT sem versão EN publicável (arquivo inexistente ou stub do Decap sem título/permalink),
 // pede a tradução ao modelo em OPENROUTER_MODEL, valida o resultado e grava src/content/posts/en/<mesmo-nome>.md.
 // Uma versão EN que já tem título e permalink nunca é sobrescrita sem --force (protege traduções manuais).
+// No fim, as versões EN existentes que linkam para a versão PT de algo já traduzido passam a linkar o EN
+// (sem as instruções acima, só esse passo roda).
 // Usado pelo workflow .github/workflows/translate-posts.yml; também roda localmente.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -293,6 +295,49 @@ function fixInternalLinks(body, ptToEn) {
   return body.replace(LINK_RE, (match, md, href) => (md ? `](${swap(md)})` : `href="${swap(href)}"`));
 }
 
+// ---------- links das traduções existentes ----------
+
+// Link para o próprio blog (Markdown ou <a href>), seguido ou não do aviso " (in Portuguese)".
+const URL_GROUP = String.raw`((?:https?:\/\/(?:www\.)?felipebarbosa\.me)?\/[^)\s"]*)`;
+const NOTE_GROUP = String.raw`(\s*\(in Portuguese\))?`;
+const RELINK_RE = new RegExp(
+  String.raw`(\[[^\]]*\]\()${URL_GROUP}(\))${NOTE_GROUP}|(href=")${URL_GROUP}("[^>]*>[\s\S]*?<\/a>)${NOTE_GROUP}`,
+  'gi',
+);
+
+/**
+ * Versões EN já publicadas que linkam para a versão PT de um conteúdo que agora tem tradução:
+ * o link passa a apontar para o permalink EN e o " (in Portuguese)" logo depois dele sai.
+ * Roda depois das traduções, então um post recém-traduzido já corrige os links que apontam para ele.
+ */
+function relinkTranslations(ptToEn, { dryRun }) {
+  const changed = [];
+  for (const base of [POSTS_DIR, PAGES_DIR]) {
+    for (const file of listMd(path.join(base, EN))) {
+      const full = path.join(base, EN, file);
+      const raw = fs.readFileSync(full, 'utf8');
+      let links = 0;
+      const out = raw.replace(RELINK_RE, (match, mdOpen, mdUrl, mdClose, _mdNote, hOpen, hUrl, hRest) => {
+        const url = mdUrl ?? hUrl;
+        const p = sitePath(url);
+        if (isAsset(p)) return match;
+        const en = ptToEn.get(pathKey(p));
+        if (!en) return match;
+        links++;
+        const target = en + (p.includes('#') ? p.slice(p.indexOf('#')) : '');
+        return mdUrl ? `${mdOpen}${target}${mdClose}` : `${hOpen}${target}${hRest}`;
+      });
+      if (!links) continue;
+      // Avisos escritos de outro jeito (", in Portuguese," / "(both in Portuguese)") ficam para revisão manual.
+      const before = raw.split('\n');
+      const review = out.split('\n').some((line, i) => line !== before[i] && /in Portuguese/i.test(line));
+      if (!dryRun) fs.writeFileSync(full, out);
+      changed.push({ file: path.relative(ROOT, full), links, review });
+    }
+  }
+  return changed;
+}
+
 // ---------- tradução de um post ----------
 
 async function translate(ptFile, { force, dryRun, index }) {
@@ -368,7 +413,7 @@ function missingTranslations() {
   });
 }
 
-function summary(results, failures) {
+function summary(results, failures, relinked) {
   const lines = ['## Tradução PT-BR → EN', '', `Modelo: \`${MODEL}\``, ''];
   const done = results.filter((r) => !r.skipped);
   if (done.length) {
@@ -378,7 +423,25 @@ function summary(results, failures) {
   }
   for (const r of results.filter((r) => r.skipped)) lines.push(`- Pulado: \`${r.file}\` (${r.skipped})`);
   for (const f of failures) lines.push(`- **Falhou:** \`${f.file}\`: ${f.error}`);
+  if (relinked.length) {
+    lines.push('', '### Links atualizados nas traduções existentes', '');
+    for (const r of relinked) lines.push(`- \`${r.file}\`: ${r.links} link(s)${r.review ? ' — ainda menciona "in Portuguese" perto do link, vale revisar' : ''}`);
+  }
   return lines.join('\n');
+}
+
+/** Mensagem do commit feito pelo workflow (arquivo em COMMIT_MESSAGE_FILE). */
+function commitMessage(results, relinked) {
+  const done = results.filter((r) => !r.skipped);
+  const subject =
+    done.length === 1 ? `Traduz para EN: ${done[0].title}` : done.length ? `Traduz para EN ${done.length} posts` : 'Atualiza links das traduções EN';
+  const body = [];
+  if (done.length) body.push(`Tradução automática com ${MODEL} via OpenRouter (.github/workflows/translate-posts.yml).`, '', ...done.map((r) => `- ${r.title}`));
+  if (relinked.length) {
+    if (body.length) body.push('');
+    body.push('Links que apontavam para a versão PT de conteúdos já traduzidos:', '', ...relinked.map((r) => `- ${r.file} (${r.links})`));
+  }
+  return `${subject}\n\n${body.join('\n')}\n`;
 }
 
 async function main() {
@@ -389,10 +452,8 @@ async function main() {
   const files = args.filter((a) => !a.startsWith('--'));
   if (flags.has('--all-missing')) files.push(...missingTranslations());
   const unique = [...new Set(files.map((f) => path.basename(f)))];
-  if (!unique.length) {
-    console.log('Nenhum post para traduzir.');
-    return 0;
-  }
+  const dryRun = flags.has('--dry-run');
+  if (!unique.length) console.log('Nenhum post para traduzir.');
 
   const index = buildLinkIndex();
   const results = [];
@@ -400,7 +461,7 @@ async function main() {
   for (const file of unique) {
     console.log(`→ ${file}`);
     try {
-      const r = await translate(file, { force: flags.has('--force'), dryRun: flags.has('--dry-run'), index });
+      const r = await translate(file, { force: flags.has('--force'), dryRun, index });
       results.push(r);
       if (r.skipped) console.log(`  pulado: ${r.skipped}`);
       else console.log(`  ok: "${r.title}" → ${r.permalink} (${r.usage.prompt_tokens}/${r.usage.completion_tokens} tokens, US$ ${r.usage.cost.toFixed(4)})`);
@@ -411,7 +472,11 @@ async function main() {
     }
   }
 
-  const md = summary(results, failures);
+  const relinked = relinkTranslations(index.ptToEn, { dryRun });
+  for (const r of relinked) console.log(`links atualizados: ${r.file} (${r.links})${r.review ? ' — revisar "in Portuguese"' : ''}`);
+
+  if (process.env.COMMIT_MESSAGE_FILE) fs.writeFileSync(process.env.COMMIT_MESSAGE_FILE, commitMessage(results, relinked));
+  const md = summary(results, failures, relinked);
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${md}\n`);
   else console.log(`\n${md}`);
   return failures.length ? 1 : 0;

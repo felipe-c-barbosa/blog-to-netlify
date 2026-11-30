@@ -28,7 +28,7 @@ The organizer, Arthur Castro, published a post with the *highlights* of the nigh
 
 ### [TDC São Paulo](https://thedevconf.com/tdc/2020/index.html)
 
-In 2019 I took part in TDC São Paulo for the first time. It was an event I had always wanted to attend, and on my first time there I gave a talk with a friend about [Jobs To Be Done](/jobs-to-be-done-definicao/) (in Portuguese).
+In 2019 I took part in TDC São Paulo for the first time. It was an event I had always wanted to attend, and on my first time there I gave a talk with a friend about [Jobs To Be Done](/en/jobs-to-be-done-definition/).
 
 On July 17, in the Product Management track, Pedro Vargas from [JTBD+](https://www.jtbd.plus/) and I gave the talk [Aplicando Jobs To Be Done no seu Produto](https://thedevconf.com/tdc/2019/saopaulo/trilha-gestao-de-produto#descricao-111) (Applying Jobs To Be Done to your Product).
 
