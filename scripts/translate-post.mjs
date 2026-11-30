@@ -235,6 +235,10 @@ function structure(md) {
 const externalUrls = (md) =>
   new Set([...md.matchAll(/https?:\/\/[^\s)"'<>\]]+/g)].map((m) => m[0].replace(/[.,;:!?]+$/, '')).filter((u) => !OWN_SITE.test(u)));
 
+/** Destinos de imagens (Markdown e src="..."), que devem ficar idênticos; o texto alternativo pode mudar. */
+const imageTargets = (md) =>
+  [...md.matchAll(/!\[[^\]]*\]\(\s*<?([^)\s>]+)>?|\ssrc="([^"]+)"/g)].map((m) => m[1] ?? m[2]).sort();
+
 function validate(ptBody, out) {
   const errors = [];
   if (!out.title) errors.push('título vazio');
@@ -255,6 +259,10 @@ function validate(ptBody, out) {
   const enUrls = externalUrls(out.body);
   const missing = [...externalUrls(ptBody)].filter((u) => !enUrls.has(u));
   if (missing.length) errors.push(`URLs externas ausentes: ${missing.slice(0, 5).join(', ')}`);
+
+  const enImages = imageTargets(out.body);
+  const changed = imageTargets(ptBody).filter((src, i) => src !== enImages[i]);
+  if (changed.length) errors.push(`imagens com caminho alterado: ${changed.slice(0, 5).join(', ')}`);
   return errors;
 }
 
