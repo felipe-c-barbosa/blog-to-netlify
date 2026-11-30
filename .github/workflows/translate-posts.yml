@@ -3,8 +3,10 @@
 # - Push no main que adiciona/altera posts em src/content/posts/pt-br/: traduz os que ainda não têm versão EN
 #   (arquivo inexistente ou stub vazio do Decap), confere o build e faz commit da versão EN no main.
 #   O Netlify publica sozinho. Uma versão EN que já existe nunca é sobrescrita automaticamente.
+# - Depois de traduzir, as versões EN existentes (posts e páginas) que linkam para a versão PT de algo que agora
+#   tem tradução passam a linkar o EN, sem o aviso " (in Portuguese)".
 # - Manual (Actions → "Traduz posts para EN" → Run workflow): arquivos específicos, todos os pendentes
-#   (all_missing) e/ou refazer traduções existentes (force).
+#   (all_missing) e/ou refazer traduções existentes (force). Sem nenhuma opção, só atualiza os links.
 #
 # Configuração: secret OPENROUTER_API_KEY e variável opcional OPENROUTER_MODEL (Settings → Secrets and variables → Actions).
 name: Traduz posts para EN
@@ -62,6 +64,7 @@ jobs:
           INPUT_FILES: ${{ inputs.files }}
           ALL_MISSING: ${{ inputs.all_missing }}
           FORCE: ${{ inputs.force }}
+          COMMIT_MESSAGE_FILE: ${{ runner.temp }}/translate-commit-message.txt
         run: |
           set -euo pipefail
           args=()
@@ -82,7 +85,7 @@ jobs:
       - name: Verifica traduções novas
         id: changes
         run: |
-          if [ -n "$(git status --porcelain --untracked-files=all -- src/content/posts/en)" ]; then
+          if [ -n "$(git status --porcelain --untracked-files=all -- src/content/posts/en src/content/pages/en)" ]; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -97,29 +100,15 @@ jobs:
         if: steps.changes.outputs.changed == 'true'
         env:
           REF: ${{ github.ref_name }}
-          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+          COMMIT_MESSAGE_FILE: ${{ runner.temp }}/translate-commit-message.txt
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mapfile -t changed < <(git -c core.quotepath=off status --porcelain --untracked-files=all -- src/content/posts/en | cut -c4-)
-          titles=()
-          for f in "${changed[@]}"; do
-            titles+=("$(sed -n 's/^title: *//p' "$f" | head -1 | sed 's/^"//; s/"$//')")
-          done
-          if [ "${#changed[@]}" -eq 1 ]; then
-            subject="Traduz para EN: ${titles[0]}"
-          else
-            subject="Traduz para EN ${#changed[@]} posts"
-          fi
-          git add -- src/content/posts/en
-          git commit -q -F - <<EOF
-          $subject
-
-          Tradução automática com ${OPENROUTER_MODEL:-anthropic/claude-sonnet-5.5} via OpenRouter (.github/workflows/translate-posts.yml).
-
-          $(printf -- '- %s\n' "${titles[@]}")
-          EOF
+          # A mensagem (traduções e links atualizados) vem do script.
+          if [ ! -s "$COMMIT_MESSAGE_FILE" ]; then echo "Atualiza traduções EN" > "$COMMIT_MESSAGE_FILE"; fi
+          git add -- src/content/posts/en src/content/pages/en
+          git commit -q -F "$COMMIT_MESSAGE_FILE"
           for attempt in 1 2 3 4; do
             if git push origin "HEAD:${REF}"; then exit 0; fi
             echo "Push recusado (tentativa $attempt); atualizando com o ${REF} remoto."
