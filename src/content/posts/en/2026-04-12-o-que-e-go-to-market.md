@@ -50,7 +50,7 @@ There is a common misconception about what a Product Marketing Manager does in a
 
 They are not.
 
-The PMM is the conductor of the orchestra. If you are still calibrating what the role covers day to day, my post on [Product Marketing as the roots of marketing](/marketing-de-produto/) (in Portuguese) helps anchor the role before talking about orchestration. The PMM doesn't play every instrument, but they are responsible for getting everyone to play together: the same piece, in time.
+The PMM is the conductor of the orchestra. If you are still calibrating what the role covers day to day, my post on [Product Marketing as the roots of marketing](/en/product-marketing/) helps anchor the role before talking about orchestration. The PMM doesn't play every instrument, but they are responsible for getting everyone to play together: the same piece, in time.
 
 In practice, that means:
 
@@ -85,9 +85,9 @@ Positioning is not what you say about the product. It is what you want the custo
 
 April Dunford's classic framework in *Obviously Awesome* is precise here: positioning means consciously choosing the competitive category you want to be evaluated in, because the category sets the criteria for comparison. In PMM practice this usually becomes an internal [positioning statement](/en/positioning-statement/) that aligns ICP, problem and differentiation before any campaign.
 
-A project management tool can position itself as an alternative to Excel for small teams, a Jira competitor for engineering squads, or an operating system for agencies. Each choice changes the customer you attract, the message you use and the criteria you compete on. Choosing the wrong [positioning](/en/strategic-essence-of-positioning/) means being judged on dimensions you don't win, which is related to [marketing myopia](/miopia-em-marketing-e-posicionamento/) (in Portuguese) when the category slips out of your control.
+A project management tool can position itself as an alternative to Excel for small teams, a Jira competitor for engineering squads, or an operating system for agencies. Each choice changes the customer you attract, the message you use and the criteria you compete on. Choosing the wrong [positioning](/en/strategic-essence-of-positioning/) means being judged on dimensions you don't win, which is related to [marketing myopia](/en/marketing-myopia-and-positioning/) when the category slips out of your control.
 
-The value proposition comes out of positioning and JTBD. It answers: "For our ICP, who needs to solve X, our product does Y in a way Z that no competitor can." No magic formula, but keep that structure in mind. For technology products, [how to position](/como-posicionar-produtos-de-tecnologia/) in a contested category is a separate step from the email tagline.
+The value proposition comes out of positioning and JTBD. It answers: "For our ICP, who needs to solve X, our product does Y in a way Z that no competitor can." No magic formula, but keep that structure in mind. For technology products, [how to position](/en/how-to-position-tech-products/) in a contested category is a separate step from the email tagline.
 
 ### 3. Pricing and packaging
 
@@ -116,7 +116,7 @@ The main channel-based go-to-market models:
 
 To go deeper on the motion: [elements of a PLG strategy](/elementos-estrategia-product-led-growth/) (in Portuguese) and the layered view of [strategy, operations and tactics in PLG](/en/product-led-growth-strategy-operations-tactics/).
 
-Choosing a channel is not a matter of preference. It depends on average deal size, solution complexity and market maturity. When the GTM narrative doesn't keep up with the product, the market reacts in public. The [ChatGPT GTM case](/chatgpt-gtm/) (in Portuguese) is a reminder of that.
+Choosing a channel is not a matter of preference. It depends on average deal size, solution complexity and market maturity. When the GTM narrative doesn't keep up with the product, the market reacts in public. The [ChatGPT GTM case](/en/chatgpt-gtm/) is a reminder of that.
 
 - - -
 

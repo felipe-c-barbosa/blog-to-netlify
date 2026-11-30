@@ -7,7 +7,7 @@ author: Felipe Barbosa
 
 Lately I have been thinking a lot about Product Marketing inside companies and about the role of the person doing Product Marketing. Of course my perception is based on my own reality, on what I see around me and what I read on the subject. You may see it differently. But let me share what I have been noticing.
 
-Like [Product Management](/2015-rdsummit-produto/), [Product Marketing](/marketing-de-produto/) is usually represented as a Venn diagram, with the function in the center and bigger areas of the company around it:
+Like [Product Management](/2015-rdsummit-produto/), [Product Marketing](/en/product-marketing/) is usually represented as a Venn diagram, with the function in the center and bigger areas of the company around it:
 
 ![Product Marketing Venn diagram](https://www.productmarketingalliance.com/content/images/2020/01/PMA-Venn-diagram.png)
 
@@ -51,7 +51,7 @@ So we have to stay constantly focused on stakeholder alignment, spending a lot o
 
 **What if, instead of Product Marketing being the glue that connects the ends, it were the force the other areas are pulled toward? The dynamic changes.**
 
-Think about it: if Product Marketing is the one that has to understand market dynamics (customers, competitors, macro and microeconomics) and its own product, and then, based on the company's goals, work out and define [positioning and messaging](/como-posicionar-produtos-de-tecnologia/) and [Go-to-Market strategies](/en/what-is-go-to-market/) (or just launches), then we shouldn't have to make an effort to align other areas around it. It should be understood that other areas need to seek out that information. After all, everyone is going to the same place... right?
+Think about it: if Product Marketing is the one that has to understand market dynamics (customers, competitors, macro and microeconomics) and its own product, and then, based on the company's goals, work out and define [positioning and messaging](/en/how-to-position-tech-products/) and [Go-to-Market strategies](/en/what-is-go-to-market/) (or just launches), then we shouldn't have to make an effort to align other areas around it. It should be understood that other areas need to seek out that information. After all, everyone is going to the same place... right?
 
 I think that would make for a healthier conversation.
 

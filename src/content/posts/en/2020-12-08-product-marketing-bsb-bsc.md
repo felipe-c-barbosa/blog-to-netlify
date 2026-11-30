@@ -7,13 +7,13 @@ author: Felipe Barbosa
 
 Ever since I started working professionally in [Marketing](/en/marketing/), I have worked at companies whose customers were other companies. At first this was irrelevant to me. During my Business Administration degree, when I chose Marketing, and later in my postgraduate course in Digital Marketing, the theory and the way of thinking never split knowledge into B2B and B2C.
 
-In fact, I think the first time I was asked about [B2B](/marketing-de-produtos-enterprise/) or B2C experience was in a selection process for a Marketing Coordinator role at a book subscription club.
+In fact, I think the first time I was asked about [B2B](/en/enterprise-product-marketing/) or B2C experience was in a selection process for a Marketing Coordinator role at a book subscription club.
 
 That's when I started wondering: are there significant differences from a Marketing knowledge standpoint? Does a professional struggle to deliver results when making the switch? If there is a difference, where is it?
 
 A few years later, I saw the same question in a much more specific form:
 
-> What is the difference between doing [Product Marketing](/marketing-de-produto/) at B2B and B2C companies?
+> What is the difference between doing [Product Marketing](/en/product-marketing/) at B2B and B2C companies?
 
 I decided to write about it. Let's start at the beginning.
 
@@ -65,7 +65,7 @@ Like the definition of Marketing, the definition of Product Marketing says nothi
 
 A Product Marketer has to be the voice of the customer, know who those people are and understand the offer very well, in order to create the best message, make the sale easier and speed up adoption.
 
-In both B2B and B2C you'll need to think about Go-To-Market and feature launches, understand your customers' buying journey, think about [product and brand positioning](/miopia-em-marketing-e-posicionamento/) and deal with different teams inside the company.
+In both B2B and B2C you'll need to think about Go-To-Market and feature launches, understand your customers' buying journey, think about [product and brand positioning](/en/marketing-myopia-and-positioning/) and deal with different teams inside the company.
 
 So at the macro level of the activity, there's no difference.
 

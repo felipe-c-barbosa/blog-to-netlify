@@ -17,7 +17,7 @@ If you haven't been through it, I see 3 scenarios:
 2. You're on the Product team and naturally follow the whole product development, so you've had time to think ahead about how to go to market;
 3. You work in a segment or company that is already very mature in all (or most) of its processes.
 
-Otherwise, you've probably faced the situation I described. I say that because I've been there. Especially if your role is [Product Marketing](/marketing-de-produto/). If that's your role and you're joining a company that had no one focused on it, you can be sure launch requests will pour in.
+Otherwise, you've probably faced the situation I described. I say that because I've been there. Especially if your role is [Product Marketing](/en/product-marketing/). If that's your role and you're joining a company that had no one focused on it, you can be sure launch requests will pour in.
 
 Either way, whether you're a Product Marketer or someone on the product team (a Product Manager, perhaps) responsible for launching, seeing this activity as a process with several steps to execute will give you more clarity to create a more effective launch. The launch is one piece of the puzzle; the strategic layer on top of it is the [Go-to-Market](/en/what-is-go-to-market/).
 

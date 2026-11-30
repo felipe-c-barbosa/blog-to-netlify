@@ -13,7 +13,7 @@ Recently I got this question from someone who read my article [Jobs To Be Done, 
 
 That made me think about it, and I concluded that the theory, the interview tools and the [forces of progress](https://medium.com/jtbd/as-for%C3%A7as-do-progresso-da-teoria-dos-jobs-to-be-done-d1594b582d3d) also help when products have already been built and are on the market.
 
-To illustrate, I'll use my own field, [Product Marketing](/marketing-de-produto/). It's the same territory as orchestrating a [Go-to-Market](/en/what-is-go-to-market/), from the ICP to sales enablement.
+To illustrate, I'll use my own field, [Product Marketing](/en/product-marketing/). It's the same territory as orchestrating a [Go-to-Market](/en/what-is-go-to-market/), from the ICP to sales enablement.
 
 A **Product Marketing** professional is usually responsible for these activities: customer analysis, market and competitor analysis, product positioning and messaging.
 
@@ -45,7 +45,7 @@ That brings us to the second area where Jobs To Be Done theory helps.
 
 ## Market and competitor analysis
 
-There is a classic Marketing concept called [Marketing Myopia](/miopia-em-marketing-e-posicionamento/), which basically says:
+There is a classic Marketing concept called [Marketing Myopia](/en/marketing-myopia-and-positioning/), which basically says:
 
 >Companies can become myopic when they don't understand which market they are in, and that keeps them from seeing what their customers are buying and who their competitors are.
 

@@ -20,7 +20,7 @@ The first day was split into two tracks, one on **Product Strategy** and another
 
 ### [Product Arena](https://productarena.io/)
 
-On March 9, one week before the quarantine started in São Paulo, [Product Arena #33](https://www.eventbrite.com/e/33o-product-arena-product-marketing-livraria-cultura-sp-tickets-92587412443#) took place at Livraria Cultura, and the topic was [Product Marketing](/marketing-de-produto/) (in Portuguese).
+On March 9, one week before the quarantine started in São Paulo, [Product Arena #33](https://www.eventbrite.com/e/33o-product-arena-product-marketing-livraria-cultura-sp-tickets-92587412443#) took place at Livraria Cultura, and the topic was [Product Marketing](/en/product-marketing/).
 
 Product Arena events had always caught my attention, and when I moved to São Paulo it was the first [Product](/en/product/) event I attended. It was a great night alongside Marketing and Product people from Loft, Nubank, PicPay and ZUP.
 
@@ -132,7 +132,7 @@ You can watch the recording in [Vale Talks Ep. 12, recorded with me](https://www
 
 While I was at Vindi, a company whose platform helps businesses with recurring revenue collect and manage their payments, I was invited to record a webinar.
 
-I took on the challenge and picked a topic I really like: the concept of [Positioning](/miopia-em-marketing-e-posicionamento/) (in Portuguese).
+I took on the challenge and picked a topic I really like: the concept of [Positioning](/en/marketing-myopia-and-positioning/).
 
 The webinar lasted an hour, and you can watch the recording in [Posicionamento de marca: como se destacar da concorrência e fortalecer sua empresa](https://www.youtube.com/watch?v=365GJhVNYsA) (Brand positioning: how to stand out from the competition and strengthen your company).
 

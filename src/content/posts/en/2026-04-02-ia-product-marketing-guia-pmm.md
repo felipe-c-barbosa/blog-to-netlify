@@ -36,7 +36,7 @@ The same goes for customer interview transcripts, support tickets and NPS respon
 
 LLMs are good at drafts. Not at positioning.
 
-That distinction is critical. You don't ask AI to "create the [product positioning](/como-posicionar-produtos-de-tecnologia/)". You define the positioning and use AI to generate 10 headline variations, 5 versions of a one-liner, or email drafts for an A/B test.
+That distinction is critical. You don't ask AI to "create the [product positioning](/en/how-to-position-tech-products/)". You define the positioning and use AI to generate 10 headline variations, 5 versions of a one-liner, or email drafts for an A/B test.
 
 The process that works:
 
