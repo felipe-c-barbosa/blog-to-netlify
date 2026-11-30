@@ -33,7 +33,7 @@ Positioning is one of those timeless concepts, and it will certainly remain rele
 
 ## [The Marketing Imagination (Theodore Levitt)](https://www.amazon.com.br/Imagina%C3%A7%C3%A3o-Marketing-Theodore-Levitt/dp/8522405964)
 
-I came across this book while studying [Jobs To Be Done](/jobs-to-be-done-definicao/) (in Portuguese) and, by luck, found it one day in a used bookstore.
+I came across this book while studying [Jobs To Be Done](/en/jobs-to-be-done-definition/) and, by luck, found it one day in a used bookstore.
 
 I already knew Theodore Levitt from his classic article **Marketing Myopia**, with the concept that companies and organizations need to understand what they're really selling beyond the product itself.
 

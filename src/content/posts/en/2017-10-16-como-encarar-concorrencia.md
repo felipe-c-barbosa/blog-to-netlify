@@ -67,7 +67,7 @@ A company like EADBox, which offers an LMS (Learning Management System) for both
 
 I believe the idea behind this type of analysis is similar to the market one, but the way of reaching conclusions about competitors is more complex.
 
-In the [Jobs to be Done](/pacoca-jobs-to-be-done/) (in Portuguese) theory, there's no talk of needs versus wants (needs are intrinsic, and wants are basically our preferences for meeting a certain need).
+In the [Jobs to be Done](/en/pacoca-and-jobs-to-be-done/) theory, there's no talk of needs versus wants (needs are intrinsic, and wants are basically our preferences for meeting a certain need).
 
 It's also a concept more geared toward thinking about innovation than simply defining competition.
 

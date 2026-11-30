@@ -5,7 +5,7 @@ categories: produto
 description: "At an event on Jobs To Be Done, I realized JTBD is a lot like paçoca: two camps, two meanings, and no single right answer. Here's how I see it."
 author: Felipe Barbosa
 ---
-On 01/17 I went to a Product School event here in São Paulo about <a href="https://www.felipebarbosa.me/jobs-to-be-done-definicao/" target="_blank" rel="noopener noreferrer">Jobs To Be Done (JTBD)</a> (in Portuguese). During the conversation and the examples, I realized that the JTBD question reminds me of the paçoca question.
+On 01/17 I went to a Product School event here in São Paulo about <a href="/en/jobs-to-be-done-definition/">Jobs To Be Done (JTBD)</a>. During the conversation and the examples, I realized that the JTBD question reminds me of the paçoca question.
 
 The Orkut days were a golden age for meeting new people. It was the best example of a social network that had come along until then (at least for me). There I met people from all over Brazil.
 

@@ -7,7 +7,7 @@ author: Felipe Barbosa
 
 Today I saw a LinkedIn post by a Google Maps Product Manager saying he sees lots of people on the market offering expensive courses with *hacks* on how to pass Google's Product interviews. That got me thinking about other courses I usually see around.
 
-When I wrote my [review of PM3's Product Management course](/curso-pm3-review/) (in Portuguese), I mentioned that I've always preferred studying through means other than online or in-person courses. My favorite source of new knowledge has always been books and articles.
+When I wrote my [review of PM3's Product Management course](/en/pm3-product-management-course-review/), I mentioned that I've always preferred studying through means other than online or in-person courses. My favorite source of new knowledge has always been books and articles.
 
 Especially [books](/livros-para-profissionais/) (in Portuguese).
 
@@ -23,7 +23,7 @@ But why am I talking about all this instead of the courses themselves, as the ti
 
 Because my inspiration to write comes partly from the post I mentioned at the start, and partly from seeing, in all these years following the field, many courses about *hacks* appear, with a somewhat mystical, magical take on *Growth* that always bothered me.
 
-I'm a [Marketing and Product professional](/carreira-marketing-produto/) (in Portuguese) with a very strong business *background* I gained during my degree, and it always seemed to me that these courses were trying to sell something that doesn't happen in practice.
+I'm a [Marketing and Product professional](/en/my-career-in-marketing-and-product/) with a very strong business *background* I gained during my degree, and it always seemed to me that these courses were trying to sell something that doesn't happen in practice.
 
 The direction Growth Hacking communities took over time made me leave all of them. There's much more to Growth than what I used to see in the content and syllabi of these magic-sounding courses.
 
@@ -41,7 +41,7 @@ If I had to choose a *Growth* course, I'd certainly go with one of these 2 optio
 
 One thing that caught my attention is that it doesn't talk about *hacks* at all.
 
-It's a 7-module course that goes through the classic [Pirate Metrics](/pirate-metrics/) (in Portuguese) funnel. The modules are:
+It's a 7-module course that goes through the classic [Pirate Metrics](/en/aarrr-pirate-metrics-marketing-sales-funnel/) funnel. The modules are:
 
 1. Product Growth Fundamentals
 2. Acquisition
