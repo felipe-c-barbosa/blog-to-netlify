@@ -7,7 +7,7 @@ author: Felipe Barbosa
 
 In today's competitive, saturated market, where consumers are constantly bombarded with endless options, standing out has become a requirement for a company's survival and success.
 
-Amid that flood of information and offers, one concept stands out in marketing: [positioning](/como-posicionar-produtos-de-tecnologia/).
+Amid that flood of information and offers, one concept stands out in marketing: [positioning](/en/how-to-position-tech-products/).
 
 Put simply, positioning is the act of **placing a brand in the minds of target customers** so that it occupies a distinct and valued place relative to competitors.
 

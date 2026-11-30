@@ -25,7 +25,7 @@ It's no longer Jack Welch and Peter Drucker, but Zuckerberg and Peter Thiel. Tra
 
 But at the end of the day the problem is the same: most of us marketers at startups are very far from the level of investment that made these companies explode in a scalable way.
 
-So we fool ourselves reading about [Growth Hacks](/hacking-growth/) (in Portuguese) and thinking we just need to find the one that will make everything scale.
+So we fool ourselves reading about [Growth Hacks](/en/hacking-growth/) and thinking we just need to find the one that will make everything scale.
 
 After all, we've just read the *case study* of the newest unicorn.
 
@@ -39,7 +39,7 @@ Just to be clear, I like following the [Growth Hackers](https://growthhackers.co
 
 What matters is to look at what happened and think, with your feet on the ground, about what that information means in practice.
 
-When I wrote the post arguing that [Growth Hacking é Marketing](https://medium.com/felipe-barbosa/growth-hacking-%C3%A9-marketing-6bfb677c154d) (Growth Hacking is Marketing), I showed that the strategies people call hacks are nothing more than decisions within the [4 P's of Marketing](/marketing-estrategico-tatico-operacional/) (in Portuguese), especially the P for Promotion.
+When I wrote the post arguing that [Growth Hacking is Marketing](/en/growth-hacking-is-marketing/), I showed that the strategies people call hacks are nothing more than decisions within the [4 P's of Marketing](/en/strategic-tactical-operational-marketing/), especially the P for Promotion.
 
 In short, the truth is that life at startups isn't about coming up with wild ideas that will produce the famous hockey-stick chart:
 

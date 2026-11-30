@@ -5,7 +5,7 @@ categories: business
 author: Felipe Barbosa
 ---
 
-A while ago I wrote the article [Predictable Revenue para profissionais de marketing](https://medium.com/felipe-barbosa/predictable-revenue-para-profissionais-de-marketing-787a8d216bfc) (Predictable Revenue for marketers, in Portuguese), but I've finally understood what Predictable Revenue really affects.
+A while ago I wrote the article [Predictable Revenue for marketers](/en/predictable-revenue-for-marketers/), but I've finally understood what Predictable Revenue really affects.
 
 Most of my career was spent inside a technology company, trying to bring a SaaS product for small and mid-sized businesses to market.
 

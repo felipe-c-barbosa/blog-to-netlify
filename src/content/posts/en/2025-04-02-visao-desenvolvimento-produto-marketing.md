@@ -7,7 +7,7 @@ author: Felipe Barbosa
 
 New product development is a key engine of growth and sustainability for any organization. In a dynamic, competitive market, the ability to innovate and launch offers that meet customers' needs and wants is crucial.
 
-In this context, [marketing](/o-que-e-marketing/) plays a central, multifaceted role across every stage of product development, from identifying opportunities to launch and ongoing management in the market.
+In this context, [marketing](/en/what-is-marketing/) plays a central, multifaceted role across every stage of product development, from identifying opportunities to launch and ongoing management in the market.
 
 This article takes an in-depth look at the marketing view of product development, covering its importance across five key topics and closing with a summary of its strategic value.
 
@@ -29,7 +29,7 @@ The philosophy of the marketing concept says an organization should try to provi
 
 ### Avoiding marketing myopia
 
-Companies must not fall into [marketing myopia](/miopia-em-marketing-e-posicionamento/): the mistake of paying more attention to the specific products a company offers than to the benefits and experiences those products create. The focus should be on satisfying customers' basic needs, not on a narrow view of the product.
+Companies must not fall into [marketing myopia](/en/marketing-myopia-and-positioning/): the mistake of paying more attention to the specific products a company offers than to the benefits and experiences those products create. The focus should be on satisfying customers' basic needs, not on a narrow view of the product.
 
 > Peter Drucker said that "the aim of marketing is to know and understand the customer so well the product or service fits him and sells itself."
 
@@ -49,13 +49,13 @@ Defining the product concept is closely tied to its value proposition: the promi
 
 ### Developing the initial marketing strategy
 
-After gathering information about the product concept, the next step in product development is designing the [marketing strategy](/marketing-estrategico-tatico-operacional/). That means describing the target market for the new product in detail, outlining the value proposition and describing its positioning relative to existing products.
+After gathering information about the product concept, the next step in product development is designing the [marketing strategy](/en/strategic-tactical-operational-marketing/). That means describing the target market for the new product in detail, outlining the value proposition and describing its positioning relative to existing products.
 
 The strategy should also describe where and how the product will be available to customers, propose a [launch](/en/product-launch-process/) date and detail the advertising and promotion activities.
 
 ### Positioning
 
-Marketing is responsible for defining how customers will perceive the product relative to competitors. An effective [positioning strategy](/como-posicionar-produtos-de-tecnologia/) communicates the product's unique benefits and creates a distinct image in customers' minds.
+Marketing is responsible for defining how customers will perceive the product relative to competitors. An effective [positioning strategy](/en/how-to-position-tech-products/) communicates the product's unique benefits and creates a distinct image in customers' minds.
 
 A clearly defined product concept and a well-grounded initial marketing strategy are essential to guide the next stages of development.
 

@@ -23,7 +23,7 @@ In my first experience working in tech, at a startup, I remember being really bo
 
 > We were always chasing one more survey or one more A/B test.
 
-A few years before that experience I had written the article [Nos tornamos reféns das pesquisas?](/nos-tornamos-refens-pesquisas/) (Have we become hostages to research?, in Portuguese), which I revisited here on this blog with some updated comments. The idea was basically to question whether we needed research for everything.
+A few years before that experience I had written the article [Have we become hostages to research?](/en/hostages-to-research/), which I revisited here on this blog with some updated comments. The idea was basically to question whether we needed research for everything.
 
 Anyway, back to my first experience at tech startups.
 

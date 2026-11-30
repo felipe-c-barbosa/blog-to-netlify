@@ -18,7 +18,7 @@ I was honored to be included in the list of [50 Brazilian product professionals 
 
 I was also named in the [2021 list of the 100 most influential people in Product Marketing](/files/pma-top-100-influencers-2021.pdf) and in the [30 Product Marketing Managers to look out for in 2022](https://www.productmarketingalliance.com/30-product-marketers-to-look-out-for-in-2022/), both by the Product Marketing Alliance.
 
-I have **solid experience in Marketing and a deep understanding of how digital products are built**, having worked with [Product](/en/product/) and Engineering teams on Customer and Product Development, Product Discovery, [Product Marketing](/marketing-de-produto/), product demos and sales calls, Support, Customer Lifecycle Marketing and Product Strategy.
+I have **solid experience in Marketing and a deep understanding of how digital products are built**, having worked with [Product](/en/product/) and Engineering teams on Customer and Product Development, Product Discovery, [Product Marketing](/en/product-marketing/), product demos and sales calls, Support, Customer Lifecycle Marketing and Product Strategy.
 
 I am especially interested in Strategic Marketing, Product Marketing, Product Management, Jobs to be Done, Product-Led Growth and Technology.
 
@@ -69,7 +69,7 @@ I was responsible for feature launches, market research, personas and ideal cust
 
 ### Product Marketing Analyst @ Plataformatec (September 2018 – January 2020)
 
-I worked in a cross-functional *squad* focused on the Brazilian market and was responsible for [Product Marketing](/marketing-de-produto/) within the team.
+I worked in a cross-functional *squad* focused on the Brazilian market and was responsible for [Product Marketing](/en/product-marketing/) within the team.
 
 I took new products to market and connected them to customer needs, ran competitive analysis, product positioning, market communication and launch plans.
 
