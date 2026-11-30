@@ -41,7 +41,7 @@ Once an opportunity is identified, marketing plays a crucial role in **clearly d
 
 ### Product levels
 
-Marketers need to think about the [five product levels](/o-produto/) (in Portuguese; see also [What is a Product?](/en/what-is-a-product/)): the core benefit, the basic product, the expected product, the augmented product and the potential product. This perspective helps ensure the new product delivers value at every level.
+Marketers need to think about the [five product levels](/en/the-product-is-more-than-the-product/) (see also [What is a Product?](/en/what-is-a-product/)): the core benefit, the basic product, the expected product, the augmented product and the potential product. This perspective helps ensure the new product delivers value at every level.
 
 ### Value proposition
 

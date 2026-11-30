@@ -28,7 +28,7 @@ In practice, a go-to-market strategy answers four basic questions:
 
 If you can answer those four questions clearly, and get Sales, Product, Marketing and Customer Success to work from the same answers, you have a functional GTM.
 
-The problem is that most companies answer these questions in silos. Each team has its own version of the answer, and the launch turns into a game of telephone. That is the kind of misalignment a coherent [go-to-market strategy](/estrategia-go-to-market/) exists to prevent, well beyond launch day.
+The problem is that most companies answer these questions in silos. Each team has its own version of the answer, and the launch turns into a game of telephone. That is the kind of misalignment a coherent [go-to-market strategy](/en/go-to-market-strategy/) exists to prevent, well beyond launch day.
 
 ### GTM vs. Marketing Plan vs. Route-to-Market
 
@@ -114,7 +114,7 @@ The main channel-based go-to-market models:
 * MLG: content, SEO and brand build demand that converts through nurturing. Common in mid-market SaaS.
 * Hybrid PLG + SLG: the product generates users, Sales converts accounts. HubSpot and Atlassian are the most cited examples.
 
-To go deeper on the motion: [elements of a PLG strategy](/elementos-estrategia-product-led-growth/) and the layered view of [strategy, operations and tactics in PLG](/product-led-growth-estrategia-operacoes-tatica/) (both in Portuguese).
+To go deeper on the motion: [elements of a PLG strategy](/elementos-estrategia-product-led-growth/) (in Portuguese) and the layered view of [strategy, operations and tactics in PLG](/en/product-led-growth-strategy-operations-tactics/).
 
 Choosing a channel is not a matter of preference. It depends on average deal size, solution complexity and market maturity. When the GTM narrative doesn't keep up with the product, the market reacts in public. The [ChatGPT GTM case](/chatgpt-gtm/) (in Portuguese) is a reminder of that.
 
