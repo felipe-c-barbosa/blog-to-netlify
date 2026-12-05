@@ -223,6 +223,26 @@ button { font: inherit; color: inherit; }
 .prose h4 { font-size: 1.05rem; margin-top: 1.6em; }
 .prose a { color: var(--brand); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .prose a:hover { text-decoration-color: var(--accent); }
+/* Botão de CTA usado dentro do conteúdo: <a class="button" href="...">Texto</a> */
+.button,
+.prose a.button {
+  display: inline-block; max-width: 100%; padding: 14px 24px;
+  font-family: var(--font-display); font-size: 1rem; font-weight: 700; line-height: 1.35;
+  text-align: center; text-decoration: none; text-wrap: balance;
+  color: var(--bg); background: var(--brand);
+  border: 1px solid transparent; border-radius: var(--radius);
+  box-shadow: var(--shadow); cursor: pointer;
+  transition: transform .15s, background-color .15s, box-shadow .15s;
+}
+.button::after { content: "→"; display: inline-block; margin-left: .5em; transition: transform .15s; }
+.button:hover,
+.prose a.button:hover {
+  background: color-mix(in srgb, var(--brand) 85%, var(--fg));
+  transform: translateY(-1px);
+}
+.button:hover::after { transform: translateX(3px); }
+.button:active { transform: translateY(0); box-shadow: none; }
+.button:focus-visible { outline-offset: 3px; }
 .prose ul, .prose ol { padding-left: 1.2em; }
 .prose li + li { margin-top: .4em; }
 .prose li::marker { color: var(--accent); }
@@ -258,6 +278,7 @@ button { font: inherit; color: inherit; }
   .article-head { padding-block: 32px 24px; }
   .article-head .lead { font-size: 1.1rem; }
   .prose { font-size: 1.06rem; }
+  .prose a.button { display: block; width: 100%; }
   .post-nav { grid-template-columns: 1fr; }
   .post-nav .next { text-align: left; grid-column: auto; }
 }
