@@ -91,10 +91,7 @@ In this last module, they present techniques ranging from strategic to operation
 
 That's an overview of the *Growth* course from Cursos PM3, a school that's a reference in Product in Brazil. Having taken another of their courses, I know it's serious, very complete content on what they set out to teach.
 
-If you're interested in buying PM3's Product Growth course, you can use one of these 2 discount coupons:
-
-Product Growth course (6 installments and 6 months of access): [Access here](https://conteudo.cursospm3.com.br/a/2147484684/BY7VEvg8)
-Product Growth course (12 installments and 12 months of access): [Access here](https://conteudo.cursospm3.com.br/a/2147484685/BY7VEvg8)
+If you're interested in buying PM3's Product Growth course, use my coupon **FELIPEBARBOSA10** on the checkout page of [PM3's website](https://www.cursospm3.com.br/?utm_source=felipe-barbosa-blog) to get 10% off.
 
 ## FIAP's Growth Hacking course
 
