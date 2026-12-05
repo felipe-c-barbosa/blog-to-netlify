@@ -61,7 +61,7 @@ Use o meu cupom **FELIPEBARBOSA10** e ganhe **10% de desconto** em qualquer curs
 3. Na página de pagamento, digite o cupom **FELIPEBARBOSA10** no campo de cupom de desconto.
 4. Confira se os 10% de desconto foram aplicados antes de finalizar a compra.
 
-<a class="button" style="color: #ffffff; background-color: #0099ff;" href="https://www.cursospm3.com.br/?utm_source=felipe-barbosa-blog" rel="nofollow" onclick="track('clicked_desconto_cupom')" target="_blank">Ver os cursos da PM3 e usar o cupom FELIPEBARBOSA10</a>
+<a class="button" href="https://www.cursospm3.com.br/?utm_source=felipe-barbosa-blog" rel="nofollow" onclick="track('clicked_desconto_cupom')" target="_blank">Ver os cursos da PM3 e usar o cupom FELIPEBARBOSA10</a>
 
 <h2>Quer saber mais sobre minha experiência com o curso e com a PM3?</h2>
 
