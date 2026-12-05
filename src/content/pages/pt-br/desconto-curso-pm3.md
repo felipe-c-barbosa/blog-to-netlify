@@ -6,7 +6,7 @@ permalink: /desconto-curso-pm3/
 Se você quer ir direto para as opções de desconto:
 
 - Para o desconto do curso de Product Management <a href="#desconto" onclick="track('clicked_desconto')">clique aqui</a>.
-- Para o desconto do curso de Product Discovery <a href="#desconto-discovery" onclick="track('clicked_desconto_descovery')">clique aqui</a>. 
+- Para o desconto do curso de Product Discovery <a href="#desconto" onclick="track('clicked_desconto_descovery')">clique aqui</a>. 
 
 <h2>Estude para se tornar um profissional de produto mais qualificado na PM3</h2>
 
@@ -46,49 +46,22 @@ Os módulos estudados serão:
 4. Co-criando soluções focadas no usuário
 5. Gerando resultados
 
-<h2>Faça o curso de Product Management ou Product Discovery com 10% de desconto</h2>
+<h2 id="desconto">Faça o curso de Product Management ou Product Discovery com 10% de desconto</h2>
 
-Por que estou compartilhando esses links? Porque fui convidado para ser um dos primeiros participantes do programa de indicação deles.
+Fui convidado para ser um dos primeiros participantes do programa de indicação da PM3, e é por isso que posso compartilhar um cupom de desconto com você.
 
-É pelo programa que eu estou compartilhando esses cupons de 10% de desconto. 
+<span id="desconto-discovery"></span>
 
-São links que possuem um código específico que me identifica como a pessoa que fez a indicação.
+Use o meu cupom **FELIPEBARBOSA10** e ganhe **10% de desconto** em qualquer curso da PM3, incluindo os cursos de Product Management e de Product Discovery.
 
-Cada link dá desconto de 10% para os cursos de Product Management e de Product Discovery.
+<h3>Como usar o cupom</h3>
 
-<h3 id="desconto">Cupons de desconto para o curso de Product Management</h3>
+1. Acesse o site da PM3 e escolha o curso que você quer fazer.
+2. Escolha a forma de pagamento e o tempo de acesso que preferir.
+3. Na página de pagamento, digite o cupom **FELIPEBARBOSA10** no campo de cupom de desconto.
+4. Confira se os 10% de desconto foram aplicados antes de finalizar a compra.
 
-**Desconto de 10% para 06 meses de acesso**
-
-Esse cupom é para quem quer parcelar o curso em 6x e ter 6 meses de acesso.
-
-<a class="button" style="color: #ffffff; background-color: #0099ff;" href="https://www.cursospm3.com.br/a/24975/BY7VEvg8" rel="nofollow" onclick="track('clicked_desconto_seis_meses')" target="_blank">Cupom de 10% de Desconto para 06 meses de acesso.</a>
-
-**Desconto de 10% para 12 meses de acesso**
-
-Esse cupom é para quem quer parcelar o curso em 12x e ter 12 meses de acesso.
-
-<a class="button" style="color: #ffffff; background-color: #0099ff;" href="https://www.cursospm3.com.br/a/24974/BY7VEvg8" rel="nofollow" onclick="track('clicked_desconto_doze_meses')" target="_blank">Cupom de 10% de Desconto para 12 meses de acesso.</a>
-
-**Desconto de 10% (à vista) para 06 meses de acesso**
-
-Esse cupom é para quem quer pagar à vista e ter 6 meses de acesso.
-
-<a class="button" style="color: #ffffff; background-color: #0099ff;" href="https://www.cursospm3.com.br/a/33924/BY7VEvg8" rel="nofollow" onclick="track('clicked_desconto_a_vista')" target="_blank">Cupom de 10% de Desconto (à vista) para 06 meses de acesso.</a>
-
-<h3 id="desconto-discovery">Cupons de desconto para o curso de Product Discovery</h3>
-
-**Desconto de 10% à vista**
-
-Esse cupom é para quem quer pagar à vista e ter 6 meses de acesso.
-
-<a class="button" style="color: #ffffff; background-color: #0099ff;" href="https://www.cursospm3.com.br/a/30788/BY7VEvg8" rel="nofollow" onclick="track('clicked_desconto_a_vista_discovery')" target="_blank">Cupom de 10% de Desconto para pagamentos à vista.</a>
-
-**Desconto de 10% para parcelar em 4x**
-
-Esse cupom é para quem quer parcelar o curso em 4x e ter 6 meses de acesso.
-
-<a class="button" style="color: #ffffff; background-color: #0099ff;" href="https://www.cursospm3.com.br/a/30787/BY7VEvg8" rel="nofollow" onclick="track('clicked_desconto_quatro_vezes_discovery')" target="_blank">Cupom de 10% de Desconto para pagamentos em 4x.</a>
+<a class="button" style="color: #ffffff; background-color: #0099ff;" href="https://www.cursospm3.com.br/?utm_source=felipe-barbosa-blog" rel="nofollow" onclick="track('clicked_desconto_cupom')" target="_blank">Ver os cursos da PM3 e usar o cupom FELIPEBARBOSA10</a>
 
 <h2>Quer saber mais sobre minha experiência com o curso e com a PM3?</h2>
 
