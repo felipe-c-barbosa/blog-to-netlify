@@ -208,7 +208,7 @@ But in that case, for those with experience, maybe the PMM will see value in oth
 
 One nice thing PMA offers, which can be a path for Brazilian professionals to take the course and get the certification without spending so much at once (keep in mind this purchase can't be paid in installments), is a [scholarship plus mentorship program](https://productmarketingalliance.com/pmm-scholar-program/).
 
-## [Product Marketing Course](https://www.cursospm3.com.br/curso-product-marketing/) (in Portuguese)
+## [Product Marketing Course](https://pm3.com.br/curso-product-marketing/) (in Portuguese)
 
 Before talking about the PM3 course, I want to make it very clear that I'm one of the course's instructors. Yes, I'm involved, but what I'm going to say about the course I would say even if I weren't.
 
@@ -228,7 +228,7 @@ That's a differentiator among the courses I know.
 
 ### What will you learn?
 
-Like the other [PM3 courses](https://www.cursospm3.com.br/) (in Portuguese), the Product Marketing one is divided into modules, each with different lessons.
+Like the other [PM3 courses](https://pm3.com.br/) (in Portuguese), the Product Marketing one is divided into modules, each with different lessons.
 
 The modules are:
 
@@ -265,7 +265,7 @@ The modules are:
 
 ### Who is the course for?
 
-Just as with the other 2 recommended courses, I'll use the page for [PM3's Product Marketing Course](https://www.cursospm3.com.br/curso-product-marketing/) (in Portuguese) itself to talk about the target audience:
+Just as with the other 2 recommended courses, I'll use the page for [PM3's Product Marketing Course](https://pm3.com.br/curso-product-marketing/) (in Portuguese) itself to talk about the target audience:
 
 > It doesn't matter whether or not you already work with Product Marketing. After this course, you'll have the tools, frameworks and techniques to apply in B2B and B2C businesses.
 
@@ -299,7 +299,7 @@ After all, their name and brand carry significant weight in the market.
 
 While we don't have more advanced development offerings for Product Marketing in Brazil, I'll repeat the same tip of looking at the Product Marketing Alliance's [Masters](https://certified.productmarketingalliance.com/courses/category/masters) and [Leadership](https://certified.productmarketingalliance.com/courses/category/leadership) courses.
 
-[Access the Product Marketing Course](https://www.cursospm3.com.br/curso-product-marketing/) (in Portuguese)
+[Access the Product Marketing Course](https://pm3.com.br/curso-product-marketing/) (in Portuguese)
 
 > Investment:
 >

@@ -11,7 +11,7 @@ In a product context, JTBD is one of the pillars of a solid <a href="/en/what-is
 
 The inspiration for this article comes from a conversation I had here at [Plataformatec](https://plataformatec.com/) with my colleagues, where I gave an overview of the subject.
 
-We work with the most innovative technology companies, and I know some of them already talk about [Jobs To Be Done](https://www.cursospm3.com.br/blog/qual-metodologia-adotar-para-aplicar-jobs-to-be-done/) (in Portuguese) and are starting to apply it. That's why I thought it would be nice to bring this conversation inside the company, so we all have references on the subject.
+We work with the most innovative technology companies, and I know some of them already talk about [Jobs To Be Done](https://pm3.com.br/blog/qual-metodologia-adotar-para-aplicar-jobs-to-be-done/) (in Portuguese) and are starting to apply it. That's why I thought it would be nice to bring this conversation inside the company, so we all have references on the subject.
 
 During the presentation I told a story and connected the dots to show how I came to know JTBD and why it made so much sense to me. I went through the concepts, the [differences between Jobs To Be Done approaches](/en/pacoca-and-jobs-to-be-done/), and my opinion on the subject.
 

@@ -5,7 +5,7 @@ categories: business
 author: Felipe Barbosa
 ---
 
-Caso você trabalhe em times de Marketing ou Produto já deve ter ouvido o termo [Go-To-Market](https://www.cursospm3.com.br/blog/como-fazer-uma-estrategia-de-go-to-market-bem-estruturada-para-o-seu-produto/) (GTM). Com uma preocupação maior nas empresas de tecnologia em serem mais efetivas no mercado, tenho visto um foco maior em executar da melhor forma possível essa estratégia. Mas o que siginifica trabalhar o **Go-To-Market**?
+Caso você trabalhe em times de Marketing ou Produto já deve ter ouvido o termo [Go-To-Market](https://pm3.com.br/blog/como-fazer-uma-estrategia-de-go-to-market-bem-estruturada-para-o-seu-produto/) (GTM). Com uma preocupação maior nas empresas de tecnologia em serem mais efetivas no mercado, tenho visto um foco maior em executar da melhor forma possível essa estratégia. Mas o que siginifica trabalhar o **Go-To-Market**?
 
 **Atualização:** escrevi também um [guia completo sobre o que é Go-to-Market](/o-que-e-go-to-market/) com frameworks para PMMs (JTBD, posicionamento, canais, métricas) — é o aprofundamento que eu recomendo ler em conjunto com este texto.
 
@@ -108,7 +108,7 @@ Você pode achar que é óbvio responder o que um produto deve resolver se pensa
 
 Mais de uma vez eu ouvi coisas como: "Não sabemos bem a dor do nosso público, achamos que é tal coisa" ou "Vamos descobrir após o lançamento".
 
-Descobrir a dor vai estar bem atrelado ao próprio processo de [Product Discovery](https://www.cursospm3.com.br/curso-de-product-discovery/) conduzido pelo time de Produto. Mas as dores também costumam aparecer em estudos que o time de Marketing pode estar realizando ao fazer análises de mercado e análises competitivas e ao realizar *win/loss analysis*.
+Descobrir a dor vai estar bem atrelado ao próprio processo de [Product Discovery](https://pm3.com.br/curso-product-discovery/) conduzido pelo time de Produto. Mas as dores também costumam aparecer em estudos que o time de Marketing pode estar realizando ao fazer análises de mercado e análises competitivas e ao realizar *win/loss analysis*.
 
 Por isso a aproximação desde as etapas iniciais do desenvolvimento podem ser essenciais para uma estratégia robusta.
 

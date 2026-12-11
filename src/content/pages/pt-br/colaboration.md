@@ -159,11 +159,11 @@ Em abril de 2021 eu participei de uma live da [Coproduto](https://www.meetup.com
 
 ## Cursos
 
-### [Curso de Product Marketing da PM3](https://www.cursospm3.com.br/curso-product-marketing/)
+### [Curso de Product Marketing da PM3](https://pm3.com.br/curso-product-marketing/)
 
-Em fevereiro de 2021 fui convidado pelo time da [Cursos PM3](https://www.cursospm3.com.br) para ser um dos instrutores do curso de Product Marketing que a escola estava desenvolvendo.
+Em fevereiro de 2021 fui convidado pelo time da [Cursos PM3](https://pm3.com.br) para ser um dos instrutores do curso de Product Marketing que a escola estava desenvolvendo.
 
-Acabei colaborando e gravando duas aulas, uma de Análise Competitiva e outra de Métricas para Go-To-Market. Quem quiser fazer o curso pode usar o meu cupom **FELIPEBARBOSA10** na página de pagamento do [site da PM3](https://www.cursospm3.com.br/curso-product-marketing/) para ganhar 10% de desconto.
+Acabei colaborando e gravando duas aulas, uma de Análise Competitiva e outra de Métricas para Go-To-Market. Quem quiser fazer o curso pode usar o meu cupom **FELIPEBARBOSA10** na página de pagamento do [site da PM3](https://pm3.com.br/curso-product-marketing/) para ganhar 10% de desconto.
 
 ### [Curso Fundamentos de Product Management da Produtos Incríveis](https://produtosincriveis.co/curso/fundamentos-product-management)
 

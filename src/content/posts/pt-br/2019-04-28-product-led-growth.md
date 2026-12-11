@@ -5,7 +5,7 @@ categories: produto
 author: Felipe Barbosa
 ---
 
-Com certeza [Product Led Growth](https://www.cursospm3.com.br/blog/saiba-o-que-e-product-led-growth-quais-sao-suas-vantagens-e-como-aplica-lo/) (PLG) vai ser o assunto no universo das [startups SaaS](/business/) aqui no Brasil. Ano passado com o tema no RD Summit, agora com a própria Resultados Digitais falando sobre o assunto e a busca por esse modelo. Não tenho dúvidas que vai ser um tópico muito quente.
+Com certeza [Product Led Growth](https://pm3.com.br/blog/saiba-o-que-e-product-led-growth-quais-sao-suas-vantagens-e-como-aplica-lo/) (PLG) vai ser o assunto no universo das [startups SaaS](/business/) aqui no Brasil. Ano passado com o tema no RD Summit, agora com a própria Resultados Digitais falando sobre o assunto e a busca por esse modelo. Não tenho dúvidas que vai ser um tópico muito quente.
 
 Além dessa movimentação por aqui, lá fora é um assunto que também está em alta. [Faço parte de um grupo de Slack](https://trafficiscurrency.com/community/) sobre o assunto e a cada dia tem mais gente. Profissionais de muitas startups conhecidas do Vale do Sílicio estão por lá falando sobre esse conceito.
 

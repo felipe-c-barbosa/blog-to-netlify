@@ -158,11 +158,11 @@ In April 2021 I joined a live session by [Coproduto](https://www.meetup.com/pt-B
 
 ## Courses
 
-### [PM3's Product Marketing course](https://www.cursospm3.com.br/curso-product-marketing/)
+### [PM3's Product Marketing course](https://pm3.com.br/curso-product-marketing/)
 
-In February 2021 the [Cursos PM3](https://www.cursospm3.com.br) team invited me to be one of the instructors of the Product Marketing course the school was building.
+In February 2021 the [Cursos PM3](https://pm3.com.br) team invited me to be one of the instructors of the Product Marketing course the school was building.
 
-I ended up recording two classes, one on Competitive Analysis and another on Go-To-Market Metrics. The course is in Portuguese, and if you'd like to take it you can use my coupon **FELIPEBARBOSA10** on the checkout page of [PM3's website](https://www.cursospm3.com.br/curso-product-marketing/) to get 10% off.
+I ended up recording two classes, one on Competitive Analysis and another on Go-To-Market Metrics. The course is in Portuguese, and if you'd like to take it you can use my coupon **FELIPEBARBOSA10** on the checkout page of [PM3's website](https://pm3.com.br/curso-product-marketing/) to get 10% off.
 
 ### [Produtos Incríveis' Product Management Fundamentals course](https://produtosincriveis.co/curso/fundamentos-product-management)
 
