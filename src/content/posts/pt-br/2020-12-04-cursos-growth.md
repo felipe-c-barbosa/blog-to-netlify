@@ -37,7 +37,7 @@ Se eu tivesse que escolher um curso de *Growth* certamente iria em uma dessas 2 
 
 ## Curso Product Growth da PM3
 
-O [curso de Product Growth da PM3](https://www.cursospm3.com.br/curso-product-growth) tem como foco *Product Managers* e profissionais de [Marketing](/marketing/) que querem aprimorar seus conhecimentos sobre o funil dos usuários e gerar crescimento e também para ter a noção nessária para alinhar a visão de [Produto](/produto/) com uma estratégia sólida de crescimento.
+O [curso de Product Growth da PM3](https://pm3.com.br/curso-product-growth) tem como foco *Product Managers* e profissionais de [Marketing](/marketing/) que querem aprimorar seus conhecimentos sobre o funil dos usuários e gerar crescimento e também para ter a noção nessária para alinhar a visão de [Produto](/produto/) com uma estratégia sólida de crescimento.
 
 Uma coisa que me chamou atenção é que não está falando nada de *hacks*.
 
@@ -91,7 +91,7 @@ Neste último módulo do curso, nós te apresentaremos técnicas que vão do est
 
 Essa é uma visão geral sobre o curso de *Growth* da Cursos PM3, uma escola que é referência sobre Produto no Brasil. Por ter feito outro curso deles sei que é conteúdo sério e bem completo sobre o que se propõem a ensinar.
 
-Caso você tenha interesse em adquirir o curso de Product Growth da PM3, use o meu cupom **FELIPEBARBOSA10** na página de pagamento do [site da PM3](https://www.cursospm3.com.br/?utm_source=felipe-barbosa-blog) para ganhar 10% de desconto.
+Caso você tenha interesse em adquirir o curso de Product Growth da PM3, use o meu cupom **FELIPEBARBOSA10** na página de pagamento do [site da PM3](https://pm3.com.br/?utm_source=felipe-barbosa-blog) para ganhar 10% de desconto.
 
 ## Curso Growth Hacking da FIAP
 
@@ -182,4 +182,4 @@ Pode ter certeza que isso não é verdade.
 
 O Curso da PM3 na pré-venda e o da FIAP tem uma mensagem sobre ser informado a respeito de novas turmas.
 
-No site de cada uma das escolas você pode deixar seu contato para saber mais: [Cursos PM3](https://www.cursospm3.com.br/curso-product-growth) e [FIAP Growth Hacking](https://www.fiap.com.br/shift/curso/negocios/growth-hacking).
+No site de cada uma das escolas você pode deixar seu contato para saber mais: [Cursos PM3](https://pm3.com.br/curso-product-growth) e [FIAP Growth Hacking](https://www.fiap.com.br/shift/curso/negocios/growth-hacking).

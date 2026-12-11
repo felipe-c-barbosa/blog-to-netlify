@@ -16,7 +16,7 @@ De 2023 até agosto de 2026 cuidei dos produtos de Conta, Seguros, Open Finance,
 
 Também sou embaixador e membro-fundador da Product Marketing Alliance aqui no Brasil.
 
-Sou um dos instrutores do [Curso de Product Marketing da PM3](https://www.cursospm3.com.br/curso-product-marketing/) e também no curso de Product Management da Produtos Incríveis. Se você tiver interesse em fazer o curso da PM3 me [chama no LinkedIn](https://www.linkedin.com/in/felipecardosobarbosa/) porque tenho cupom de desconto.
+Sou um dos instrutores do [Curso de Product Marketing da PM3](https://pm3.com.br/curso-product-marketing/) e também no curso de Product Management da Produtos Incríveis. Se você tiver interesse em fazer o curso da PM3 me [chama no LinkedIn](https://www.linkedin.com/in/felipecardosobarbosa/) porque tenho cupom de desconto.
 
 Tive a honra e a felicidade de ser citado na lista de [50 profissionais de produto brasileiros](/files/50-profissionais-produto.pdf) a serem seguidos elaborada pela [Journey](https://somosjourney.com/).
 

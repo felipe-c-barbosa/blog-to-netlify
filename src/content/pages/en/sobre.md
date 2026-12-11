@@ -12,7 +12,7 @@ From 2023 to August 2026 I looked after Accounts, Insurance, Open Finance, Crypt
 
 I am also an ambassador and founding member of the Product Marketing Alliance in Brazil.
 
-I am one of the instructors of [PM3's Product Marketing course](https://www.cursospm3.com.br/curso-product-marketing/) and also teach in the Product Management course at Produtos Incríveis. If you are interested in the PM3 course, [reach out on LinkedIn](https://www.linkedin.com/in/felipecardosobarbosa/): I have a discount code.
+I am one of the instructors of [PM3's Product Marketing course](https://pm3.com.br/curso-product-marketing/) and also teach in the Product Management course at Produtos Incríveis. If you are interested in the PM3 course, [reach out on LinkedIn](https://www.linkedin.com/in/felipecardosobarbosa/): I have a discount code.
 
 I was honored to be included in the list of [50 Brazilian product professionals to follow](/files/50-profissionais-produto.pdf), put together by [Journey](https://somosjourney.com/).
 

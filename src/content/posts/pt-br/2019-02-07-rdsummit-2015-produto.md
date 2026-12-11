@@ -84,7 +84,7 @@ O que fica da palestra da Janna Bastow é que, na verdade, o PMF não é uma ilu
 
 Lições:
 
-- [Product Market Fit](https://www.cursospm3.com.br/blog/produto-alem-do-product-market-fit/) não é fácil de encontrar;
+- [Product Market Fit](https://pm3.com.br/blog/produto-alem-do-product-market-fit/) não é fácil de encontrar;
 - Ter muitos betas e muitos Testers não mostra PMF;
 - 10 clientes não é PMF. Algo como 1000 clientes pode ser
 - Nós não somos nosso mercado;

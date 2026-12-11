@@ -84,7 +84,7 @@ What stays with me from Janna Bastow's talk is that PMF is actually not an illus
 
 Lessons:
 
-- [Product Market Fit](https://www.cursospm3.com.br/blog/produto-alem-do-product-market-fit/) (in Portuguese) isn't easy to find;
+- [Product Market Fit](https://pm3.com.br/blog/produto-alem-do-product-market-fit/) (in Portuguese) isn't easy to find;
 - Having lots of betas and lots of Testers doesn't show PMF;
 - 10 customers is not PMF. Something like 1,000 customers might be
 - We are not our market;

@@ -5,7 +5,7 @@ categories: produto
 author: Felipe Barbosa
 ---
 
-[Product-Led Growth](https://www.cursospm3.com.br/blog/saiba-o-que-e-product-led-growth-quais-sao-suas-vantagens-e-como-aplica-lo/) (PLG) is certainly going to be the topic among [SaaS startups](/en/business/) here in Brazil. Last year it was a theme at RD Summit, and now Resultados Digitais itself is talking about it and pursuing this model. I have no doubt it will be a very hot topic.
+[Product-Led Growth](https://pm3.com.br/blog/saiba-o-que-e-product-led-growth-quais-sao-suas-vantagens-e-como-aplica-lo/) (PLG) is certainly going to be the topic among [SaaS startups](/en/business/) here in Brazil. Last year it was a theme at RD Summit, and now Resultados Digitais itself is talking about it and pursuing this model. I have no doubt it will be a very hot topic.
 
 Beyond what's happening here, it's a hot topic abroad too. [I'm part of a Slack group](https://trafficiscurrency.com/community/) on the subject, and more people join every day. Professionals from many well-known Silicon Valley startups are there talking about the concept.
 

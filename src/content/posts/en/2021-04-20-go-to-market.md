@@ -5,7 +5,7 @@ categories: business
 author: Felipe Barbosa
 ---
 
-If you work on Marketing or Product teams, you've probably heard the term [Go-To-Market](https://www.cursospm3.com.br/blog/como-fazer-uma-estrategia-de-go-to-market-bem-estruturada-para-o-seu-produto/) (GTM). As tech companies care more about being effective in the market, I've seen more focus on executing this strategy as well as possible. But what does it mean to work on **Go-To-Market**?
+If you work on Marketing or Product teams, you've probably heard the term [Go-To-Market](https://pm3.com.br/blog/como-fazer-uma-estrategia-de-go-to-market-bem-estruturada-para-o-seu-produto/) (GTM). As tech companies care more about being effective in the market, I've seen more focus on executing this strategy as well as possible. But what does it mean to work on **Go-To-Market**?
 
 **Update:** I've also written a [complete guide to what Go-to-Market is](/en/what-is-go-to-market/), with frameworks for PMMs (JTBD, positioning, channels, metrics). It's the deep dive I recommend reading alongside this piece.
 
@@ -108,7 +108,7 @@ You might think it's obvious what a product should solve, given that a Product t
 
 More than once I've heard things like: "We don't really know our audience's pain, we think it's such-and-such" or "We'll find out after the launch."
 
-Discovering the pain will be closely tied to the [Product Discovery](https://www.cursospm3.com.br/curso-de-product-discovery/) process run by the Product team. But pains also tend to show up in studies the Marketing team may be running when doing market analysis and competitive analysis and when running *win/loss analysis*.
+Discovering the pain will be closely tied to the [Product Discovery](https://pm3.com.br/curso-product-discovery/) process run by the Product team. But pains also tend to show up in studies the Marketing team may be running when doing market analysis and competitive analysis and when running *win/loss analysis*.
 
 That's why working closely together from the early stages of development can be essential for a robust strategy.
 

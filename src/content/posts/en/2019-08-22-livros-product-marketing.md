@@ -137,7 +137,7 @@ Over time that got lost, but if you work at a company with tech products and you
 
 In *The Lean Product Playbook*, the author goes through all the tools, frameworks and best practices for creating, developing and launching products in an agile way.
 
-It goes from understanding business concepts like [Product Market Fit](https://www.cursospm3.com.br/blog/produto-alem-do-product-market-fit/) to best practices and tools for product development and management.
+It goes from understanding business concepts like [Product Market Fit](https://pm3.com.br/blog/produto-alem-do-product-market-fit/) to best practices and tools for product development and management.
 
 It's useful to have this kind of reference if you're a Product Marketing person.
 

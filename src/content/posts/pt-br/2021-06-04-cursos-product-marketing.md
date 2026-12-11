@@ -208,7 +208,7 @@ Mas nesse caso de se ter experiência talvez a pessoa PMM veja valor em outros c
 
 Uma coisa legal que a PMA oferece e pode ser um caminho para profissionais brasileiros fazerem o curso e tirarem a certificação sem precisar gastar tanto de uma vez só (lembrando que não tem como parcelar essa compra) é um [programa de bolsa mais mentoria que eles oferecem](https://productmarketingalliance.com/pmm-scholar-program/).
 
-## [Curso de Product Marketing](https://www.cursospm3.com.br/curso-product-marketing/)
+## [Curso de Product Marketing](https://pm3.com.br/curso-product-marketing/)
 
 Antes de falar do curso da PM3 quero deixar bem claro que eu sou um dos instrutores do curso. Sim, tenho envolvimento mas o que vou falar sobre o curso falaria mesmo se não tivesse envolvido.
 
@@ -228,7 +228,7 @@ Esse é um diferencial entre os cursos que eu conheço.
 
 ### O que você vai aprender?
 
-Assim como os outros [cursos da PM3](https://www.cursospm3.com.br/), o de Marketing de Produto é dividido em módulos onde cada um terá diferentes aulas. 
+Assim como os outros [cursos da PM3](https://pm3.com.br/), o de Marketing de Produto é dividido em módulos onde cada um terá diferentes aulas. 
 
 Os módulos são:
 
@@ -265,7 +265,7 @@ Os módulos são:
 
 ### Pra quem é o curso?
 
-Assim como nos outros 2 cursos indicados vou usar a própria página do [Curso de Product Marketing da PM3](https://www.cursospm3.com.br/curso-product-marketing/) para falar sobre o público-alvo:
+Assim como nos outros 2 cursos indicados vou usar a própria página do [Curso de Product Marketing da PM3](https://pm3.com.br/curso-product-marketing/) para falar sobre o público-alvo:
 
 > Não interessa se você já trabalha ou não com Product Marketing. Depois deste curso, você terá as ferramentas, frameworks e técnicas para aplicar em negócios B2B e B2C.
 
@@ -299,7 +299,7 @@ Afinal o seu nome e sua marca tem um peso relevante no mercado.
 
 Enquanto não temos para Marketing de Produto ofertas de desenvolvimento mais avançadas no Brasil, deixo a mesma dica de olhar os cursos [Masters](https://certified.productmarketingalliance.com/courses/category/masters) e [Leadership](https://certified.productmarketingalliance.com/courses/category/leadership) da Product Marketing Alliance.
 
-[Acesse o Curso de Product Marketing](https://www.cursospm3.com.br/curso-product-marketing/)
+[Acesse o Curso de Product Marketing](https://pm3.com.br/curso-product-marketing/)
 
 > Investimento: 
 > 
