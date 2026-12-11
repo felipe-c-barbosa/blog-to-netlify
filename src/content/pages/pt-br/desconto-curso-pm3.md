@@ -10,25 +10,14 @@ Se você quer ir direto para as opções de desconto:
 
 <h2>Estude para se tornar um profissional de produto mais qualificado na PM3</h2>
 
-A [PM3 oferece dois cursos](https://www.cursospm3.com.br/) para Product Managers ou profissionais que estão querendo entrar na área: 
+Entre as [formações da PM3](https://pm3.com.br/cursos/) para Product Managers ou profissionais que estão querendo entrar na área estão:
 
-- [Curso de Product Management](https://www.cursospm3.com.br/curso-product-manager)
-- [Curso de Product Discovery](https://www.cursospm3.com.br/curso-de-product-discovery)
+- [Curso de Product Management](https://pm3.com.br/curso-product-manager/)
+- [Curso de Product Discovery](https://pm3.com.br/curso-product-discovery/)
 
 <h2>Curso de Product Management</h2>
 
-O [curso de Product Management da PM3](https://www.cursospm3.com.br/curso-product-manager/?utm_source=felipe-barbosa-blog) é o primeiro a ser oferecido online e em Português aqui no Brasil. São 40 horas de conteúdos, divididos em 6 módulos com aulas dadas por 17 instrutores diferentes. Como é online o acesso pode ser feito 24 horas por dia, 7 dias por semana.
-
-Os instrutores são de empresas como Nubank, Creditas, Tembici-Itaú, Google e OLX. Além de outras empresas de tecnologia de destaque no Brasil.
-
-Os 6 módulos oferecidos são:
-
-1. Fundamentos de Product Management
-2. Encontrando e Validando o Product-Market Fit
-3. Estratégia de Produto
-4. Processos de Discovery e Design
-5. Execução do Dia a Dia
-6. Cultura de Produto
+O [curso de Product Management da PM3](https://pm3.com.br/curso-product-manager/?utm_source=felipe-barbosa-blog) é online e tem sete módulos, dos fundamentos de Product Management à cultura de produto. As aulas trazem cases e instrutores de empresas como Nubank, Grupo Boticário, Stripe, VTEX, PicPay e Booking.com. Veja a [ementa atual na página da PM3](https://pm3.com.br/curso-product-manager/?utm_source=felipe-barbosa-blog).
 
 Fui aluno da PM3, [terminei o curso e recebi meu certificado agora em 2020](https://www.credential.net/28c214a6-835d-4819-998e-6681bb173e21#gs.awvu0i), e posso dizer que é um excelente curso para quem quer se tornar um Gerente de Produto ou já trabalha com isso e quer se desenvolver mais como profissional.
 
@@ -36,15 +25,7 @@ Caso você queira saber mais sobre minha experiência com o curso você pode ler
 
 <h2>Curso de Product Discovery</h2>
 
-O [curso de Product Discovery da PM3](https://www.cursospm3.com.br/curso-de-product-discovery/?utm_source=felipe-barbosa-blog) é novo e está sendo gravado, portanto ainda está na pré-venda.
-
-Os módulos estudados serão:
-
-1. Fundamentos do Product Discovery
-2. Melhores práticas de User Research
-3. Conhecendo seus usuários
-4. Co-criando soluções focadas no usuário
-5. Gerando resultados
+A [formação de Product Discovery da PM3](https://pm3.com.br/curso-product-discovery/?utm_source=felipe-barbosa-blog) já está disponível e tem seis módulos, dos fundamentos à apresentação dos resultados. Veja a [ementa atual na página da PM3](https://pm3.com.br/curso-product-discovery/?utm_source=felipe-barbosa-blog).
 
 <h2 id="desconto">Faça o curso de Product Management ou Product Discovery com 10% de desconto</h2>
 
@@ -54,6 +35,8 @@ Fui convidado para ser um dos primeiros participantes do programa de indicação
 
 Use o meu cupom **FELIPEBARBOSA10** e ganhe **10% de desconto** em qualquer curso da PM3, incluindo os cursos de Product Management e de Product Discovery.
 
+O cupom não vale junto com promoções da PM3: se já houver uma promoção em andamento, ele não será aplicado.
+
 <h3>Como usar o cupom</h3>
 
 1. Acesse o site da PM3 e escolha o curso que você quer fazer.
@@ -61,7 +44,7 @@ Use o meu cupom **FELIPEBARBOSA10** e ganhe **10% de desconto** em qualquer curs
 3. Na página de pagamento, digite o cupom **FELIPEBARBOSA10** no campo de cupom de desconto.
 4. Confira se os 10% de desconto foram aplicados antes de finalizar a compra.
 
-<a class="button" href="https://www.cursospm3.com.br/?utm_source=felipe-barbosa-blog" rel="nofollow" onclick="track('clicked_desconto_cupom')" target="_blank">Ver os cursos da PM3 e usar o cupom FELIPEBARBOSA10</a>
+<a class="button" href="https://pm3.com.br/cursos/?utm_source=felipe-barbosa-blog" rel="nofollow" onclick="track('clicked_desconto_cupom')" target="_blank">Ver os cursos da PM3 e usar o cupom FELIPEBARBOSA10</a>
 
 <h2>Quer saber mais sobre minha experiência com o curso e com a PM3?</h2>
 
