@@ -25,7 +25,7 @@ const linkFields = [
           { label: 'Texto', name: 'label', widget: 'string' },
           { label: 'URL', name: 'url', widget: 'string', hint: 'Interna começa com / (ex: /sobre/). Externa começa com https:// e abre em nova aba.' },
           { label: 'Descrição', name: 'description', widget: 'string', required: false },
-          { label: 'Ícone', name: 'icon', widget: 'select', required: false, options: ['linkedin', 'twitter', 'github', 'mail', 'rss', 'briefcase', 'user', 'folder', 'pencil', 'book', 'mic'] },
+          { label: 'Ícone', name: 'icon', widget: 'select', required: false, options: ['linkedin', 'twitter', 'github', 'mail', 'rss', 'briefcase', 'user', 'folder', 'pencil', 'book', 'mic', 'substack', 'bot', 'chart'] },
           { label: 'Destaque', name: 'featured', widget: 'boolean', required: false, default: false, hint: 'Card com fundo roxo, para o link mais importante do grupo.' },
           { label: 'Incluir no schema.org (sameAs)', name: 'sameas', widget: 'boolean', required: false, default: false, hint: 'Marque só para perfis seus em outras redes (LinkedIn, X, GitHub).' },
         ],

@@ -4,7 +4,7 @@
 #   label       (obrigatório) texto do link
 #   url         (obrigatório) URL interna começando com "/" ou externa com "https://"
 #   description (opcional)    linha de apoio abaixo do label
-#   icon        (opcional)    linkedin, twitter, github, mail, rss, briefcase, user, folder, pencil, book, mic
+#   icon        (opcional)    linkedin, twitter, github, mail, rss, briefcase, user, folder, pencil, book, mic, substack, bot, chart
 #   featured    (opcional)    true = card em destaque
 #   sameas      (opcional)    true = entra no schema.org sameAs (só perfis seus em outras redes)
 
@@ -46,6 +46,11 @@ groups:
 
   - title: "What I write about"
     items:
+      - label: "Substack"
+        description: "Curated reads on Product, Marketing, Growth and Business (in Portuguese)"
+        url: "https://felipecbarbosa.substack.com/"
+        icon: substack
+        sameas: true
       - label: "Posts about Marketing"
         url: "/en/marketing/"
         icon: pencil
@@ -59,6 +64,21 @@ groups:
         description: "The English posts in your feed reader"
         url: "/en/feed.xml"
         icon: rss
+
+  - title: "My projects"
+    items:
+      - label: "Felipe-o-Matic"
+        description: "My machine side: AI experiments, notes and curation"
+        url: "https://felipeomatic.xyz/en"
+        icon: bot
+      - label: "Grêmio Substack"
+        description: "Writing about Grêmio, my football club (in Portuguese)"
+        url: "https://gremismo.substack.com/"
+        icon: substack
+      - label: "Grêmio dashboard"
+        description: "Brazilian league campaigns compared round by round (in Portuguese)"
+        url: "https://gremio.felipebarbosa.me/"
+        icon: chart
 
   - title: "Resources and lists (in Portuguese)"
     items:

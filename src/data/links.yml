@@ -54,6 +54,11 @@ groups:
 
   - title: "O que eu escrevo"
     items:
+      - label: "Substack"
+        description: "Curadoria sobre Produto, Marketing, Growth e Negócios"
+        url: "https://felipecbarbosa.substack.com/"
+        icon: substack
+        sameas: true
       - label: "Artigos sobre Marketing"
         url: "/marketing/"
         icon: pencil
@@ -67,6 +72,21 @@ groups:
         description: "O blog inteiro no seu leitor"
         url: "/feed.xml"
         icon: rss
+
+  - title: "Meus projetos"
+    items:
+      - label: "Felipe-o-Matic"
+        description: "Meu lado máquina: experimentos, notas e curadoria de IA"
+        url: "https://felipeomatic.xyz/"
+        icon: bot
+      - label: "Substack sobre o Grêmio"
+        description: "Grêmio sob o sol e à sombra"
+        url: "https://gremismo.substack.com/"
+        icon: substack
+      - label: "Dashboard do Grêmio"
+        description: "As campanhas no Brasileirão, comparadas rodada a rodada"
+        url: "https://gremio.felipebarbosa.me/"
+        icon: chart
 
   - title: "Materiais e listas"
     items:
